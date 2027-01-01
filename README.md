@@ -1,6 +1,6 @@
 # Rabbit Hole
 
-A short daily feed to open instead of a social app. Five cards a day: two book lessons, two history curiosities and one
+A short daily feed for learning something. Five cards a day: two book lessons, two history curiosities and one
 documentary. Then it says you're done. There is no endless scroll, and a missed day costs nothing.
 
 It is free to run. There is no server, no account and no AI at runtime. Everything is plain files.
@@ -48,29 +48,12 @@ Run `check:videos` every month or two. Films do get taken down.
 
 ## On your iPhone
 
-Open https://aud-chatelus.github.io/rabbit-hole/ in Safari. To add it to the home screen, tap **Share**, then **Add to Home Screen**.
+Open https://aud-chatelus.github.io/rabbit-hole/ in Safari, tap **Share**, then **Add to Home Screen**. This hasn't been
+tried on a real iPhone yet.
 
-**Open it when you open a social app**
-
-1. Open the **Shortcuts** app, tap **Automation**, then **+**.
-2. Choose **App**, pick your social apps, and keep **Is Opened** ticked.
-3. Choose **Run Immediately**, then **Next**.
-4. Add the **Open URLs** action with this app's address. Tap **Done**.
-
-**Limit the social apps**
-
-1. **Settings**, **Screen Time**, **App Limits**, **Add Limit**.
-2. Pick **Social** or single apps and a time, such as 15 minutes.
-3. Turn on **Block at End of Limit**, which needs a Screen Time passcode.
-
-The exact wording can differ between iOS versions. These steps haven't been tried on a real iPhone yet.
-
-**Safari or the home screen, not both**
-
-Progress is stored on the device. Safari and an app added to the home screen keep separate storage, so points earned in
-one don't show in the other. Shortcuts links open in Safari. Safari may also clear a site's storage after seven days of
-Safari use without a visit to it. Home screen apps are exempt. Changing `https://` to `webapp://` in the shortcut is
-reported to open the home screen version on recent iPhones, but Apple doesn't document it.
+Use the home screen app or Safari, not both. Progress is stored on the device, and the two can keep separate storage, so
+points earned in one may not show in the other. Safari may also clear a site's storage after seven days of Safari use
+without a visit to it. Home screen apps are exempt.
 
 Backups are on the Setup page. Sync between the two would need a small online store: write another `ProgressStore` in
 `src/core/store.ts`, and the rest of the app stays the same.

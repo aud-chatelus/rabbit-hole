@@ -5,16 +5,7 @@ import { useProgress } from '../useProgress.ts'
 export function Help() {
   const { progress, update } = useProgress()
   const [note, setNote] = useState('')
-  const address = location.origin + location.pathname
 
-  const copy = async (text: string, said: string) => {
-    try {
-      await navigator.clipboard.writeText(text)
-      setNote(said)
-    } catch {
-      setNote('Copying was blocked by the browser.')
-    }
-  }
   const restore = async (file: File | undefined) => {
     if (!file) return
     const saved = parseProgress(await file.text())
@@ -38,38 +29,21 @@ export function Help() {
 
   return (
     <div className="page help">
-      <h1>Set up your iPhone</h1>
+      <h1>Setup</h1>
 
-      <h2>Open this instead of a social app</h2>
-      <p>Your iPhone can jump here each time you open an app you'd rather not.</p>
+      <h2>Put it on your home screen</h2>
       <ol>
-        <li>Open the <b>Shortcuts</b> app and tap <b>Automation</b>, then the <b>+</b>.</li>
-        <li>Choose <b>App</b>. Pick your social apps, and keep <b>Is Opened</b> ticked.</li>
-        <li>Choose <b>Run Immediately</b> so it doesn't ask first, then tap <b>Next</b>.</li>
-        <li>Add the <b>Open URLs</b> action and paste this app's address into it. Tap <b>Done</b>.</li>
+        <li>Open this page in <b>Safari</b> and tap <b>Share</b>.</li>
+        <li>Tap <b>Add to Home Screen</b>, then <b>Add</b>.</li>
+        <li>From then on, open Rabbit Hole from its icon.</li>
       </ol>
-      <button className="plain" onClick={() => copy(address, 'Address copied.')}>Copy the address</button>
-      <p>You can still go back to the social app afterwards. The point is the pause.</p>
-
-      <h2>When you've been in an app too long</h2>
-      <ol>
-        <li>Open <b>Settings</b>, then <b>Screen Time</b>, then <b>App Limits</b>.</li>
-        <li>Tap <b>Add Limit</b>, pick <b>Social</b> or single apps, and set a time such as 15 minutes.</li>
-        <li>Turn on <b>Block at End of Limit</b>. That option needs a Screen Time passcode.</li>
-      </ol>
-
-      <h2>Use one front door</h2>
       <p>
-        Links from Shortcuts open in Safari. If you also add this app to your home screen, the iPhone can treat the two as
-        separate apps, each with its own points. Pick one and stick with it. With the automation above, that means Safari.
-      </p>
-      <p>
-        On recent iPhones, people report that an address starting with <b>webapp://</b> instead of <b>https://</b> opens the
-        home screen version. It's worth a try if you prefer the icon, but Apple doesn't promise it.
+        The icon and Safari can each keep their own points, so pick one and stick with it. If you've already earned points
+        in Safari, save a backup below and restore it in the home screen app.
       </p>
 
       <h2>Keep your progress safe</h2>
-      <p>Progress lives on this device only. Safari can clear it if you don't open this app for about a week of Safari use, so save a backup now and then.</p>
+      <p>Progress lives on this device only. If you use the app in Safari, it can be cleared when you haven't opened it for about a week of Safari use. Save a backup now and then.</p>
       <div className="row">
         <button className="plain" onClick={backup}>Save a backup</button>
         <label className="plain">
