@@ -48,7 +48,7 @@ Run `check:videos` every month or two. Films do get taken down.
 
 ## On your iPhone
 
-The app has to be online first, because a phone can't reach an app that only runs on this PC. That needs free web hosting, which isn't set up yet.
+Open https://aud-chatelus.github.io/rabbit-hole/ in Safari. To add it to the home screen, tap **Share**, then **Add to Home Screen**.
 
 **Open it when you open a social app**
 
@@ -74,6 +74,17 @@ reported to open the home screen version on recent iPhones, but Apple doesn't do
 
 Backups are on the Setup page. Sync between the two would need a small online store: write another `ProgressStore` in
 `src/core/store.ts`, and the rest of the app stays the same.
+
+## Put changes online
+
+The app is hosted for free on GitHub Pages, from a public repository. Commit your changes, then push them:
+
+```powershell
+git push
+```
+
+GitHub runs the checks and updates the site within a few minutes (`.github/workflows/publish.yml`). If a check fails, the
+old version stays up. Your progress is stored on your device and is never uploaded.
 
 ## Add or swap content
 

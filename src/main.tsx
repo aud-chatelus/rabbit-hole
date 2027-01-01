@@ -9,6 +9,6 @@ createRoot(document.getElementById('root')!).render(
   </StrictMode>,
 )
 
-if (import.meta.env.PROD && 'serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js')
+if (import.meta.env.PROD && 'serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js')
 // Asks the browser not to clear saved progress when space runs low. Harmless if it says no.
 navigator.storage?.persist?.().catch(() => undefined)
