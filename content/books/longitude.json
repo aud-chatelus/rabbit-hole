@@ -1,0 +1,340 @@
+{
+  "id": "longitude",
+  "title": "Longitude",
+  "author": "Dava Sobel",
+  "year": 1995,
+  "about": "How a carpenter with no formal training solved the problem that had defeated the best scientific minds in Europe: knowing where you are at sea.",
+  "lessons": [
+    {
+      "id": "longitude-1",
+      "title": "Turn the hard question into an easier one",
+      "idea": [
+        "Some problems resist every direct attack. The way through is often to find a second question, one you can answer, that has the same answer as the first.",
+        "Sailors in the 1600s could work out how far north or south they were from the height of the sun or the stars. How far east or west was another matter. There is no natural starting line for it, and out on open water every direction looks the same. A captain could be hundreds of miles from where he believed he was. Ships ran aground because of it, and voyages dragged on while food and water ran low.",
+        "The insight at the heart of Sobel's book is that this question about place is secretly a question about time."
+      ],
+      "example": [
+        "The Earth turns all the way round, 360 degrees, in 24 hours. That makes 15 degrees every hour. So if it is noon where you are, and you know it is three in the afternoon back in your home port, you must be three hours of turning away: 45 degrees to the west.",
+        "Noon on a ship is easy to find, because it is when the sun stands highest. All you need is to know what time it is at home at that same moment. You need a clock that keeps home time.",
+        "That sounds simple, and in the 1700s it was nearly impossible. Good clocks used pendulums, which are useless on a rolling deck. Heat, cold and damp changed the speed of everything else. Isaac Newton himself doubted that such a clock could be built.",
+        "Still, the question had changed shape. Nobody had to read a position from an empty ocean any more. Somebody had to build a very good clock. In 1714 the British Parliament offered up to £20,000, a vast fortune, for a method that worked. Many people chased the prize through the stars. One carpenter chased it through the clock."
+      ],
+      "try": "Pick something you're stuck on and finish this sentence three ways: \"I'd know the answer if I knew...\" One of the three may be something you can find out this week. For instance, \"Should I change jobs?\" is hard to answer, while \"What does a normal Tuesday look like in that other job?\" takes one conversation.",
+      "quiz": [
+        {
+          "q": "Your ship's clock says home is 2 hours ahead of your local noon. How far west are you?",
+          "right": "30 degrees",
+          "wrong": [
+            "15 degrees",
+            "60 degrees"
+          ],
+          "why": "The Earth turns 15 degrees an hour, so two hours is 30 degrees."
+        },
+        {
+          "q": "Why couldn't ships just carry the best clocks of the day?",
+          "right": "Those clocks relied on pendulums, which fail on a moving deck",
+          "wrong": [
+            "They were too heavy for the ships",
+            "Clocks had not been invented yet"
+          ],
+          "why": "A swinging pendulum needs a steady base, and a ship at sea is anything but."
+        },
+        {
+          "q": "What made the longitude problem easier to attack?",
+          "right": "Seeing it as a question about time",
+          "wrong": [
+            "Drawing better coastlines",
+            "Sailing only in daylight"
+          ],
+          "why": "Once position became a matter of comparing two times, the job was to build a reliable clock."
+        }
+      ],
+      "moment": {
+        "year": 1714,
+        "title": "Parliament offers a fortune for longitude",
+        "text": "Britain's Longitude Act promises up to £20,000 for a way to find a ship's east-west position."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Longitude_(book)",
+        "https://en.wikipedia.org/wiki/John_Harrison",
+        "https://en.wikipedia.org/wiki/Longitude_rewards"
+      ]
+    },
+    {
+      "id": "longitude-2",
+      "title": "A famous problem attracts noise",
+      "idea": [
+        "When a problem is famous and the reward is large, bad answers pour in. After enough of them, people start to laugh at the question itself. That is a dangerous moment, because a good answer arriving late looks just like all the others.",
+        "Sobel shows how finding longitude became a byword for the impossible. The problem was real, and ships and lives depended on it. Its reputation, though, had been worn down by years of wild schemes.",
+        "There's a quieter lesson in there as well. Foolish proposals do not prove that a question is foolish. They show that plenty of people want the answer."
+      ],
+      "example": [
+        "One notion, dating from 1687, used a \"powder of sympathy\", which was said to heal a wound from a distance when sprinkled on something that had touched it. The suggestion was to send a wounded dog to sea. Each day at noon, someone in London would dip the dog's old bandage in the powder. The dog, feeling it from across the ocean, would yelp, and the captain would know the time at home. It may well have been meant as a joke. That it's hard to tell says a lot.",
+        "In 1713 two mathematicians, William Whiston and Humphrey Ditton, made a serious proposal based on signals sent out from ships anchored at known points across the seas. Nobody could explain how to anchor ships in deep ocean, or how to pay their lonely crews. Yet their campaign helped push Parliament into offering its great prize in 1714.",
+        "By 1735 the artist William Hogarth could draw a madhouse scene, in A Rake's Progress, with a man scribbling a longitude solution on the wall, and trust that everyone would get the joke.",
+        "That same decade, John Harrison came to London with drawings for a clock that could go to sea. He was fortunate. The Astronomer Royal, Edmond Halley, listened politely and sent him to the country's best clockmaker, George Graham, who looked at the details and not at the reputation of the problem."
+      ],
+      "try": "Think of a question you've written off because of the people who usually talk about it. Look for one careful source on it, and judge only the evidence given there. Do as Graham did: ask how it works before deciding whether to laugh.",
+      "quiz": [
+        {
+          "q": "Where did Hogarth draw a man trying to solve longitude?",
+          "right": "In a madhouse",
+          "wrong": [
+            "On the deck of a ship",
+            "In Parliament"
+          ],
+          "why": "By 1735 the search had become shorthand for a hopeless obsession."
+        },
+        {
+          "q": "What good came from Whiston and Ditton's impractical plan?",
+          "right": "It helped bring about the prize",
+          "wrong": [
+            "It was tested and worked",
+            "It gave Harrison his design"
+          ],
+          "why": "Their campaign helped move Parliament to pass the Longitude Act in 1714."
+        },
+        {
+          "q": "What did George Graham do when an unknown carpenter turned up?",
+          "right": "He looked at the details of the design",
+          "wrong": [
+            "He sent him away",
+            "He copied the clock"
+          ],
+          "why": "He judged the work itself, and went on to support Harrison with money and advice."
+        }
+      ],
+      "moment": {
+        "year": 1735,
+        "title": "Hogarth laughs at longitude",
+        "text": "A Rake's Progress shows a madhouse inmate working out longitude on the wall. The search has become a joke."
+      },
+      "caveat": "Historians aren't sure whether the wounded-dog idea was ever serious. Many read it as satire.",
+      "sources": [
+        "https://www.rmg.co.uk/stories/blog/sympathetic-vibrations",
+        "https://en.wikipedia.org/wiki/John_Harrison",
+        "https://www.lindahall.org/about/news/scientist-of-the-day/william-hogarth/",
+        "https://en.wikipedia.org/wiki/Longitude_rewards"
+      ]
+    },
+    {
+      "id": "longitude-3",
+      "title": "What you already know may be the missing piece",
+      "idea": [
+        "Experts tend to look for answers inside their own field. Someone who comes from outside brings different tools, and sometimes the missing piece is ordinary knowledge from another trade.",
+        "The leading scientists of the day hoped to find longitude in the sky, with better star tables and careful measurements of the moon. John Harrison had no university education. He was a carpenter who repaired clocks in his spare time, and he knew wood.",
+        "That sounded like a handicap. Sobel's story suggests it was closer to an advantage, because he kept noticing possibilities that the people around him had no reason to think about."
+      ],
+      "example": [
+        "Clocks of the time had an annoying weakness: oil. Moving metal parts needed it, and the oils available grew thick, thin or sticky with age and temperature. A clock's speed changed with the state of its oil.",
+        "Harrison built his early clocks almost entirely of wood, as a carpenter would. For parts that rubbed together he used lignum vitae, a dense tropical wood that is naturally greasy. It looks after its own lubrication. He also devised a new mechanism, nicknamed the grasshopper for the way its parts kick, which ran with almost no friction. His best clocks needed no oil at all.",
+        "He dealt with heat in the same practical spirit. Metals expand as they warm, and a longer pendulum swings more slowly. Brass expands more than steel, so Harrison combined rods of both in such a way that one change cancelled the other. The pendulum stayed the same length in summer and winter.",
+        "None of this began as an attack on longitude. It came from a man trying to make good clocks with the materials he understood. By the time he turned to the sea, he had already removed two of the biggest sources of error. Experts had concluded that a clock could not do the job, but they were picturing the clocks they knew. His clocks were something new."
+      ],
+      "try": "List three things you know well that have nothing to do with your current problem: a hobby, an old job, something your family does. Take each in turn and ask how a person who did that all day would approach the problem. A cook, a gardener and a parent of toddlers would each organise a messy project differently.",
+      "quiz": [
+        {
+          "q": "Why was lignum vitae so useful in a clock?",
+          "right": "It is naturally greasy, so it needs no oil",
+          "wrong": [
+            "It is the lightest wood there is",
+            "It expands in the heat"
+          ],
+          "why": "Oil that changed with age and temperature was a major cause of error."
+        },
+        {
+          "q": "How did Harrison keep a pendulum the same length?",
+          "right": "He paired brass and steel so their expansion cancelled out",
+          "wrong": [
+            "He kept the clock in a cold room",
+            "He shortened it by hand each summer"
+          ],
+          "why": "The two metals expand by different amounts, and he set them against each other."
+        },
+        {
+          "q": "What was Harrison's first trade?",
+          "right": "Carpentry",
+          "wrong": [
+            "Astronomy",
+            "Sailing"
+          ],
+          "why": "He followed his father into carpentry and mended clocks in his spare time."
+        }
+      ],
+      "moment": {
+        "year": 1713,
+        "title": "A carpenter builds a wooden clock",
+        "text": "John Harrison, about 20, finishes his first known clock. Its works are made almost entirely of wood."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/John_Harrison",
+        "https://en.wikipedia.org/wiki/Gridiron_pendulum",
+        "https://en.wikipedia.org/wiki/Lignum_vitae"
+      ]
+    },
+    {
+      "id": "longitude-4",
+      "title": "Be the first to find your own mistake",
+      "idea": [
+        "It is hard to question something you've spent years on, and harder still when others are pleased with it. Yet the person who made a thing is often the one best placed to see what is wrong with it.",
+        "Harrison comes across in Sobel's telling as almost painfully honest about his own machines. Praise didn't settle the matter for him. What counted was whether the clock was right.",
+        "This is different from being a perfectionist who can't let go. A perfectionist polishes details for ever. Harrison went looking for the fault that would matter most, and when he found one he acted on it, however much work it undid."
+      ],
+      "example": [
+        "In 1736 his first sea clock, now called H1, travelled to Lisbon and back. On the way home the ship's master believed they were nearing one part of the English coast. Harrison, going by his clock, said they were about sixty miles away from it. Harrison was right, and the master said so in writing.",
+        "He might have pressed for a full trial across the Atlantic and a claim on the great prize. What he received was £500 from the Board of Longitude to develop a better version.",
+        "He built that second clock, H2, over three years and tested it on land for two more. It was tougher and more compact than the first. War with Spain then kept it ashore, because nobody wanted it captured.",
+        "Then Harrison noticed something nobody else had. The swinging bars that kept time in both machines could be thrown off when a ship turned sharply. It was a flaw in the basic idea, and no amount of polishing would fix it. He stopped work on H2 and never sent it to sea. He began a third clock, with round balance wheels in place of bars.",
+        "It cost him years. It also meant that the error was found in a workshop and not by a crew on a dark night."
+      ],
+      "try": "Take something you've nearly finished and spend ten minutes as its toughest critic. Ask one question: \"If this fails, what will have caused it?\" Write down the first honest answer. If it points to a small repair, make it. If it points to the basic idea, better to know today.",
+      "quiz": [
+        {
+          "q": "What did Harrison find wrong with H2?",
+          "right": "A ship's sharp turns could upset its timekeeping",
+          "wrong": [
+            "It was too expensive to copy",
+            "It ran out of power in a day"
+          ],
+          "why": "The swinging bars were affected by turning, a fault in the design itself."
+        },
+        {
+          "q": "How did H1 prove itself on the way back from Lisbon?",
+          "right": "It gave a truer position than the ship's master had",
+          "wrong": [
+            "It survived falling overboard",
+            "It won a race against another ship"
+          ],
+          "why": "The master's reckoning was about sixty miles out, and he admitted it."
+        },
+        {
+          "q": "How was H2 tested at sea?",
+          "right": "It never was",
+          "wrong": [
+            "On a voyage to Jamaica",
+            "On a voyage to Spain"
+          ],
+          "why": "War kept it ashore at first, then Harrison himself gave up on the design."
+        }
+      ],
+      "moment": {
+        "year": 1736,
+        "title": "Harrison's clock goes to sea",
+        "text": "H1 sails to Lisbon and back, and corrects the ship's own reckoning by about sixty miles."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/John_Harrison"
+      ]
+    },
+    {
+      "id": "longitude-5",
+      "title": "The answer may be a different kind of thing",
+      "idea": [
+        "Steady improvement is powerful, but it keeps you on one road. Sometimes years of refining lead to a slightly better version of the wrong thing, and the real progress comes from changing what you're making.",
+        "The difficulty is that effort makes us loyal. The more we've put into an approach, the more natural it feels to add one more improvement.",
+        "It helps to separate the goal from the object. Harrison's goal was to know the time at sea. A large brass machine was only his first idea of how to do it. Once he saw the two as separate, he was free to try a different object."
+      ],
+      "example": [
+        "Harrison's first three sea clocks were large machines of brass, full of springs and balances. He worked on the third, H3, for around seventeen years. It contained brilliant inventions. Its bimetallic strip, two metals joined so that they bend with heat, went on to be used in thermostats. Its caged roller bearing is an ancestor of the bearings in modern machines. But H3 never kept time as well as he needed.",
+        "In the early 1750s he had a pocket watch made for his own use, to his own design. Watches were thought of as pretty but unreliable. This one did surprisingly well. Harrison saw what that meant: a small, fast-beating watch could shrug off a ship's movements better than a big, slow machine.",
+        "So in his sixties, after decades spent on large clocks, he started on a watch. H4 is about 13 centimetres across, like a very large pocket watch. In 1761 his son William took it across the Atlantic to Jamaica. After 81 days it was found to be just 5 seconds slow, once its known daily drift was allowed for.",
+        "The years on H3 were not simply wasted. Without them he might not have known what to put inside the watch, or recognised how good it was. Long roads that end badly can still teach you what to look for."
+      ],
+      "try": "Choose something you keep improving without getting the result you want: a routine, a spreadsheet, a way of studying. Ask what you'd build if you had to start today with all you've learned and none of what you've made. If the answer looks different, make a small, rough version of it.",
+      "quiz": [
+        {
+          "q": "What changed Harrison's mind about watches?",
+          "right": "One made to his own design kept surprisingly good time",
+          "wrong": [
+            "The King ordered him to make one",
+            "He ran out of brass"
+          ],
+          "why": "A watch made for his own use in the early 1750s did far better than watches were expected to."
+        },
+        {
+          "q": "How far out was H4 after 81 days on the way to Jamaica?",
+          "right": "About 5 seconds",
+          "wrong": [
+            "About 5 minutes",
+            "About an hour"
+          ],
+          "why": "That was after allowing for its known daily drift, and it meant an error of about one sea mile."
+        },
+        {
+          "q": "What came out of the disappointing H3?",
+          "right": "The bimetallic strip and the caged roller bearing",
+          "wrong": [
+            "The pendulum and the compass",
+            "The telescope and the sextant"
+          ],
+          "why": "Both ideas outlived the clock they were invented for."
+        }
+      ],
+      "moment": {
+        "year": 1761,
+        "title": "A watch crosses the Atlantic",
+        "text": "Harrison's H4 reaches Jamaica after 81 days, about five seconds out."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/John_Harrison",
+        "https://en.wikipedia.org/wiki/Marine_chronometer"
+      ]
+    },
+    {
+      "id": "longitude-6",
+      "title": "Being right is only half the work",
+      "idea": [
+        "A solution that only one person can make isn't yet a solution for everyone else. People need to trust it, afford it and be able to repeat it.",
+        "This is the bitter part of Sobel's story. Harrison had met the challenge. The people who held the prize wanted to know something else as well: could anybody else do it?",
+        "It's a frustrating question for an inventor, because it has nothing to do with whether the invention works. It is a fair question for everyone who would have to rely on it."
+      ],
+      "example": [
+        "After the Jamaica voyage, the Board of Longitude suggested that the result might have been luck, and asked for another trial. In 1764 the watch went to Barbados and passed again. The Board then offered half of the money, with the rest to follow once Harrison had explained the watch and shown that others could make it. In the meantime he had to hand the watch over for more testing on land.",
+        "To Harrison this was an insult. He felt the rules were being changed after he had won. He was in his late seventies when his case reached King George III, who tested one of the watches himself and took his side. In 1773 Parliament finally granted Harrison £8,750. He was 80.",
+        "Meanwhile, the awkward question was being answered. The watchmaker Larcum Kendall had spent over two years making an exact copy of H4. Captain James Cook took Kendall's copy on his second great voyage, from 1772 to 1775, through Antarctic cold and tropical heat. Cook started out doubtful and came home calling it \"our trusty friend the Watch\".",
+        "It was the copy that showed the first one was no fluke. Kendall's version cost £450, a serious sum, so later makers worked on simpler designs that ordinary captains could afford. Only then did Harrison's idea really change life at sea. A good idea had become a tool that other people could make, buy and trust."
+      ],
+      "try": "Think of something only you know how to do, at home or at work. Write the steps on one page and ask someone to follow them while you keep quiet. Every place where they hesitate shows you what you've been carrying in your head.",
+      "quiz": [
+        {
+          "q": "What did the Board want besides an accurate watch?",
+          "right": "Proof that other makers could build it",
+          "wrong": [
+            "A cheaper metal",
+            "A promise never to sell it abroad"
+          ],
+          "why": "One wonderful watch could not guide a whole navy."
+        },
+        {
+          "q": "Which timekeeper did Cook praise after his second voyage?",
+          "right": "Kendall's copy of H4",
+          "wrong": [
+            "Harrison's H1",
+            "Harrison's original H4"
+          ],
+          "why": "The copy, known as K1, went with Cook and showed the design could be repeated."
+        },
+        {
+          "q": "Who helped the elderly Harrison get his money?",
+          "right": "King George III",
+          "wrong": [
+            "Isaac Newton",
+            "Captain Cook"
+          ],
+          "why": "The King tested a watch himself and backed Harrison's appeal to Parliament."
+        }
+      ],
+      "moment": {
+        "year": 1775,
+        "title": "Cook comes home with a trusty friend",
+        "text": "After three years at sea, James Cook praises a copy of Harrison's watch. The design can be repeated."
+      },
+      "caveat": "Sobel tells this from Harrison's side. Many historians think the Board's demands were more reasonable than the book suggests, and that the astronomer Nevil Maskelyne was not the villain he appears to be.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Larcum_Kendall",
+        "https://en.wikipedia.org/wiki/Nevil_Maskelyne",
+        "https://www.lrb.co.uk/the-paper/v18/n21/simon-schaffer/our-trusty-friend-the-watch"
+      ]
+    }
+  ]
+}

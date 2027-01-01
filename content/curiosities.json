@@ -1,0 +1,129 @@
+[
+  {
+    "id": "bad-copper",
+    "title": "The angriest letter in Ur",
+    "guess": {
+      "q": "What is the world's oldest known customer complaint about?",
+      "right": "Poor-quality copper",
+      "wrong": [
+        "Sour beer",
+        "A lame donkey"
+      ]
+    },
+    "story": [
+      "Around 1750 BCE a man named Nanni pressed his fury into wet clay. He had paid a merchant called Ea-nasir for good copper ingots. His servant was shown bad ones and told, more or less, to take them or leave them.",
+      "Nanni sent messengers to get his money back. They were turned away rudely. So he wrote it all down in cuneiform, and that tablet now belongs to the British Museum.",
+      "The best part is where it turned up. Archaeologists found it in the ruins of what was probably Ea-nasir's own house, along with letters from other unhappy customers. He had kept them."
+    ],
+    "moment": {
+      "year": -1750,
+      "when": "about 1750 BCE",
+      "title": "A complaint about copper",
+      "text": "Nanni of Ur writes to the merchant Ea-nasir, who keeps the letter."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Complaint_tablet_to_Ea-n%C4%81%E1%B9%A3ir"
+    ]
+  },
+  {
+    "id": "emu-war",
+    "title": "The war against the emus",
+    "guess": {
+      "q": "In 1932 Australia sent soldiers with machine guns after 20,000 emus. Who came out ahead?",
+      "right": "The emus",
+      "wrong": [
+        "The soldiers",
+        "It was called off before a shot was fired"
+      ]
+    },
+    "story": [
+      "Many of the wheat farmers of Western Australia were veterans of the First World War. When about 20,000 emus arrived and began trampling their crops, they asked for a weapon they knew: machine guns.",
+      "The army sent Major Meredith, a small crew, two Lewis guns and 10,000 rounds. The emus scattered into small groups as soon as the shooting started, and proved astonishingly hard to stop. Meredith compared them to tanks.",
+      "After two attempts, with the newspapers laughing, the operation was dropped. Paying farmers a bounty and building better fences did far more."
+    ],
+    "moment": {
+      "year": 1932,
+      "title": "The Emu War",
+      "text": "Soldiers with machine guns take on 20,000 emus in Western Australia, and give up."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Emu_War"
+    ]
+  },
+  {
+    "id": "shortest-war",
+    "title": "The war that fitted before lunch",
+    "guess": {
+      "q": "How long did the shortest recorded war last?",
+      "right": "About 40 minutes",
+      "wrong": [
+        "About 6 hours",
+        "About 2 days"
+      ]
+    },
+    "story": [
+      "In August 1896 the Sultan of Zanzibar died suddenly and his relative Khalid moved straight into the palace. Britain, which controlled Zanzibar's affairs, had someone else in mind. It gave Khalid until nine o'clock on the morning of 27 August to leave.",
+      "He stayed, and barricaded himself in with his guards. Just after nine, British warships in the harbour opened fire on the largely wooden palace. Between 38 and 45 minutes later it was over. Around 500 Zanzibari men and women had been killed or wounded, against one British sailor injured.",
+      "Khalid slipped away to the German consulate. Britain put its own choice on the throne that same day."
+    ],
+    "moment": {
+      "year": 1896,
+      "title": "The shortest war",
+      "text": "Britain and Zanzibar are at war for about 40 minutes."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Anglo-Zanzibar_War"
+    ]
+  },
+  {
+    "id": "dead-pope-trial",
+    "title": "The pope who stood trial after he died",
+    "guess": {
+      "q": "In 897 a pope put his predecessor Formosus on trial. What was unusual about the accused?",
+      "right": "He had been dead for months",
+      "wrong": [
+        "He was nine years old",
+        "He was a statue"
+      ]
+    },
+    "story": [
+      "Pope Stephen VI had the body of Formosus, dead for about nine months, dug up, dressed in papal robes and propped on a throne in a Rome basilica. A deacon was told to answer for him.",
+      "The corpse was accused of perjury and of becoming pope illegally. It was found guilty. His acts as pope were cancelled, the three fingers he had used for blessings were cut off, and the body ended up in the river Tiber.",
+      "Romans were appalled. Within months Stephen had been thrown into prison, where he was strangled. Formosus was later reburied in St Peter's with honour."
+    ],
+    "moment": {
+      "year": 897,
+      "title": "The Cadaver Synod",
+      "text": "A dead pope is put on trial in Rome and found guilty."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cadaver_Synod"
+    ]
+  },
+  {
+    "id": "antikythera",
+    "title": "The computer in the shipwreck",
+    "guess": {
+      "q": "In 1901 divers brought up a lump of corroded bronze from a Greek wreck. What was inside?",
+      "right": "Dozens of interlocking gears",
+      "wrong": [
+        "A set of surgical tools",
+        "A musical instrument"
+      ]
+    },
+    "story": [
+      "It sat in a museum in Athens as an unpromising lump until someone noticed a gear wheel in it. That made no sense: the ship had sunk around 60 BCE.",
+      "X-rays and scans have since shown a hand-cranked machine with at least 30 bronze gears. Turn the handle and its pointers showed the movements of the sun and moon, predicted eclipses decades ahead, and even tracked the four-year cycle of the Greek games.",
+      "Nothing as complex is known from the next thousand years or more. Whoever built it can hardly have been making their first one, yet no other has ever been found."
+    ],
+    "moment": {
+      "year": -100,
+      "when": "about 100 BCE",
+      "title": "The Antikythera mechanism",
+      "text": "A Greek workshop builds a geared model of the heavens. It sinks with a ship and is found in 1901."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Antikythera_mechanism"
+    ]
+  }
+]

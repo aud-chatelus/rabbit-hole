@@ -1,0 +1,152 @@
+[
+  {
+    "id": "pluto",
+    "videoId": "4XVgg8bJjiU",
+    "title": "Pluto Is Stranger Than We Ever Imagined",
+    "channel": "NOVA PBS",
+    "channelId": "UCjHz5SVHeMT0AViCYZvsGDA",
+    "seconds": 3261,
+    "embeddable": true,
+    "countries": 249,
+    "checked": "2026-12-31",
+    "hook": "For 85 years the best picture of Pluto was a smudge. Then a spacecraft the size of a piano spent nine and a half years racing towards it, with one chance to look as it shot past. Nobody knew what was there.",
+    "quiz": [
+      {
+        "q": "Who suggested the name Pluto?",
+        "right": "An eleven-year-old schoolgirl in Oxford",
+        "wrong": [
+          "The astronomer who found it",
+          "A Roman historian"
+        ],
+        "why": "Venetia Burney, who loved classical myths, suggested it in 1930."
+      },
+      {
+        "q": "What are Pluto's mountains made of?",
+        "right": "Water ice",
+        "wrong": [
+          "Granite",
+          "Iron"
+        ],
+        "why": "At Pluto's temperatures, water ice is as hard as rock. Softer nitrogen ice fills the plains."
+      },
+      {
+        "q": "What did New Horizons carry in memory of Pluto's discoverer?",
+        "right": "Some of his ashes",
+        "wrong": [
+          "His telescope lens",
+          "A recording of his voice"
+        ],
+        "why": "About 30 grams of Clyde Tombaugh's ashes are on board."
+      }
+    ],
+    "moment": {
+      "year": 2015,
+      "title": "First close look at Pluto",
+      "text": "New Horizons flies past after nine and a half years and finds ice mountains and a giant pale heart."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/New_Horizons",
+      "https://en.wikipedia.org/wiki/Pluto"
+    ]
+  },
+  {
+    "id": "gobekli-tepe",
+    "videoId": "gyQqodlfLiA",
+    "title": "Stone Age Temple Mystery",
+    "channel": "NOVA PBS",
+    "channelId": "UCjHz5SVHeMT0AViCYZvsGDA",
+    "seconds": 3234,
+    "embeddable": true,
+    "countries": 234,
+    "checked": "2026-12-31",
+    "hook": "On a Turkish hilltop stand carved stone pillars more than six thousand years older than Stonehenge. They were raised by people with no metal tools, no pottery and no writing. So what were they doing up there?",
+    "quiz": [
+      {
+        "q": "Roughly when were people living at Göbekli Tepe?",
+        "right": "From about 9500 BCE",
+        "wrong": [
+          "From about 2500 BCE",
+          "From about 500 CE"
+        ],
+        "why": "It was inhabited from around 9500 BCE to at least 8000 BCE."
+      },
+      {
+        "q": "What shape are its famous pillars?",
+        "right": "Like a letter T",
+        "wrong": [
+          "Like a pyramid",
+          "Like a ring"
+        ],
+        "why": "The T-shaped pillars, many with carved animals, are typical of this region."
+      },
+      {
+        "q": "How did the people there get drinking water?",
+        "right": "They caught rainwater in cisterns cut into the rock",
+        "wrong": [
+          "They dug deep wells",
+          "They piped it from a river"
+        ],
+        "why": "Carved channels led rain into cisterns that held at least 150 cubic metres."
+      }
+    ],
+    "moment": {
+      "year": -9500,
+      "when": "about 9500 BCE",
+      "title": "Pillars at Göbekli Tepe",
+      "text": "Hunter-gatherers begin building great stone circles in what is now Turkey."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe"
+    ]
+  },
+  {
+    "id": "annie-oakley",
+    "videoId": "FEne2NSQMSw",
+    "title": "The True Story of Annie Oakley",
+    "channel": "American Experience | PBS",
+    "channelId": "UC5zrlRzhT_cFI9zT6uQSijg",
+    "seconds": 3212,
+    "embeddable": true,
+    "countries": 249,
+    "checked": "2026-12-31",
+    "hook": "She learned to shoot to feed a hungry family. By her twenties she was one of the most famous women in America, adopted by a Lakota chief and performing for queens. The real life is better than the legend.",
+    "quiz": [
+      {
+        "q": "How did Annie meet her husband, Frank Butler?",
+        "right": "She beat him in a shooting match",
+        "wrong": [
+          "He taught her to ride",
+          "They were neighbours as children"
+        ],
+        "why": "Butler was a travelling marksman. He lost the bet, and later married her."
+      },
+      {
+        "q": "What did her hunting pay for when she was fifteen?",
+        "right": "The mortgage on her mother's farm",
+        "wrong": [
+          "A ticket to London",
+          "Her own theatre"
+        ],
+        "why": "She sold the game she shot, and it cleared the family's debt."
+      },
+      {
+        "q": "Which show made her a star?",
+        "right": "Buffalo Bill's Wild West",
+        "wrong": [
+          "Barnum's circus",
+          "The Ziegfeld Follies"
+        ],
+        "why": "She joined in 1885 and became one of its main attractions."
+      }
+    ],
+    "moment": {
+      "year": 1885,
+      "title": "Annie Oakley joins the Wild West show",
+      "text": "A sharpshooter from a poor Ohio farm becomes a star of Buffalo Bill's show."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Annie_Oakley",
+      "https://www.pbs.org/wgbh/americanexperience/films/oakley/"
+    ]
+  }
+]
