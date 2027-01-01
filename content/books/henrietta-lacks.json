@@ -1,0 +1,293 @@
+{
+  "id": "henrietta-lacks",
+  "title": "The Immortal Life of Henrietta Lacks",
+  "author": "Rebecca Skloot",
+  "year": 2010,
+  "about": "Cells from one woman changed modern medicine. Nobody asked her, and for over twenty years nobody told her family.",
+  "lessons": [
+    {
+      "id": "henrietta-lacks-1",
+      "title": "There's a person behind the sample",
+      "idea": [
+        "Science likes short names. A label on a tube is quick to write and easy to file. But a label also makes it possible to forget where something came from, and who.",
+        "For decades, students all over the world worked with cells called HeLa. If they asked about the name, many were told that it came from a Helen Lane, or a Helen Larson. Both were wrong. Rebecca Skloot heard the real name from a biology teacher when she was sixteen. She asked who the woman had been. The teacher knew almost nothing.",
+        "That question took her about ten years to answer, and the answer became this book."
+      ],
+      "example": [
+        "Henrietta Lacks was born in Virginia in 1920 and grew up in a family of tobacco farmers. She married, moved to the Baltimore area and had five children. People who knew her remembered that she loved to dance, kept her toenails painted red, and would cook for anybody who came to the door.",
+        "In January 1951 she went to Johns Hopkins Hospital, one of the few in the area that treated Black patients. She had felt a knot inside her. It was cervical cancer. During her treatment, a surgeon took a small piece of the tumour and sent it to a laboratory down the hall. Nobody mentioned it to her.",
+        "The head of the laboratory, George Gey, had been trying for years to keep human cells alive outside the body. They always died. Hers didn't. They doubled about every 24 hours, and they kept going. They were the first human cells that could be grown without end.",
+        "Henrietta died in October of that year. She was 31. Her cells were already on their way to other laboratories, with the first two letters of her first name and her last name written on the side.",
+        "Skloot gives us both stories, side by side. In one chapter you're in a laboratory where something wonderful is happening. In the next, you're in a kitchen with the children of a woman who went to hospital and didn't come back. You can't read one without thinking of the other."
+      ],
+      "try": "Choose something ordinary that you'll use today: a medicine, a tool, a recipe, a road. Spend five minutes finding out the name of one person behind it. Say the name to someone else.",
+      "quiz": [
+        {
+          "q": "Where does the name HeLa come from?",
+          "right": "The first letters of Henrietta Lacks",
+          "wrong": [
+            "A scientist called Helen Lane",
+            "The Greek word for life"
+          ],
+          "why": "For years, the wrong name was passed around, and it hid the real person."
+        },
+        {
+          "q": "What was so unusual about her cells in the laboratory?",
+          "right": "They kept on dividing when others died",
+          "wrong": [
+            "They glowed",
+            "They never needed any food"
+          ],
+          "why": "They doubled about once a day and became the first human cell line that didn't die out."
+        },
+        {
+          "q": "What was Henrietta told about the sample that was taken?",
+          "right": "Nothing",
+          "wrong": [
+            "That it would help to make vaccines",
+            "That it would be sold"
+          ],
+          "why": "Asking wasn't normal at that time, for any patient."
+        }
+      ],
+      "moment": {
+        "year": 1951,
+        "title": "Henrietta Lacks's cells begin to grow",
+        "text": "At a hospital in Baltimore, a sample taken without asking becomes the first human cell line that doesn't die."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Henrietta_Lacks",
+        "https://en.wikipedia.org/wiki/HeLa",
+        "https://en.wikipedia.org/wiki/The_Immortal_Life_of_Henrietta_Lacks"
+      ]
+    },
+    {
+      "id": "henrietta-lacks-2",
+      "title": "Share it and watch it grow",
+      "idea": [
+        "When you have something that nobody else has, it's natural to hold on to it. George Gey did the opposite. When he saw that these cells would grow, he sent them to any scientist who asked. As far as we know, he never made money from them.",
+        "His generosity had an enormous effect. Before this, each laboratory had to work with its own cells, which soon died, so nobody could easily check another person's results. Now everyone could ask questions of the same cells.",
+        "It's an inspiring story, and it has a shadow. He was giving away something which wasn't entirely his to give."
+      ],
+      "example": [
+        "The first great test came quickly. In the early 1950s, polio was paralysing thousands of children every summer. Jonas Salk had a vaccine that looked promising, but it had to be tested on a huge scale, and that needed a huge number of cells.",
+        "HeLa cells could be infected with polio, and they grew fast. In 1953, a factory to produce them was set up at the Tuskegee Institute, a famous Black college in Alabama. Black scientists and technicians there grew HeLa cells by the billion and sent them to laboratories around the country. The vaccine was declared safe in 1955.",
+        "It didn't stop there. HeLa cells went up into space to show what happens to human cells without gravity. They've been used in research into cancer, HIV and the human chromosomes, and by 2009 more than 60,000 scientific papers had been written about research that used them.",
+        "Skloot doesn't let us enjoy this without thinking. While one group of Black Americans at Tuskegee helped to save lives with these cells, a notorious study at the same place was watching Black men with syphilis go untreated. And Henrietta's own children knew nothing about any of it.",
+        "Sharing did a great deal of good, and it's hard to imagine modern medicine without it. So would one letter to her family have done.",
+        "It would have cost a stamp. The book keeps coming back to small things like that, which nobody did because nobody had thought of them as a person's story."
+      ],
+      "try": "Think of something you know or have made that would be useful to others: notes, a template, a recipe, a contact. Send it to one person today without being asked. If someone else helped to make it, say so.",
+      "quiz": [
+        {
+          "q": "What did George Gey do with the cells?",
+          "right": "He sent them to other scientists",
+          "wrong": [
+            "He sold them to a drug company",
+            "He kept them secret"
+          ],
+          "why": "They spread quickly through the world's laboratories because he gave them away."
+        },
+        {
+          "q": "What were HeLa cells first needed for on a huge scale?",
+          "right": "Testing the polio vaccine",
+          "wrong": [
+            "Making perfume",
+            "Feeding laboratory mice"
+          ],
+          "why": "The cells could be infected with polio and grew fast enough for mass testing."
+        },
+        {
+          "q": "Why did it help that everyone had the same cells?",
+          "right": "Scientists could check each other's results",
+          "wrong": [
+            "It was cheaper to post them",
+            "The cells were prettier"
+          ],
+          "why": "Before that, every laboratory worked with its own short-lived samples."
+        }
+      ],
+      "moment": {
+        "year": 1953,
+        "title": "A factory for HeLa cells opens at Tuskegee",
+        "text": "Black scientists in Alabama grow cells by the billion to test the polio vaccine."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/HeLa",
+        "https://en.wikipedia.org/wiki/George_Otto_Gey",
+        "https://en.wikipedia.org/wiki/Henrietta_Lacks"
+      ]
+    },
+    {
+      "id": "henrietta-lacks-3",
+      "title": "Ask, even when you don't have to",
+      "idea": [
+        "In 1951, no rule said that a doctor must ask before keeping a piece of tissue for research. It was done all the time. By the standards of the day, nobody had broken the law.",
+        "Skloot's book makes you feel how little that answers. \"It was allowed\" and \"it was right\" are two different sentences. Henrietta's family didn't mainly want to know whether a rule had been broken. They wanted to know why nobody had said anything.",
+        "Asking takes a minute. Being left out can hurt for generations."
+      ],
+      "example": [
+        "The family found out more than twenty years later, and almost by accident. In the early 1970s, researchers contacted them and asked for blood samples. It wasn't to tell them anything. HeLa cells had got into other laboratories' samples, and the scientists wanted the family's DNA to help sort out the mess.",
+        "The family didn't understand what was going on. Some of them thought that they were being tested for the cancer that had killed their mother. They waited for results that never came. Her daughter Deborah spent years wondering whether some part of her mother was still alive and could feel pain.",
+        "There was also the matter of money. Companies were selling HeLa cells, while some of Henrietta's children couldn't afford health insurance. They found that hard to understand, and it's hard to explain.",
+        "The law has changed since then. In the United States, rules on research with people became much stricter from the 1970s on. But what happens with tissue that's left over from ordinary treatment is still debated. In 1990, a court in California decided that a patient named John Moore didn't own the cells that his doctor had used to develop a product, although it said that the doctor should have told him.",
+        "When Skloot first telephoned, Deborah was hopeful and then afraid. Reporters had come before, and the family had been let down. It took a great many patient calls before they trusted each other. Skloot promised not to hide anything, and the two women ended up going through the records together."
+      ],
+      "try": "Before you share something about somebody else today, such as a photo, a story or a phone number, ask them first. Do it even if you're sure that they'd say yes. Notice how they react to being asked.",
+      "quiz": [
+        {
+          "q": "Did doctors break a rule in 1951 by not asking Henrietta?",
+          "right": "No, asking wasn't required at the time",
+          "wrong": [
+            "Yes, and they were fined",
+            "Yes, but they were forgiven"
+          ],
+          "why": "That's exactly why the book separates what was allowed from what was right."
+        },
+        {
+          "q": "Why did researchers contact her family in the 1970s?",
+          "right": "They wanted blood samples to sort out contaminated cells",
+          "wrong": [
+            "To apologise",
+            "To give them money"
+          ],
+          "why": "The family was asked for more without having been told about the cells."
+        },
+        {
+          "q": "What did the court say in the case of John Moore?",
+          "right": "He didn't own the cells, but he should have been told",
+          "wrong": [
+            "He owned them completely",
+            "His doctor had done nothing wrong"
+          ],
+          "why": "It shows that the question of who owns tissue isn't simple."
+        }
+      ],
+      "moment": {
+        "year": 1973,
+        "title": "The Lacks family hears from the laboratory",
+        "text": "More than twenty years after Henrietta's death, scientists ask her family for blood and explain very little."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Immortal_Life_of_Henrietta_Lacks",
+        "https://en.wikipedia.org/wiki/Henrietta_Lacks",
+        "https://en.wikipedia.org/wiki/Moore_v._Regents_of_the_University_of_California",
+        "https://en.wikipedia.org/wiki/HeLa"
+      ]
+    },
+    {
+      "id": "henrietta-lacks-4",
+      "title": "Check what you're really working with",
+      "idea": [
+        "Careful people can do perfect work on the wrong thing. They follow every step, and they measure exactly. But if the label on the bottle is wrong, all of it is worthless.",
+        "The story of HeLa contains one of science's great warnings about this. The very quality that made the cells so useful, their will to grow, also made them dangerous to everybody else's experiments.",
+        "We like to check our methods. It's much less comfortable to check what we've taken for granted from the start."
+      ],
+      "example": [
+        "HeLa cells are tough. They can float on a speck of dust or travel on an unwashed glove. If a single one lands in another dish, it can outgrow whatever was there. After a while, the dish labelled \"breast\" or \"kidney\" contains nothing but HeLa.",
+        "In 1966, a geneticist named Stanley Gartler stood up at a conference and said that he had looked at 18 of the most used human cell lines. They looked genetically identical, and they all carried the same rare marker, one found almost only in people with African ancestry. So did HeLa. Many of the other samples were supposed to have come from white patients.",
+        "The people in the room didn't enjoy hearing that. Some had spent years and a great deal of money on studies of, say, liver cells that had never been liver cells. It was easier to doubt Gartler than to go home and check. The problem went on for years, and it still hasn't gone away: researchers keep a public list of cell lines that are known to be something else.",
+        "Nobody had been lazy. It had simply not occurred to them to doubt the label.",
+        "The same happens on a smaller scale to all of us. We argue for an hour and then find that we were talking about two different things. We follow directions very precisely from the wrong station.",
+        "It helps to have someone like Gartler around. He came from outside the field, he had no stake in the answer, and he used a test that others hadn't thought of using. If you can, show your work to a person like that before you've spent years on it, and be polite to them if they bring bad news."
+      ],
+      "try": "Take something you're working on and ask, \"What am I assuming without ever having checked it?\" Choose the assumption that would do the most damage if it were wrong. Spend ten minutes checking it today.",
+      "quiz": [
+        {
+          "q": "How did HeLa cells spoil other experiments?",
+          "right": "They got into other dishes and took over",
+          "wrong": [
+            "They gave off poison",
+            "They couldn't be seen"
+          ],
+          "why": "They grow so strongly that a single one can outgrow what was there before."
+        },
+        {
+          "q": "What did Stanley Gartler show in 1966?",
+          "right": "Many different cell lines were really HeLa",
+          "wrong": [
+            "HeLa cells were dying",
+            "The cells came from Helen Lane"
+          ],
+          "why": "All 18 of the lines he tested carried the same rare marker."
+        },
+        {
+          "q": "Why was the warning hard to accept?",
+          "right": "It meant that years of work might be worthless",
+          "wrong": [
+            "It was written in Latin",
+            "Gartler had no evidence"
+          ],
+          "why": "It's easier to doubt the messenger than to check your own foundations."
+        }
+      ],
+      "moment": {
+        "year": 1966,
+        "title": "The wrong cells in the dish",
+        "text": "Stanley Gartler warns that many famous cell lines have been taken over by HeLa."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/HeLa",
+        "https://en.wikipedia.org/wiki/Stanley_Gartler",
+        "https://en.wikipedia.org/wiki/List_of_contaminated_cell_lines"
+      ]
+    },
+    {
+      "id": "henrietta-lacks-5",
+      "title": "It's late, but not too late",
+      "idea": [
+        "Some wrongs can't be undone. Henrietta Lacks can't be asked. Because of that, it's tempting to say that it was all long ago and that nothing can be done now.",
+        "The years after Skloot's book suggest something else. People started to act, one after the other. Not one of those steps puts everything right. Each of them was still worth taking.",
+        "Repair usually begins with something simple, which is to say clearly what happened, and to use the person's name."
+      ],
+      "example": [
+        "When the book came out in 2010, Henrietta was still lying in a grave without a headstone in Virginia. A doctor named Roland Pattillo, who had once worked with George Gey, paid for one that year. It's shaped like a book. Her grandchildren wrote the words.",
+        "In 2013, scientists in Germany published the complete genome of HeLa cells on the internet without asking anybody. It contained information about her living relatives. This time there was an outcry. The data was taken down, and the US National Institutes of Health sat down with the family. They agreed that researchers would have to apply to see it, and that members of the family would be on the committee that looks at the requests.",
+        "It was the first time in 62 years that they'd been given a say.",
+        "Then there was the money. Her estate took a large laboratory company, Thermo Fisher, to court for having made profits from the cells. In 2023, on what would have been her 103rd birthday, the family announced a settlement. Another, with the drug company Novartis, followed in 2026. What was agreed hasn't been made public.",
+        "Skloot also set up a foundation, which has given grants to members of the family and to others who were used in research without their consent.",
+        "There's a high school named after her now, and a historical marker in the town where she grew up. Students who ask their biology teacher about the name HeLa have a good chance of hearing the right one, and something about the woman it belonged to. When Skloot asked the same question at sixteen, she got almost no answer at all."
+      ],
+      "try": "Is there somebody you never thanked, or never apologised to, because you think it's too late by now? Write them two sentences. Say what happened and use their name. You don't need to ask for anything in return.",
+      "quiz": [
+        {
+          "q": "What did the agreement in 2013 give the family?",
+          "right": "A say in who sees the HeLa genome",
+          "wrong": [
+            "Ownership of every cell",
+            "A new laboratory"
+          ],
+          "why": "Two members of the family joined the committee that looks at requests."
+        },
+        {
+          "q": "What happened in the year the book was published?",
+          "right": "Henrietta got a headstone",
+          "wrong": [
+            "The cells were destroyed",
+            "The hospital closed"
+          ],
+          "why": "It was paid for by a doctor who had worked with George Gey."
+        },
+        {
+          "q": "What does the story suggest about old wrongs?",
+          "right": "Late steps can still be worth taking",
+          "wrong": [
+            "Nothing can be done after fifty years",
+            "Money settles everything"
+          ],
+          "why": "None of the steps put everything right, but each of them mattered to the family."
+        }
+      ],
+      "moment": {
+        "year": 2013,
+        "title": "The Lacks family gets a say",
+        "text": "After 62 years, Henrietta's relatives help to decide who may use her genetic code."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Henrietta_Lacks",
+        "https://www.nytimes.com/2013/08/08/science/after-decades-of-research-henrietta-lacks-family-is-asked-for-consent.html",
+        "https://www.pbs.org/newshour/science/novartis-settles-with-henrietta-lacks-estate-over-use-of-her-cancer-cells-to-advance-medicine"
+      ]
+    }
+  ]
+}

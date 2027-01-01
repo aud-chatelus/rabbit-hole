@@ -1,0 +1,278 @@
+{
+  "id": "digital-minimalism",
+  "title": "Digital Minimalism",
+  "author": "Cal Newport",
+  "year": 2019,
+  "about": "A computer scientist who never joined social media on how to decide what your phone is for, before it decides for you.",
+  "lessons": [
+    {
+      "id": "digital-minimalism-1",
+      "title": "It isn't a fair fight",
+      "idea": [
+        "If you've tried to use your phone less and failed, you probably blamed yourself. Newport would like you to look at who's on the other side. Many apps are free because your attention is what's being sold. The longer you look, the more they earn, so a great many clever people work on making you look longer.",
+        "This doesn't mean that the phone is evil or that you're helpless. It means that willpower alone is a weak plan. You're trying to win by being strong against something that's been designed to wear you down.",
+        "Once you see that, you can stop feeling guilty and start to change the set-up."
+      ],
+      "example": [
+        "One of their tools is surprise. A reward that comes every time gets boring. A reward that comes sometimes, when you can't tell when, is very hard to leave alone. Psychologists have known this for a long time, and slot machines are built on it.",
+        "Pull down to refresh, and there might be something good there. Mostly there isn't. That \"might\" is what brings you back. Newport says that the like button made this much stronger. Before it existed, you visited a site to see what your friends were up to. Afterwards, there was a new reason to check all day long: what do people think of me?",
+        "The other tool is approval. We care a great deal about what our group thinks, and for good reason, because for most of history our lives depended on it. A little red number speaks to that very old part of us.",
+        "None of this was on the box. Most people signed up for something small, such as keeping in touch with old classmates, and years later found that it was taking up hours of each day. Nobody ever sat down and decided that.",
+        "That last point is Newport's real complaint. He doesn't say that these tools are useless. He says that we've lost control of how much of our lives they get.",
+        "Losing control is a strange thing to get used to. We'd never accept it from a lamp or a washing machine."
+      ],
+      "try": "Open the settings of the app that you check most. Turn off every notification that isn't from a real person who's trying to reach you. Leave it like that for three days and see what you miss.",
+      "quiz": [
+        {
+          "q": "Why are unpredictable rewards so hard to ignore?",
+          "right": "You never know if the next check will be the good one",
+          "wrong": [
+            "They're larger than others",
+            "They only come at night"
+          ],
+          "why": "Something that might be there keeps us checking more than something that always is."
+        },
+        {
+          "q": "What did the like button change, according to Newport?",
+          "right": "It gave people a reason to keep checking what others think of them",
+          "wrong": [
+            "It made sites faster",
+            "It stopped arguments"
+          ],
+          "why": "Looking at friends' news takes a few minutes. Looking for approval can go on all day."
+        },
+        {
+          "q": "What is Newport's main complaint?",
+          "right": "We've lost control over how much time these tools take",
+          "wrong": [
+            "Phones are too expensive",
+            "The internet has no use"
+          ],
+          "why": "He's concerned about who decides, you or the app."
+        }
+      ],
+      "moment": {
+        "year": 2009,
+        "title": "The like button arrives",
+        "text": "Facebook adds a small thumb, and checking your phone gets a new reason."
+      },
+      "sources": [
+        "https://www.artofmanliness.com/podcast/digital-minimalism-cal-newport/",
+        "https://readingraphics.com/book-summary-digital-minimalism/",
+        "https://en.wikipedia.org/wiki/Like_button"
+      ]
+    },
+    {
+      "id": "digital-minimalism-2",
+      "title": "Thirty days off, then choose",
+      "idea": [
+        "The usual advice is to cut down a little. Delete one app, or set a limit of an hour. Newport thinks that this rarely lasts, because everything else stays as it was, and the old habits grow back.",
+        "He suggests something bolder that only needs to be done once. Take thirty days off from all the technology in your life that's optional. Then start again with nothing, and let things back in only if they earn their place.",
+        "It's less like a diet and more like emptying a cupboard. It's much easier to see what you need when everything is out on the floor."
+      ],
+      "example": [
+        "\"Optional\" has a clear meaning here. If stopping would harm your job or cut you off from people who rely on you, keep it, perhaps with a rule about when you use it. All the rest can wait a month. Social media goes, and so do the news sites and the videos that you don't remember having chosen.",
+        "Newport tried this out with around 1,600 volunteers. Many told him that the first week or two was unpleasant. They reached for the phone without thinking and found nothing there. Then the itch faded.",
+        "The part that mattered came next. Those who did well filled the empty time with something. They read books again, knitted, joined sports teams, wrote poetry. Those who only tried to hold out, with nothing to put in its place, usually gave up. Thirty days of nothing is very long.",
+        "At the end, you go through things one at a time. Does this support something that I care about deeply? Is it the best way to do that? And how exactly will I use it, and when? Something that only offers \"some benefit\" doesn't pass.",
+        "Many people came back to a service they had been sure they needed, and found that they didn't want it any more."
+      ],
+      "try": "You don't need to start the thirty days today. Write down two lists. First, what you'd switch off. Second, and this matters more, five things you'd like to do with the time. If the second list is empty, begin with that one.",
+      "quiz": [
+        {
+          "q": "Why does Newport prefer a full break to cutting down?",
+          "right": "Old habits grow back if everything else stays the same",
+          "wrong": [
+            "It sounds more impressive",
+            "Small steps are forbidden"
+          ],
+          "why": "Starting from zero lets you choose what comes back."
+        },
+        {
+          "q": "What did successful volunteers have in common?",
+          "right": "They filled the time with other activities",
+          "wrong": [
+            "They had the strongest will",
+            "They threw away their phones"
+          ],
+          "why": "Those who simply held out, with nothing to replace it, tended to give up."
+        },
+        {
+          "q": "What has to be true for an app to come back?",
+          "right": "It supports something you care deeply about and is the best way to do so",
+          "wrong": [
+            "It's free",
+            "Your friends all use it"
+          ],
+          "why": "\"Some benefit\" isn't enough, because nearly everything offers that."
+        }
+      ],
+      "caveat": "The 1,600 people were volunteers who reported on themselves. It wasn't a controlled experiment, so treat the results as encouraging stories, not as proof.",
+      "sources": [
+        "https://www.artofmanliness.com/podcast/digital-minimalism-cal-newport/",
+        "https://www.nbcnews.com/better/lifestyle/digital-decluttering-ncna969936",
+        "https://calnewport.com/on-digital-minimalism/"
+      ]
+    },
+    {
+      "id": "digital-minimalism-3",
+      "title": "First decide what matters, then look at the gadget",
+      "idea": [
+        "When something new comes along, we ask, \"Is there anything good about it?\" There always is. So it comes in, and the next one does too, until our days are full of things that are each a little bit useful.",
+        "Newport suggests turning the question around. Start with what you care about most. Then ask whether this thing helps, harms or makes no difference. It's the same gadget, but the answer is often different.",
+        "To show that it can be done, he points to a group of people whom most of us get wrong."
+      ],
+      "example": [
+        "We tend to think that the Amish simply stopped the clock in the 18th century. They didn't. In their communities you can find solar panels, diesel engines and modern farming methods. In many of them you won't find a car in the yard or a telephone in the kitchen.",
+        "It looks inconsistent until you know the question they ask. What matters most to them is that the community holds together. So when something new appears, someone may be allowed to try it, and the others watch. Does it bring us closer, or does it pull us apart?",
+        "A car makes it easy to spend Sunday somewhere else, so they don't own one, although many will accept a lift. A phone in the house interrupts the people who are in the room, so some communities have a shared one in a small hut by the road.",
+        "You don't need to agree with their answers. Newport doesn't suggest that we should live like them, and their way of life has costs, especially for those who don't fit in. What he admires is that they decide on purpose, and that they accept some inconvenience for the sake of something they value more.",
+        "Most of us have never had that conversation, even with ourselves. We know what our phones can do. We haven't said what they're for.",
+        "A phone with no purpose will always find one for you."
+      ],
+      "try": "Write down the one thing that you most want your evenings to be about. Now look at the three apps that you use most in the evening. Next to each, write \"helps\", \"harms\" or \"neither\". Move one \"harms\" off your home screen tonight.",
+      "quiz": [
+        {
+          "q": "How do the Amish decide on a new technology, in Newport's account?",
+          "right": "They ask whether it strengthens their community",
+          "wrong": [
+            "They refuse everything after 1800",
+            "They ask whether it's cheap"
+          ],
+          "why": "They may even let someone try it first and watch what happens."
+        },
+        {
+          "q": "Why is \"does it have any benefit?\" a weak question?",
+          "right": "Nearly everything has some benefit",
+          "wrong": [
+            "It's too hard to answer",
+            "Benefits can't be seen"
+          ],
+          "why": "It lets everything in, one small advantage at a time."
+        },
+        {
+          "q": "What does Newport admire about this approach?",
+          "right": "Choosing on purpose",
+          "wrong": [
+            "Living without electricity",
+            "Saving money"
+          ],
+          "why": "He likes the way that they decide, without asking us to copy their decisions."
+        }
+      ],
+      "caveat": "Amish communities vary a lot, and each sets its own rules. What's described here is a general pattern.",
+      "sources": [
+        "https://www.artofmanliness.com/podcast/digital-minimalism-cal-newport/",
+        "https://en.wikipedia.org/wiki/Amish",
+        "https://calnewport.com/on-digital-minimalism/"
+      ]
+    },
+    {
+      "id": "digital-minimalism-4",
+      "title": "Be alone with your own thoughts",
+      "idea": [
+        "Newport uses the word solitude in an unusual way. It doesn't mean being far away from people. It means that your mind is free from the input of other minds. You can have it on a crowded train, if you're looking out of the window. You can be all alone on a mountain and not have it, if there's a podcast in your ears.",
+        "Until recently, everyone had some of this each day without trying. You waited for the bus, and there was nothing to do. Now we can fill every gap, and many of us do.",
+        "He worries about what gets lost. It's in those gaps that we make sense of what happened, notice how we feel, and have our own ideas."
+      ],
+      "example": [
+        "His example is Abraham Lincoln. In the middle of the Civil War, the White House was full of people from morning till night who wanted jobs, favours and decisions. From 1862, in the warm months, Lincoln lived with his family in a cottage on a hill a few miles away, and travelled to work each day.",
+        "He wasn't always alone there, as soldiers were camped close by and visitors found their way to him. But there were the rides back and forth, and there were quiet evenings. During that first summer at the cottage, he worked on the first version of the Emancipation Proclamation, which would declare the enslaved people in the rebel states free.",
+        "Nobody can say that the cottage wrote it. But a decision of that size needs room, and he had made sure that he had some.",
+        "You don't need a cottage. Newport suggests leaving the phone at home from time to time, or going for long walks without anything in your ears. He also recommends writing yourself a letter when you've got something difficult to work out. It's a way of being alone with a thought for long enough to see what it is.",
+        "At first it may feel dull, or even a little uncomfortable. That's normal. A mind that's used to being fed all day takes some time to start making its own conversation again."
+      ],
+      "try": "Take a walk of fifteen minutes today with your phone switched off or left at home. Don't try to think about anything in particular. When you get back, write down the one thought that kept coming back.",
+      "quiz": [
+        {
+          "q": "What does Newport mean by solitude?",
+          "right": "Being free from other people's input",
+          "wrong": [
+            "Living far from others",
+            "Not speaking"
+          ],
+          "why": "You can have it in a crowd, and you can lose it on a mountain by putting in headphones."
+        },
+        {
+          "q": "What did Lincoln work on during his first summer at the cottage?",
+          "right": "The Emancipation Proclamation",
+          "wrong": [
+            "A novel",
+            "The design of the White House"
+          ],
+          "why": "He had gone there partly to get away from the crowds at the White House."
+        },
+        {
+          "q": "Which of these gives you solitude in Newport's sense?",
+          "right": "Looking out of a train window",
+          "wrong": [
+            "Listening to a podcast alone in the woods",
+            "Reading messages in bed"
+          ],
+          "why": "Only in the first are you alone with your own thoughts."
+        }
+      ],
+      "moment": {
+        "year": 1862,
+        "title": "Lincoln finds a quiet place to think",
+        "text": "In a cottage outside Washington, he works on the proclamation that will declare millions of people free."
+      },
+      "sources": [
+        "https://readingraphics.com/book-summary-digital-minimalism/",
+        "https://en.wikipedia.org/wiki/President_Lincoln's_Cottage",
+        "https://www.artofmanliness.com/podcast/digital-minimalism-cal-newport/"
+      ]
+    },
+    {
+      "id": "digital-minimalism-5",
+      "title": "A call beats a hundred likes",
+      "idea": [
+        "Liking a friend's photo takes half a second, and it feels like being in touch. Newport argues that this is the trap. These small signals feel like a relationship, and so we do them in place of the things that keep one alive.",
+        "He uses a distinction that comes from the researcher Sherry Turkle. Connection is the quick stuff: likes, short comments, messages back and forth. Conversation is when you hear the voice or see the face, with the pauses and the tone and the laughing at the wrong moment.",
+        "His rule is strict. Only conversation counts. The rest is for arranging when to have it."
+      ],
+      "example": [
+        "So he gives some advice that sounds rude at first: stop clicking \"like\", and stop leaving comments. He doesn't think that one click does any harm. But the clicks let us believe that we've done our part. If you stop, you notice whom you haven't really talked to, and you have to pick up the phone.",
+        "He is equally firm about messages. Use them to ask when somebody's free or to say that you're running late. Don't try to run a friendship on them.",
+        "The obvious problem is that nobody knows when it's a good time to call. Newport describes a neat answer, which he calls conversation office hours. You choose a regular time when you're always glad to talk, such as the drive home at half past five, and you tell people. Call me any day at that time. If somebody sends a message that deserves a proper answer, you can say, \"I'd love to hear about this. Ring me one evening.\"",
+        "He admits that there's a price. You'll lose touch with some people, especially those you only ever knew through a screen. In exchange, the others will get more of you. He thinks that's a good bargain, and that most of us already know which friends we mean.",
+        "It also helps to remember what it's like on the other end. Few people are annoyed by an unexpected call from a friend. Most are a bit surprised, and then pleased."
+      ],
+      "try": "Choose one person whose posts you've liked in the last month but whose voice you haven't heard. Ring them today, or send a single message to set up a time. You don't need a reason. \"I saw your photo and wanted to hear how you are\" will do.",
+      "quiz": [
+        {
+          "q": "What's the difference between connection and conversation?",
+          "right": "In conversation, you hear or see the other person",
+          "wrong": [
+            "Connection is always in person",
+            "Conversation has to be planned"
+          ],
+          "why": "Tone, pauses and faces carry much of what we mean."
+        },
+        {
+          "q": "Why does he tell people to stop clicking \"like\"?",
+          "right": "The clicks make us feel we've kept in touch when we haven't",
+          "wrong": [
+            "Each click costs money",
+            "Friends find it annoying"
+          ],
+          "why": "Without them, you notice who you haven't talked to."
+        },
+        {
+          "q": "What are \"conversation office hours\"?",
+          "right": "A regular time when friends know they can call you",
+          "wrong": [
+            "Meetings with your boss",
+            "A time when your phone is off"
+          ],
+          "why": "It gets rid of the worry about calling at a bad moment."
+        }
+      ],
+      "sources": [
+        "https://readingraphics.com/book-summary-digital-minimalism/",
+        "https://www.artofmanliness.com/podcast/digital-minimalism-cal-newport/",
+        "https://www.nateliason.com/notes/digital-minimalism-cal-newport"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "id": "atomic-habits",
+  "title": "Atomic Habits",
+  "author": "James Clear",
+  "year": 2018,
+  "about": "Why small changes beat big resolutions, and how to set up your days so the good ones happen almost by themselves.",
+  "lessons": [
+    {
+      "id": "atomic-habits-1",
+      "title": "Fix the system, not the goal",
+      "idea": [
+        "We love goals. They're exciting to set and easy to talk about. Clear's point is that goals are poor at getting you anywhere, because winners and losers usually have the same ones. Everybody at the start line wants to win the race.",
+        "What differs is the system: the ordinary things you do over and over. If you want a tidy room, a burst of cleaning gets you there for a day. Unless the habits that made the mess change as well, you'll be chasing the same goal again next month.",
+        "Small improvements in a system look like nothing for a long while. Then they start to add up, because each one is repeated every day."
+      ],
+      "example": [
+        "Clear opens with British cycling. For most of the 20th century the country had won very little in the sport, and nobody from Britain had ever won the Tour de France. In 2003 a new performance director, Dave Brailsford, was hired. He had an unusual plan. Break down everything that goes into riding a bike, improve each piece by one percent, and add it all up.",
+        "Some of the changes were obvious, such as more comfortable seats and better tyres. Others were odd. The team looked into which pillow and mattress gave each rider the best night's sleep.",
+        "No single change would have made the news. Five years later, at the Beijing Olympics, British riders took around 60 percent of the gold medals available in road and track cycling. In 2012 Bradley Wiggins became the first British winner of the Tour.",
+        "None of those riders started wanting it more in 2003. They got a better set of ordinary days.",
+        "A system also gives you something to be pleased about today. With a goal, you only get to feel successful once, at the end, and until then you're falling short. With a system, you can be satisfied any day it runs."
+      ],
+      "try": "Take one goal you've had for over a year. Write down the thing you'd have to do on a normal Wednesday for it to happen by itself. Work on the Wednesday and leave the goal alone for a month.",
+      "quiz": [
+        {
+          "q": "Why does Clear say goals don't explain success?",
+          "right": "Winners and losers tend to share the same goals",
+          "wrong": [
+            "Goals are usually too small",
+            "Successful people never have any"
+          ],
+          "why": "If everybody in the race wants to win, wanting to win can't be what separates them."
+        },
+        {
+          "q": "What was Brailsford's plan for British cycling?",
+          "right": "Improve many small things by a little each",
+          "wrong": [
+            "Hire the most famous riders",
+            "Train twice as many hours"
+          ],
+          "why": "He broke the sport into pieces and looked for a one percent gain in each."
+        },
+        {
+          "q": "Which of these did the team really look into?",
+          "right": "The best pillow for each rider",
+          "wrong": [
+            "The riders' star signs",
+            "The colour of the road"
+          ],
+          "why": "Better sleep means better recovery, so even pillows and mattresses were tested."
+        }
+      ],
+      "moment": {
+        "year": 2008,
+        "title": "British cyclists dominate in Beijing",
+        "text": "After many lean decades, Britain wins more than half of the road and track cycling events at the Olympics."
+      },
+      "caveat": "The book says that Britain had won a single cycling gold since 1908. That's not right: there were golds in 1992 and 2000, for example. Nor was the later success only about pillows. British cycling also had far more funding than before, and the sport later faced serious questions about its medical practices. Read the story as an illustration of the idea, not as proof.",
+      "sources": [
+        "https://jamesclear.com/marginal-gains",
+        "https://jamesclear.com/atomic-habits-summary",
+        "https://en.wikipedia.org/wiki/Cycling_at_the_2008_Summer_Olympics",
+        "https://en.wikipedia.org/wiki/Chris_Boardman",
+        "https://en.wikipedia.org/wiki/Jason_Queally",
+        "https://en.wikipedia.org/wiki/Dave_Brailsford"
+      ]
+    },
+    {
+      "id": "atomic-habits-2",
+      "title": "Become the kind of person who does it",
+      "idea": [
+        "Most of us try to change from the outside in. We pick a result, such as losing ten kilos, and work back to what we'd need to do. Clear suggests starting from the other end, with who you want to be.",
+        "He describes three layers. The outer one is outcomes, or what you get. The middle one is processes, or what you do. The deepest is identity, or what you believe about yourself. Change that only reaches the outer layers tends to slip, because it is pulling against the story underneath.",
+        "The good news is that identity isn't fixed. It's built from evidence, and every small action is a piece of evidence. Clear compares each one to a vote for the type of person you want to become."
+      ],
+      "example": [
+        "Picture two people who are trying to stop smoking, and somebody offers each of them a cigarette. The first says, \"No thanks, I'm trying to quit.\" The second says, \"No thanks, I'm not a smoker.\"",
+        "It's the same cigarette and the same answer. But the first person still thinks of themselves as a smoker who is putting up a fight. The second has changed sides. Saying no doesn't take much effort if it's just what you're like.",
+        "The voting idea matters because no election needs every vote. Writing one page doesn't make you a novelist, and missing one day doesn't undo you. What counts is the majority over time.",
+        "It also takes the pressure off size. A two-minute walk does very little for your heart. It does a great deal for the claim \"I'm somebody who goes out every day\", and that claim is what gets you out of the door in February when it's raining.",
+        "There's a warning in this too. The votes count in both directions. \"I'm hopeless with names\" and \"I'm not a reader\" are also identities, and we collect evidence for them without noticing.",
+        "The same goes for what you want to leave behind. Every evening you put the phone down after one episode, somebody who decides when to stop gets another vote."
+      ],
+      "try": "Finish this sentence: \"I'm the kind of person who...\" Choose something you'd like to be true. Then do the smallest possible thing today that such a person would do. Read one paragraph, or send one message. You are only casting a single vote.",
+      "quiz": [
+        {
+          "q": "Which layer of change goes deepest, according to Clear?",
+          "right": "Identity",
+          "wrong": [
+            "Outcomes",
+            "Processes"
+          ],
+          "why": "What you believe about yourself shapes what you keep doing without a struggle."
+        },
+        {
+          "q": "Why is \"I'm not a smoker\" a stronger reply than \"I'm trying to quit\"?",
+          "right": "It describes a new identity instead of a battle",
+          "wrong": [
+            "It is more polite",
+            "It is easier to remember"
+          ],
+          "why": "The second person is acting in line with who they believe they are."
+        },
+        {
+          "q": "What does one missed day mean if habits are votes?",
+          "right": "Very little, as long as most votes go the right way",
+          "wrong": [
+            "You have to start again from zero",
+            "The identity was never real"
+          ],
+          "why": "You need a majority, not a perfect record."
+        }
+      ],
+      "sources": [
+        "https://jamesclear.com/identity-based-habits",
+        "https://jamesclear.com/atomic-habits-summary",
+        "https://en.wikipedia.org/wiki/Atomic_Habits"
+      ]
+    },
+    {
+      "id": "atomic-habits-3",
+      "title": "Hook the new habit to an old one",
+      "idea": [
+        "\"I'll stretch more\" is a wish. It doesn't say when or where, so you need to remember it and feel like it at the same moment, and that rarely happens.",
+        "You already have dozens of habits that never fail. You make coffee, brush your teeth, lock the door, sit down on the train. Each of them has a definite beginning and end. Clear's advice is to use the end of one as the starting signal for the next. He calls it habit stacking, and credits the behaviour scientist BJ Fogg for the underlying idea.",
+        "The recipe is one sentence long: after I do this, I will do that."
+      ],
+      "example": [
+        "Clear's own examples are modest. After I pour my morning coffee, I'll meditate for one minute. After I take off my work shoes, I'll change straight into my workout clothes. After I sit down to dinner, I'll say one thing I was grateful for today.",
+        "Look at what those have in common. The first half is something that happens every day, whatever your mood. The second half is small, and it happens in the same place. You don't need to go anywhere or find anything.",
+        "The links can be joined into chains. Coffee leads to a minute of quiet, which leads to writing the day's to-do list, which leads to starting the first thing on it. After some weeks, the whole run feels like one thing.",
+        "Most stacks fail because the first half is vague. \"When I take a break\" isn't a moment. \"When I close my laptop for lunch\" is. The other common mistake is a mismatch in how often things happen. If you want a daily habit, don't attach it to something you only do on Mondays.",
+        "The same trick explains a lot of scrolling. Sit on the sofa, pick up the phone. Nobody planned that stack, but it was built in exactly the same way, and it can be swapped for a different second half."
+      ],
+      "try": "Write one sentence: \"After I ___, I will ___.\" Fill the first gap with something you did without fail every day this week. Fill the second with something that takes under a minute. Put the note where the first habit happens.",
+      "quiz": [
+        {
+          "q": "What makes a good first half of a habit stack?",
+          "right": "A specific thing you already do every day",
+          "wrong": [
+            "A feeling, such as being motivated",
+            "A time you hope to be free"
+          ],
+          "why": "The old habit does the remembering for you, so it has to be reliable and precise."
+        },
+        {
+          "q": "What is wrong with \"when I take a break, I'll stretch\"?",
+          "right": "The moment is too vague",
+          "wrong": [
+            "Stretching takes too long",
+            "Breaks are bad for habits"
+          ],
+          "why": "A cue needs a clear edge, such as closing the laptop for lunch."
+        },
+        {
+          "q": "How can the idea help with scrolling?",
+          "right": "Keep the trigger but change what follows it",
+          "wrong": [
+            "Scroll at a fixed time each day",
+            "Delete every habit linked to a sofa"
+          ],
+          "why": "The sofa is already a strong signal. It only needs a different second half."
+        }
+      ],
+      "sources": [
+        "https://jamesclear.com/habit-stacking",
+        "https://jamesclear.com/atomic-habits-summary"
+      ]
+    },
+    {
+      "id": "atomic-habits-4",
+      "title": "Let the room do the work",
+      "idea": [
+        "We tend to explain behaviour by character. She's disciplined, and he has no willpower. Clear argues that the room deserves much more of the credit and the blame.",
+        "We mostly do what is easy and in front of us. A bowl of fruit on the table gets eaten. Fruit in the bottom drawer of the fridge turns into compost. Nobody's character changed on the way from the drawer to the table.",
+        "People who seem to have great self-control are often people who have arranged things so they don't need much of it."
+      ],
+      "example": [
+        "Clear describes an experiment in the cafeteria of a large hospital in Boston, led by the doctor Anne Thorndike. Her team wanted staff and visitors to choose healthier food and drink, without lecturing anyone.",
+        "First they put coloured labels on everything: green for healthy, red for unhealthy. That helped somewhat. Then they moved things around. Water, which had only been easy to find in some spots, was put within reach all over the room, including beside the food.",
+        "Over the next three months, sales of bottled water went up by about a quarter. Two other cafeterias on the site made no changes and saw no such rise. Sales of the red-labelled drinks fell.",
+        "Nobody had been persuaded of anything. The same tired people, in the same rush, had walked through a slightly different room.",
+        "You can use this in both directions. Put the guitar on a stand in the living room instead of in its case. Put the phone charger in the hall instead of by the bed. Each extra step between you and a habit makes it less likely, and each step you remove makes it more likely. Twenty seconds of effort can be enough to decide the matter.",
+        "Clear's phrase for this is being the architect of your surroundings. Somebody always arranges the room. In a shop, it's the shop. At home, it can be you.",
+        "Phones are rooms too. An app on the first screen gets opened, and one hidden in a folder on the third screen often doesn't."
+      ],
+      "try": "Choose one thing you want to do more and one you want to do less. Move the first so it's the first thing you see in the place where you'd do it. Put the second in another room. Change nothing else for three days, and notice what happens.",
+      "quiz": [
+        {
+          "q": "What raised water sales in the hospital cafeteria?",
+          "right": "Putting water within easy reach around the room",
+          "wrong": [
+            "Making it cheaper",
+            "A talk about dehydration"
+          ],
+          "why": "The choices stayed the same, and only their position changed."
+        },
+        {
+          "q": "How did the researchers know it wasn't just a thirsty season?",
+          "right": "Cafeterias that changed nothing saw no such rise",
+          "wrong": [
+            "They asked every customer",
+            "They ran it for ten years"
+          ],
+          "why": "Comparing with unchanged cafeterias helps rule out other explanations."
+        },
+        {
+          "q": "What does Clear suggest about people with great self-control?",
+          "right": "They often arrange things so they need less of it",
+          "wrong": [
+            "They are born with it",
+            "They practise resisting temptation all day"
+          ],
+          "why": "Avoiding the temptation is easier than beating it again and again."
+        }
+      ],
+      "moment": {
+        "year": 2012,
+        "title": "A cafeteria rearranges its drinks",
+        "text": "A study in a Boston hospital shows that moving the water changes what people buy."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Atomic_Habits",
+        "https://pubmed.ncbi.nlm.nih.gov/22390518/",
+        "https://jamesclear.com/environment-design-organ-donation"
+      ]
+    },
+    {
+      "id": "atomic-habits-5",
+      "title": "Make it so small you can't refuse",
+      "idea": [
+        "Starting is the hard part. Once you have your running shoes on and you're out on the street, running is fairly likely. It's the sofa that wins most of the contests.",
+        "So Clear suggests shrinking a new habit until it takes less than two minutes. Read one page. Take out the yoga mat. Put on the shoes. He calls it the two-minute rule.",
+        "It sounds like cheating, since one page a night won't get you through many books. But the page isn't the point. You're practising turning up. A habit has to exist before it can be improved."
+      ],
+      "example": [
+        "Clear suggests setting out your goal as a ladder from very easy to very hard. Running a marathon is very hard. Running five kilometres is hard. Walking ten minutes is easy. Putting on your running shoes is very easy. Your goal may be at the top of the ladder, but your habit is on the bottom rung.",
+        "He also says to keep it honest. If you tell yourself it's \"only two minutes\" as a trick to make yourself do an hour, you'll stop believing it. So really do stop after two minutes, at least in the beginning. You can carry on if you feel like it, but you don't owe anyone more.",
+        "The next question is how long you need to keep going. You may have heard that habits take 21 days. Clear points to a study from University College London, in which researchers followed people who were trying to pick up one simple daily habit. On average it took 66 days to feel automatic. But the range was huge: from 18 days to an estimated 254.",
+        "So if something still feels like effort after a month, you aren't doing it wrong. You're in the middle. In the same study, missing a single day made no real difference to the result.",
+        "That's why it helps for the habit to be tiny. Anyone can do something for two minutes on a terrible day, and the terrible days are the ones that usually end a habit.",
+        "Small also means it survives a change of plan. You can read one page in a hotel, on a train, or with a cold."
+      ],
+      "try": "Pick a habit you have tried and dropped. Cut it down until it takes less than two minutes. For one week, do only the small version and stop there, even if you'd like to go on. See how it feels to finish wanting more.",
+      "quiz": [
+        {
+          "q": "What is the two-minute version of a habit really for?",
+          "right": "Practising turning up",
+          "wrong": [
+            "Finishing the job faster",
+            "Tricking yourself into an hour of work"
+          ],
+          "why": "The routine has to exist before you can make it bigger."
+        },
+        {
+          "q": "In the London study, how long did a habit take to feel automatic on average?",
+          "right": "66 days",
+          "wrong": [
+            "21 days",
+            "One year"
+          ],
+          "why": "The range ran from 18 days to an estimated 254, so patience is normal."
+        },
+        {
+          "q": "What did missing one day do in that study?",
+          "right": "Made no real difference",
+          "wrong": [
+            "Ended the habit",
+            "Doubled the time needed"
+          ],
+          "why": "One gap is harmless. It's the long run that counts."
+        }
+      ],
+      "sources": [
+        "https://jamesclear.com/how-to-stop-procrastinating",
+        "https://jamesclear.com/new-habit"
+      ]
+    }
+  ]
+}

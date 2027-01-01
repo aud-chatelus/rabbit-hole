@@ -1,0 +1,285 @@
+{
+  "id": "endurance",
+  "title": "Endurance",
+  "author": "Alfred Lansing",
+  "year": 1959,
+  "about": "Shackleton's ship was crushed in the Antarctic ice, with 28 men on board and no way to call for help. This is how every one of them got home.",
+  "lessons": [
+    {
+      "id": "endurance-1",
+      "title": "When the goal sinks, choose a new one",
+      "idea": [
+        "We hold on to plans because of what we've already put into them. The years, the money and the promises make it feel as if giving up the plan means that it was all for nothing. So we go on pushing at a door that has closed.",
+        "Lansing's book is about a man who had to let go of the dream of his life in an evening. What he did next is the reason that we remember him.",
+        "He didn't pretend that it hadn't happened. He also didn't stand there and look back at it. He chose a new goal, and it was a clear one."
+      ],
+      "example": [
+        "In 1914, Ernest Shackleton set out to be the first to cross Antarctica on foot. He had raised the money, found the men and bought a strong ship, the Endurance. In January 1915, about a day's sail from where he planned to land, the sea froze around her. She was stuck.",
+        "The ice carried the ship along for ten months. In October it began to crush her. On the 27th, with the beams breaking, Shackleton gave the order to leave. There were 28 men on floating ice, hundreds of miles from land. There was no radio that could reach anyone, and nobody knew where they were.",
+        "Shackleton later wrote that a man must shape himself to a new mark directly the old one goes to ground. The crossing was finished, and he hadn't set a foot on the continent. From that night on, the expedition had a different aim: to get all of them home alive.",
+        "It was a smaller goal than the first one, and much harder. But everybody could understand it, and each decision could be measured against it. Does this help to bring 28 men home? If not, it was left on the ice, and that included the gold coins in his pocket.",
+        "After that first freezing night, he and two others heated milk over a petrol fire and carried it round the tents. Then he told the men, quite simply, that the ship and stores had gone, so now they would go home."
+      ],
+      "try": "Think of a plan that you're still carrying although it stopped making sense a while ago. Write down what you wanted from it in the first place. Then write one new goal that serves the same wish, starting from where you are today.",
+      "quiz": [
+        {
+          "q": "What was Shackleton's original goal?",
+          "right": "To cross Antarctica on foot",
+          "wrong": [
+            "To find a new island",
+            "To be first at the South Pole"
+          ],
+          "why": "The Pole had already been reached in 1911. He wanted to go from one side to the other."
+        },
+        {
+          "q": "What did the goal become once the ship was lost?",
+          "right": "Getting everyone home alive",
+          "wrong": [
+            "Saving the ship's cargo",
+            "Crossing the ice anyway"
+          ],
+          "why": "It was clear enough to guide each decision that came afterwards."
+        },
+        {
+          "q": "How long was the Endurance held in the ice before the men left her?",
+          "right": "About nine or ten months",
+          "wrong": [
+            "One week",
+            "Three years"
+          ],
+          "why": "She was trapped in January 1915 and abandoned on 27 October."
+        }
+      ],
+      "moment": {
+        "year": 1915,
+        "title": "The Endurance is crushed",
+        "text": "Shackleton's ship is lost in the Antarctic ice, and 28 men camp on the frozen sea."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Endurance_(1912_ship)",
+        "https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition",
+        "https://www.gutenberg.org/ebooks/5199"
+      ]
+    },
+    {
+      "id": "endurance-2",
+      "title": "The banjo goes in the boat",
+      "idea": [
+        "When things are going badly, we cut whatever seems unnecessary. Music, jokes, birthdays and proper meals are the first to go, because they don't solve the problem.",
+        "Shackleton saw it the other way round. He believed that his men were in more danger from despair than from the cold. People who have lost heart stop looking after themselves and each other, and then the cold does the rest.",
+        "So he looked after the mood of the camp as carefully as the food. He counted it among the supplies."
+      ],
+      "example": [
+        "When they left the ship, everyone had to throw things away. Each man could keep two pounds of personal belongings, a little under a kilo. Shackleton dropped his gold coins on the snow, where everybody could see it. But photographs of home were kept. People in that situation, he wrote, need something to think about.",
+        "Then he made an exception. Leonard Hussey, the weather man, had a banjo, and it weighed far more than two pounds. Shackleton went back to fetch it himself. He called it a mental tonic. It survived the whole journey, and there was singing on the ice and later on Elephant Island.",
+        "There was a rhythm to the days as well. During the long winter on the trapped ship, there were set hours for meals, and there were concerts and dressing-up. Dogs were raced. On the worst nights, hot milk was heated and handed around to everyone.",
+        "Shackleton also kept an eye on the people who could pull others down. He put some of the gloomiest men in his own tent, where he could look after them, and where their mood wouldn't spread.",
+        "None of this moved them a metre closer to home. But when the time came to do something nearly impossible, there were still 28 people who were willing to try it.",
+        "Food was treated in the same way. There was very little variety, just seal and penguin, so a spoonful of jam or an extra biscuit was saved for the right moment. A small treat on a bad day did more than a large one on a good day."
+      ],
+      "try": "The next time you're in a hard week, decide what your banjo is. It should be one small, pleasant thing that serves no purpose: a song, a walk, a phone call. Put it in the plan first, and protect it as you would an appointment.",
+      "quiz": [
+        {
+          "q": "Why did Shackleton save the banjo?",
+          "right": "It kept up the men's spirits",
+          "wrong": [
+            "It was worth a lot of money",
+            "They needed the wood"
+          ],
+          "why": "He called it a mental tonic, and counted good mood among the supplies."
+        },
+        {
+          "q": "What did he throw away in front of everyone?",
+          "right": "His gold coins",
+          "wrong": [
+            "The food",
+            "The photographs"
+          ],
+          "why": "It showed the men that only what helped them to survive still had value."
+        },
+        {
+          "q": "Where did he put some of the most discouraging men?",
+          "right": "In his own tent",
+          "wrong": [
+            "In a camp of their own",
+            "On the ship"
+          ],
+          "why": "He could keep an eye on them there, and keep their mood from spreading."
+        }
+      ],
+      "sources": [
+        "https://www.gutenberg.org/ebooks/5199",
+        "https://en.wikipedia.org/wiki/Leonard_Hussey",
+        "https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition"
+      ]
+    },
+    {
+      "id": "endurance-3",
+      "title": "Pick the team for the trip",
+      "idea": [
+        "We usually choose people for a job by asking who's best at it. There's another question, which is easier to forget: what will happen in the places where they aren't?",
+        "Every choice changes two groups, the one that goes and the one that stays. A person who is useful in one of them may be a disaster in the other.",
+        "Shackleton had to make such a choice in April 1916, and he had only a day or so to do it."
+      ],
+      "example": [
+        "After months on the drifting ice and a terrible week in three open boats, the men had landed on Elephant Island. It was solid ground, the first in more than a year. But it was a bare rock where no ship ever called. Somebody had to go for help.",
+        "The plan was to sail the best of the boats, the James Caird, to South Georgia, around 800 miles away. She was less than seven metres long. Six men would go, and 22 would wait.",
+        "Shackleton chose Frank Worsley, a brilliant navigator. He took Tom Crean, who never gave up, and Timothy McCarthy, who was always cheerful. Then he chose two men who had caused him trouble. Harry McNish, the carpenter, had refused to obey orders on the ice. John Vincent was known as a bully.",
+        "There were good reasons. McNish could mend the boat, and Vincent was strong. But historians think that there was a second reason: he didn't want to leave them with the 22 others, for months, with nothing to do. In charge of those who stayed he put Frank Wild, the calmest man he had.",
+        "McNish proved his worth before they'd even left. He had no proper materials, so he built a deck for the boat out of sledge runners, box lids and canvas, and he sealed it with paint and seal blood. Without that deck, the boat would have filled with water."
+      ],
+      "try": "Think of a group you're part of, at work or at home. Who brings the calm? Who brings trouble when they're bored? The next time you share out the jobs, ask about both groups: those who do the thing, and those who are left behind.",
+      "quiz": [
+        {
+          "q": "Why might Shackleton have taken two difficult men with him?",
+          "right": "So that they wouldn't harm the mood of those who waited",
+          "wrong": [
+            "As a punishment",
+            "He drew their names from a hat"
+          ],
+          "why": "They were useful on the boat as well, but the waiting party was safer without them."
+        },
+        {
+          "q": "Who was left in charge on Elephant Island?",
+          "right": "Frank Wild",
+          "wrong": [
+            "Frank Worsley",
+            "Harry McNish"
+          ],
+          "why": "He was known for being calm, which was what 22 waiting men needed."
+        },
+        {
+          "q": "What did McNish do to the boat?",
+          "right": "He built a deck out of scraps",
+          "wrong": [
+            "He painted a name on it",
+            "He added an engine"
+          ],
+          "why": "He used box lids, sledge runners and canvas, and sealed it with paint and seal blood."
+        }
+      ],
+      "caveat": "Nobody can be sure of Shackleton's private reasons. That he wanted to keep the troublemakers close is an interpretation which many writers share.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Voyage_of_the_James_Caird",
+        "https://en.wikipedia.org/wiki/Harry_McNish",
+        "https://www.gutenberg.org/ebooks/5199"
+      ]
+    },
+    {
+      "id": "endurance-4",
+      "title": "Eight hundred miles, four hours at a time",
+      "idea": [
+        "Some tasks are so large that you can't think about them without losing your nerve. The answer isn't to be braver. It's to stop looking at the whole thing, and to set up a routine which is small enough to do even when you're at the end of your strength.",
+        "The voyage of the James Caird is often called one of the greatest boat journeys ever made. From the inside, it was mostly a matter of taking turns.",
+        "Routine has a bad name. It sounds dull. On that boat, it was what kept six people alive."
+      ],
+      "example": [
+        "They left on 24 April 1916. Ahead of them was the stormiest ocean in the world, at the start of winter. South Georgia is a narrow island. If they missed it, there was nothing behind it but thousands of miles of water.",
+        "They divided the day into watches of four hours. Three men steered, handled the sails and bailed out water. The other three crawled under the deck into wet sleeping bags. Then they changed places. There were hot meals at regular times, and it took three men to cook them: one to hold the stove and two to guard the pot.",
+        "Spray froze on the boat until she was so heavy that she began to sink lower in the water. So they took turns to crawl out on the icy deck and chop it off, a few minutes each, because nobody could stand it for longer.",
+        "To find the way, Worsley needed to see the sun. He only caught it a few times on the whole trip, through gaps in the cloud, while others held on to him so that he wouldn't be thrown overboard. With those few glimpses and his tables, he brought them to the right island.",
+        "On 10 May, after more than two weeks, they landed. They were on the wrong side. The whaling stations were on the other coast, behind mountains that nobody had ever crossed. Shackleton, Worsley and Crean walked across in 36 hours, with a rope and a carpenter's tool as an ice axe.",
+        "On that walk, too, they only dealt with the next slope."
+      ],
+      "try": "Take the thing that feels too big at the moment. Divide it into \"watches\": a fixed, short period of work, then a fixed rest, whatever you have or haven't got done. Do two rounds today. Don't think about the far side.",
+      "quiz": [
+        {
+          "q": "How did the six men organise the days?",
+          "right": "In four-hour watches, three men at a time",
+          "wrong": [
+            "Everyone worked until they dropped",
+            "The captain steered all the way"
+          ],
+          "why": "Regular turns made something unbearable into something they could do again."
+        },
+        {
+          "q": "Why was it so dangerous to miss South Georgia?",
+          "right": "There was only open ocean beyond it",
+          "wrong": [
+            "They had run out of maps",
+            "The island was moving"
+          ],
+          "why": "The winds would have made it nearly impossible to turn back."
+        },
+        {
+          "q": "What did Worsley need in order to find the island?",
+          "right": "A glimpse of the sun",
+          "wrong": [
+            "A radio signal",
+            "Following the birds"
+          ],
+          "why": "He only had a few brief chances, and he used them well."
+        }
+      ],
+      "moment": {
+        "year": 1916,
+        "title": "Six men cross the Southern Ocean",
+        "text": "In an open boat under seven metres long, they reach South Georgia to fetch help."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Voyage_of_the_James_Caird",
+        "https://en.wikipedia.org/wiki/Frank_Worsley",
+        "https://www.gutenberg.org/ebooks/5199"
+      ]
+    },
+    {
+      "id": "endurance-5",
+      "title": "Be ready today",
+      "idea": [
+        "Waiting can be harder than acting. The people in the boat had a job to do every minute. The 22 men on the beach had nothing but questions. Had the boat sunk? Was anybody coming? How long do you wait before you stop hoping?",
+        "Hope that depends on a date is fragile. \"They'll be here by June\" works until the first of July. Frank Wild found a better kind, which didn't need a date. It was a thing to do each morning.",
+        "It's a useful idea for anyone who's waiting for news, for a recovery, or for life to get going again."
+      ],
+      "example": [
+        "The 22 men turned two boats upside down on low stone walls and lived underneath them. It was dark, smoky and wet, and it was winter. They lived on seals, penguins and seaweed. One man, young Perce Blackborow, had his frozen toes removed by the light of a small stove.",
+        "Each day when the sea was clear of ice, Wild rolled up his sleeping bag and told the others to do the same. Get your things ready, boys, he would say, the boss may come today.",
+        "He said it for over four months. He couldn't know that Shackleton had reached South Georgia in May, and had set off to fetch them three days after crossing the mountains. The first ship was stopped by ice. So was the second. The third, an old wooden schooner, was beaten back as well.",
+        "The fourth was a small Chilean navy tug, the Yelcho, commanded by Luis Pardo. On 30 August 1916, the mist lifted, and there she was. Shackleton stood in the bow of the small boat and shouted to ask if everyone was well. All well, Wild called back.",
+        "Because they'd been ready every day, they were on board within an hour. It was lucky, as the ice could have closed again at any moment. Each of the 28 men who had left the crushed ship got home alive."
+      ],
+      "try": "Is there something you're waiting for? Choose one small thing that you can do each morning to be ready if it comes today. Keep your papers together, or your shoes by the door. Do it without guessing the date.",
+      "quiz": [
+        {
+          "q": "What did Wild tell the men to do on clear days?",
+          "right": "Roll up their sleeping bags, in case the boss came",
+          "wrong": [
+            "Light a fire on the hill",
+            "Stay in bed to save their strength"
+          ],
+          "why": "It gave hope a daily task that didn't depend on a date."
+        },
+        {
+          "q": "How many attempts did it take to reach them?",
+          "right": "Four",
+          "wrong": [
+            "One",
+            "Two"
+          ],
+          "why": "Ice turned back the first three ships. The fourth, the Yelcho, got through."
+        },
+        {
+          "q": "How many of the 28 men from the Endurance survived?",
+          "right": "All of them",
+          "wrong": [
+            "Twenty-two",
+            "Six"
+          ],
+          "why": "Every one of them was picked up alive on 30 August 1916 or had gone in the boat."
+        }
+      ],
+      "moment": {
+        "year": 1916,
+        "when": "30 August 1916",
+        "title": "All safe on Elephant Island",
+        "text": "The Chilean tug Yelcho gets through the ice and picks up 22 men after more than four months."
+      },
+      "caveat": "The \"all survived\" story is about the ship's party. Another group, laying down food on the far side of Antarctica for the crossing that never came, lost three men.",
+      "sources": [
+        "https://www.gutenberg.org/ebooks/5199",
+        "https://en.wikipedia.org/wiki/Ernest_Shackleton",
+        "https://en.wikipedia.org/wiki/Frank_Wild",
+        "https://en.wikipedia.org/wiki/Perce_Blackborow"
+      ]
+    }
+  ]
+}

@@ -125,5 +125,639 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Antikythera_mechanism"
     ]
+  },
+  {
+    "id": "oxford-aztecs",
+    "title": "Older than the Aztecs",
+    "guess": {
+      "q": "Which came first?",
+      "right": "Teaching at Oxford University",
+      "wrong": [
+        "The Aztec capital, Tenochtitlan",
+        "They began in the same year"
+      ]
+    },
+    "story": [
+      "There was teaching at Oxford as early as 1096. Tenochtitlan, the great island capital of the Aztecs, is usually dated to 1325.",
+      "By the time the first stones were laid in the lake that is now Mexico City, students had been complaining about Oxford for more than two centuries.",
+      "We file the Aztecs under \"ancient\" and universities under \"modern\", so the order feels wrong. The Aztec empire belongs to the same age as the late Middle Ages in Europe. It fell in 1521, when Leonardo da Vinci had been dead for only two years."
+    ],
+    "moment": {
+      "year": 1096,
+      "title": "Teaching begins at Oxford",
+      "text": "Lectures are under way in Oxford more than 200 years before the Aztecs found their capital."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/University_of_Oxford",
+      "https://en.wikipedia.org/wiki/Tenochtitlan"
+    ]
+  },
+  {
+    "id": "otzi",
+    "title": "The man in the ice",
+    "guess": {
+      "q": "In 1991 hikers in the Alps found a body they took for a recent accident. How old was it?",
+      "right": "About 5,300 years",
+      "wrong": [
+        "About 200 years",
+        "About 1,000 years"
+      ]
+    },
+    "story": [
+      "Two German tourists came across him at the edge of a melting glacier. Ötzi, as he was soon called, had been lying there since before the pyramids were built.",
+      "He was dressed for the weather, in a grass cloak, leather coat, leggings and wide waterproof shoes. A shoe expert who made copies and tested them in the mountains was so impressed that he thinks there were already professional cobblers.",
+      "Ten years after the find, a scan showed something everyone had missed: an arrowhead buried in his left shoulder. Europe's oldest mummy of this kind seems to have been killed by another person. The case is still open."
+    ],
+    "moment": {
+      "year": -3250,
+      "when": "about 3250 BCE",
+      "title": "Ötzi dies in the Alps",
+      "text": "A man with an arrow in his shoulder is left in the ice, and stays there for 5,300 years."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/%C3%96tzi"
+    ]
+  },
+  {
+    "id": "great-stink",
+    "title": "The summer London smelled so bad it changed",
+    "guess": {
+      "q": "In 1858 the smell of the Thames reached Parliament. What did they soak the curtains in?",
+      "right": "Chloride of lime",
+      "wrong": [
+        "Rose water",
+        "Gin"
+      ]
+    },
+    "story": [
+      "London's sewage went straight into the river, and the summer of 1858 was very hot. The smell was so bad that Parliament hung its riverside curtains with lime chloride to get through the day. Benjamin Disraeli was seen leaving a committee room with a handkerchief to his nose.",
+      "For years, politicians had argued over who should pay for sewers. Now the problem was in the room with them, and they moved quickly.",
+      "The engineer Joseph Bazalgette built a vast network to carry the waste away. People believed bad smells caused cholera, which was wrong, but his sewers kept filth out of the water and helped end the outbreaks anyway."
+    ],
+    "moment": {
+      "year": 1858,
+      "title": "The Great Stink",
+      "text": "A hot summer and a filthy Thames finally persuade Parliament to build proper sewers."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Great_Stink"
+    ]
+  },
+  {
+    "id": "vasa",
+    "title": "The grandest ship in Sweden",
+    "guess": {
+      "q": "How far did the warship Vasa get on its first voyage?",
+      "right": "About 1,300 metres",
+      "wrong": [
+        "To the coast of Poland",
+        "Halfway round the world"
+      ]
+    },
+    "story": [
+      "In August 1628 crowds watched Sweden's most splendid warship set off from Stockholm. A gust of wind tipped her, water poured in, and she sank within sight of the shore.",
+      "She was top-heavy, and people knew. Shortly before, thirty sailors had been told to run from side to side across the deck to test her. After three runs the admiral stopped the test, afraid she would capsize at the quay. The king wanted his ship. Nobody gave him the bad news.",
+      "The cold water preserved her. She was raised in 1961, and more than 45 million people have been to see the failure."
+    ],
+    "moment": {
+      "year": 1628,
+      "title": "The Vasa sinks",
+      "text": "Sweden's proudest warship goes down minutes into her first voyage."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vasa_(ship)"
+    ]
+  },
+  {
+    "id": "terracotta",
+    "title": "What the farmers dug up",
+    "guess": {
+      "q": "In 1974 farmers near Xi'an in China were digging a well. What did they hit?",
+      "right": "An army made of clay",
+      "wrong": [
+        "A library of silk books",
+        "A buried palace"
+      ]
+    },
+    "story": [
+      "Yang Zhifa, his brothers and a neighbour had found the guard of China's first emperor: thousands of life-size soldiers, with chariots and horses, buried more than 2,000 years earlier. Most are still in the ground.",
+      "They were once brightly painted. When the figures are dug up, the lacquer under the paint can start to curl within seconds in the dry air.",
+      "The emperor's own tomb, close by, has never been opened. An ancient historian wrote that it held rivers of mercury. That sounded like a legend until tests found high levels of mercury in the soil above it."
+    ],
+    "moment": {
+      "year": -210,
+      "when": "about 210 BCE",
+      "title": "An emperor is buried with an army",
+      "text": "China's first emperor is laid to rest near thousands of clay soldiers."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Terracotta_Army"
+    ]
+  },
+  {
+    "id": "hatshepsut",
+    "title": "The pharaoh they tried to erase",
+    "guess": {
+      "q": "Why did later rulers chisel the pharaoh Hatshepsut out of her own monuments?",
+      "right": "Nobody knows for certain",
+      "wrong": [
+        "She had lost a war",
+        "She had banned the old gods"
+      ]
+    },
+    "story": [
+      "Hatshepsut began as regent for her small stepson. Within a few years she had taken the full titles of a pharaoh, and she ruled for about two decades. In many statues she wears the traditional false beard.",
+      "Her reign was prosperous. She sent an expedition to the distant land of Punt that came home with incense and 31 living myrrh trees, and had the trip carved on her temple walls.",
+      "Long after her death, someone had her statues smashed and her name removed. It may have been to tidy up the line of kings. It nearly worked. Scholars in the 1800s pieced her back together from the gaps."
+    ],
+    "moment": {
+      "year": -1479,
+      "when": "about 1479 BCE",
+      "title": "Hatshepsut comes to power",
+      "text": "A queen begins ruling Egypt, soon as pharaoh in her own right."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hatshepsut"
+    ]
+  },
+  {
+    "id": "broad-street",
+    "title": "The pump on Broad Street",
+    "guess": {
+      "q": "In the London cholera outbreak of 1854, one group of workers near the infected pump stayed healthy. Who?",
+      "right": "Brewery workers",
+      "wrong": [
+        "Doctors",
+        "Chimney sweeps"
+      ]
+    },
+    "story": [
+      "Most experts believed cholera came from bad air. Dr John Snow suspected water. When cholera tore through Soho, he went from door to door asking about the dead, and the answers kept leading to one pump.",
+      "The men at the brewery nearby were fine. They were given beer every day and had no need of the pump.",
+      "Snow persuaded the local officials to take the handle off the pump. The outbreak was already fading, and officials remained unconvinced and later put the handle back. His method, of asking who got ill and where, became a foundation of how we track disease."
+    ],
+    "moment": {
+      "year": 1854,
+      "title": "John Snow and the pump handle",
+      "text": "A doctor traces cholera to a single London water pump."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak"
+    ]
+  },
+  {
+    "id": "nintendo",
+    "title": "Older than you think",
+    "guess": {
+      "q": "When was Nintendo founded?",
+      "right": "1889",
+      "wrong": [
+        "1949",
+        "1977"
+      ]
+    },
+    "story": [
+      "Nintendo started in Kyoto in 1889, the year the Eiffel Tower opened. Fusajiro Yamauchi was a craftsman, and his product was hand-made playing cards decorated with flowers.",
+      "Japan had banned most gambling a few years earlier but tolerated these cards, called hanafuda. They were popular in gaming parlours run by gangsters. Other card makers wanted nothing to do with that trade. Yamauchi carried on, and came to lead the market.",
+      "The company was nearly 90 years old before it was known for video games."
+    ],
+    "moment": {
+      "year": 1889,
+      "title": "Nintendo opens for business",
+      "text": "A Kyoto craftsman starts a company making flower-patterned playing cards."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nintendo"
+    ]
+  },
+  {
+    "id": "fax",
+    "title": "The Victorian fax machine",
+    "guess": {
+      "q": "Which of these was invented first?",
+      "right": "The fax machine",
+      "wrong": [
+        "The telephone",
+        "The light bulb in homes"
+      ]
+    },
+    "story": [
+      "A Scottish clockmaker named Alexander Bain patented a way of sending images by wire in 1843. Alexander Graham Bell's telephone patent came in 1876, 33 years later.",
+      "Bain used what he knew. He had already invented an electric clock, and he used pendulums swinging in time at each end of a wire to scan and copy a message line by line.",
+      "It took more than a century for the fax to become an ordinary office machine. An idea can be right long before the world has a use for it."
+    ],
+    "moment": {
+      "year": 1843,
+      "title": "The fax is patented",
+      "text": "Alexander Bain finds a way to send a picture down a wire, 33 years before the telephone."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alexander_Bain_(inventor)",
+      "https://en.wikipedia.org/wiki/Fax"
+    ]
+  },
+  {
+    "id": "ada-lovelace",
+    "title": "A program for a machine that did not exist",
+    "guess": {
+      "q": "In 1843 Ada Lovelace published instructions for a computer. What was the problem?",
+      "right": "The computer had never been built",
+      "wrong": [
+        "It was the wrong computer",
+        "Nobody could read her handwriting"
+      ]
+    },
+    "story": [
+      "Charles Babbage had designed an \"analytical engine\", a mechanical computer full of gears. Ada Lovelace, daughter of the poet Lord Byron, translated an article about it and added notes of her own.",
+      "In the last of those notes she set out, step by step, how the engine could work out a difficult series of numbers. It is often called the first published computer program.",
+      "She signed it only with her initials. The engine was never finished. The first machines that could have followed instructions like hers arrived a hundred years later."
+    ],
+    "moment": {
+      "year": 1843,
+      "title": "Ada Lovelace publishes a program",
+      "text": "Her notes explain how a machine that doesn't exist could carry out a calculation."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ada_Lovelace"
+    ]
+  },
+  {
+    "id": "petrov",
+    "title": "The man who did nothing",
+    "guess": {
+      "q": "In September 1983 a Soviet computer reported five American missiles on the way. What did the officer on duty do?",
+      "right": "He decided it was a mistake",
+      "wrong": [
+        "He ordered an evacuation",
+        "He launched a warning shot"
+      ]
+    },
+    "story": [
+      "Stanislav Petrov had a few minutes. The system said one missile, then four more. His job was to report an attack.",
+      "It didn't add up. He had been told a real strike would be enormous, and five missiles made no sense. The warning system was also new, and he didn't fully trust it. He reported a false alarm, and waited to find out if he was right.",
+      "He was. Satellites had mistaken sunlight on high clouds for launches. Petrov was praised at first, then told off for not filling in the log properly."
+    ],
+    "moment": {
+      "year": 1983,
+      "title": "Stanislav Petrov trusts his doubts",
+      "text": "A Soviet officer judges a missile alarm to be false, and is right."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stanislav_Petrov"
+    ]
+  },
+  {
+    "id": "nubian-pyramids",
+    "title": "The country with the most pyramids",
+    "guess": {
+      "q": "Which country has more ancient pyramids than Egypt?",
+      "right": "Sudan",
+      "wrong": [
+        "Greece",
+        "Morocco"
+      ]
+    },
+    "story": [
+      "In the deserts of northern Sudan stand the remains of about 255 pyramids, roughly twice as many as in Egypt. They belonged to the kings, queens and nobles of Kush.",
+      "They were put up long after the great ones at Giza, and they look different: smaller, steeper and close together. Kush was no mere copy of its neighbour. For a time in the 700s BCE its kings ruled Egypt as well.",
+      "In the 1830s an Italian treasure hunter, Giuseppe Ferlini, knocked down a number of them looking for gold."
+    ],
+    "moment": {
+      "year": -751,
+      "when": "about 751 BCE",
+      "title": "Pyramids rise in Kush",
+      "text": "Rulers in what is now Sudan begin building steep pyramids for their dead."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nubian_pyramids"
+    ]
+  },
+  {
+    "id": "quipu",
+    "title": "An empire that ran on string",
+    "guess": {
+      "q": "The Inca ran a huge empire without writing as we know it. How did they keep their accounts?",
+      "right": "With knots in cords",
+      "wrong": [
+        "With painted pots",
+        "With carved bones"
+      ]
+    },
+    "story": [
+      "A quipu is a main cord with others hanging from it, from a few to several thousand. The kind of knot and its position showed a number, in tens, hundreds and thousands, much as we write them.",
+      "Specialists used them to keep track of taxes, population and the calendar over thousands of kilometres of mountains.",
+      "Researchers can read many of the numbers. Some quipus do not seem to be numbers at all. They may hold names or even stories. Nobody has worked out how to read them, and many were destroyed after the Spanish conquest."
+    ],
+    "moment": {
+      "year": 1450,
+      "when": "about 1450",
+      "title": "The Inca count in knots",
+      "text": "As the empire spreads across the Andes, officials record it on knotted cords."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Quipu"
+    ]
+  },
+  {
+    "id": "smallpox",
+    "title": "The last case",
+    "guess": {
+      "q": "Smallpox killed hundreds of millions of people in the 20th century. Who caught the last natural case, in 1977?",
+      "right": "A hospital cook in Somalia",
+      "wrong": [
+        "A sailor in Chile",
+        "A child in Nepal"
+      ]
+    },
+    "story": [
+      "Ali Maow Maalin gave directions to a vehicle carrying two sick children. The ride lasted minutes. He had avoided his own vaccination because it looked painful.",
+      "He recovered. Health workers vaccinated everyone around him, and the chain ended there. Apart from a laboratory accident in England the next year, that was the end of it. In 1980 the world was declared free of smallpox. It is still the only human disease we have wiped out.",
+      "Maalin later worked to persuade people to accept the polio vaccine, and told them his story. He died in 2013, of malaria, while working on a polio campaign."
+    ],
+    "moment": {
+      "year": 1977,
+      "title": "The last natural case of smallpox",
+      "text": "Ali Maow Maalin, a cook in Somalia, recovers. The disease is never caught in the wild again."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ali_Maow_Maalin",
+      "https://en.wikipedia.org/wiki/Smallpox"
+    ]
+  },
+  {
+    "id": "ice-trade",
+    "title": "The man who sold ice to the tropics",
+    "guess": {
+      "q": "In 1833 a ship sailed from Boston all the way to tropical Calcutta. What was it carrying?",
+      "right": "Ice",
+      "wrong": [
+        "Penguins",
+        "Cheese"
+      ]
+    },
+    "story": [
+      "Frederic Tudor had been trying to sell New England's frozen lakes since 1806. His first cargo, to the Caribbean island of Martinique, melted away because there was nowhere to keep it.",
+      "He kept at it. He built ice houses, packed the blocks in sawdust, and sold cheaply until rivals gave up. In 1833 he sent ice all the way to India, and made a profit.",
+      "By the middle of the century, ice from American lakes was cooling drinks on several continents. Then people learned to make it with machines."
+    ],
+    "moment": {
+      "year": 1833,
+      "title": "American ice reaches India",
+      "text": "A cargo of frozen lake water survives a voyage from Boston to Calcutta."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ice_trade"
+    ]
+  },
+  {
+    "id": "dancing-plague",
+    "title": "The summer they couldn't stop dancing",
+    "guess": {
+      "q": "In 1518 people in Strasbourg began dancing and could not stop. What did their doctors first prescribe?",
+      "right": "More dancing",
+      "wrong": [
+        "Bed rest",
+        "Cold baths"
+      ]
+    },
+    "story": [
+      "It started in July with one woman dancing in the street. Within days more than thirty people had joined her. Before it ended, between 50 and 400 were affected, depending on which record you trust.",
+      "The authorities were advised that the dancers should dance it out of their systems. Halls were reportedly set aside, with musicians. It did not help. In the end they were sent to the shrine of Saint Vitus.",
+      "Nobody is sure why it happened. Poisoned grain has been suggested. Many historians suspect extreme stress, in a city that had been through hunger and disease."
+    ],
+    "moment": {
+      "year": 1518,
+      "title": "The dancing plague",
+      "text": "In Strasbourg, people dance for weeks and cannot say why."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dancing_plague_of_1518"
+    ]
+  },
+  {
+    "id": "molasses",
+    "title": "The sticky wave",
+    "guess": {
+      "q": "In 1919 a wave about as fast as a car in a city street tore through Boston. What was it made of?",
+      "right": "Molasses",
+      "wrong": [
+        "Beer",
+        "Wet cement"
+      ]
+    },
+    "story": [
+      "A tank fifteen metres high burst on a mild January day, letting go 2.3 million gallons of thick brown syrup. It moved at around 35 miles an hour. It knocked down buildings, killed 21 people and injured 150.",
+      "There had been warnings. The tank groaned every time it was filled and may have leaked from the first day. The man in charge of building it had skipped basic safety tests.",
+      "The harbour stayed brown until summer. For decades, locals said that on hot days you could still smell it."
+    ],
+    "moment": {
+      "year": 1919,
+      "title": "The Great Molasses Flood",
+      "text": "A badly built tank bursts in Boston and floods the streets with syrup."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Great_Molasses_Flood"
+    ]
+  },
+  {
+    "id": "tulips",
+    "title": "Did tulips really ruin Holland?",
+    "guess": {
+      "q": "The story says that the crash in tulip prices in 1637 wrecked the Dutch economy. What do the records show?",
+      "right": "Hardly anyone was ruined",
+      "wrong": [
+        "A third of the country went broke",
+        "The government had to sell its navy"
+      ]
+    },
+    "story": [
+      "For a few months, prices for rare bulbs truly did go wild. At the top, some were priced at more than ten times what a skilled craftsman earned in a year. In February 1637 buyers stopped turning up.",
+      "The tales of ruined weavers and national disaster come mainly from a bestselling book of 1841, which drew on old pamphlets making fun of the traders.",
+      "The historian Anne Goldgar went through the archives. She found a fairly small group of well-off buyers, and fewer than half a dozen people in money trouble. Even they may have had other problems."
+    ],
+    "moment": {
+      "year": 1637,
+      "title": "Tulip prices collapse",
+      "text": "A craze for rare bulbs ends in the Netherlands. The legend outgrows the facts."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tulip_mania"
+    ]
+  },
+  {
+    "id": "wojtek",
+    "title": "Private Wojtek",
+    "guess": {
+      "q": "One member of a Polish supply company in the Second World War was fond of beer and wrestling. What was unusual about him?",
+      "right": "He was a bear",
+      "wrong": [
+        "He was 84 years old",
+        "He was a ghost in the records"
+      ]
+    },
+    "story": [
+      "Polish soldiers bought an orphaned cub in Iran and raised him on fruit, honey and syrup. They named him Wojtek. To get him on board a ship to Italy, they made him a soldier, with a rank.",
+      "At the Battle of Monte Cassino in 1944 he is said to have carried crates of ammunition after watching the men do it. The company changed its badge to a bear holding a shell.",
+      "After the war he moved to Scotland with his unit and lived in Edinburgh Zoo until 1963. Former comrades came to visit, and some threw him cigarettes, which he ate."
+    ],
+    "moment": {
+      "year": 1944,
+      "title": "A bear at Monte Cassino",
+      "text": "Private Wojtek is said to have helped carry ammunition in one of the hardest battles in Italy."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wojtek_(bear)"
+    ]
+  },
+  {
+    "id": "radium-girls",
+    "title": "The women who glowed",
+    "guess": {
+      "q": "Around 1920, young women painting watch dials with glowing paint were told to do what with their brushes?",
+      "right": "Shape the tip with their lips",
+      "wrong": [
+        "Rinse them in milk",
+        "Keep them frozen"
+      ]
+    },
+    "story": [
+      "The paint contained radium. Managers told the workers it was harmless. \"Lip, dip, paint\" was the routine. Some painted their nails and teeth for fun.",
+      "Then their teeth began to fall out and their jaws to crumble. The company blamed other things. Grace Fryer decided to sue, and it took her two years to find a lawyer willing to take the case.",
+      "Five women, by then very ill, won a settlement in 1928. Their cases helped to establish that workers could hold employers responsible for making them sick."
+    ],
+    "moment": {
+      "year": 1928,
+      "title": "The Radium Girls win",
+      "text": "Five dying dial painters make their employer pay, and change how work is made safe."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Radium_Girls"
+    ]
+  },
+  {
+    "id": "no-summer",
+    "title": "The year without a summer",
+    "guess": {
+      "q": "The summer of 1816 was so cold and wet that some holidaymakers stayed indoors and told ghost stories. What came out of it?",
+      "right": "Frankenstein",
+      "wrong": [
+        "Dracula",
+        "Sherlock Holmes"
+      ]
+    },
+    "story": [
+      "In April 1815 the volcano Tambora, in what is now Indonesia, exploded. Its dust spread round the world and dimmed the sun. The next year, snow fell in June in parts of North America, harvests failed, and Europe went hungry.",
+      "By Lake Geneva, Lord Byron and his friends were stuck inside by the endless rain. He suggested that each of them write a ghost story. Mary Shelley, 18 years old, began Frankenstein.",
+      "Nobody there knew about the volcano. It took scientists until the next century to connect the two."
+    ],
+    "moment": {
+      "year": 1816,
+      "title": "The year without a summer",
+      "text": "A volcano on the other side of the world chills Europe, and Mary Shelley starts a story."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Year_Without_a_Summer"
+    ]
+  },
+  {
+    "id": "mansa-musa",
+    "title": "The richest traveller",
+    "guess": {
+      "q": "In 1324 the ruler of Mali stopped in Cairo on his way to Mecca. What did his visit do to the price of gold?",
+      "right": "It fell, because he gave so much away",
+      "wrong": [
+        "It doubled",
+        "Nothing at all"
+      ]
+    },
+    "story": [
+      "Mansa Musa ruled one of the greatest gold producers in the world. He crossed the Sahara with thousands of people, many of them enslaved, and a huge quantity of gold.",
+      "In Cairo he spent and gave so freely that gold lost some of its value there. A writer who visited years later found people still talking about it. Musa himself ran short on the way home and had to borrow.",
+      "The journey put Mali on the map, literally. European mapmakers began to draw a king in West Africa holding a golden disc."
+    ],
+    "moment": {
+      "year": 1324,
+      "title": "Mansa Musa in Cairo",
+      "text": "The king of Mali spends so much gold that its price falls."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mansa_Musa"
+    ]
+  },
+  {
+    "id": "hedy-lamarr",
+    "title": "The film star's secret patent",
+    "guess": {
+      "q": "Hedy Lamarr was one of the most famous actresses in Hollywood. What did she also invent, in 1942?",
+      "right": "A way to stop enemies jamming torpedoes",
+      "wrong": [
+        "Waterproof make-up",
+        "The zip fastener"
+      ]
+    },
+    "story": [
+      "A torpedo guided by radio can be jammed if the enemy finds the frequency. Lamarr's idea was to keep changing it, with sender and receiver hopping together.",
+      "She worked it out with a composer, George Antheil. He had once tried to synchronise a whole group of player pianos, and their design used a similar paper roll.",
+      "The US Navy didn't use it during the war, and similar systems only appeared after the patent had run out. Related ideas are part of Bluetooth today. She finally received an award for it in 1997, aged 82."
+    ],
+    "moment": {
+      "year": 1942,
+      "title": "A film star patents frequency hopping",
+      "text": "Hedy Lamarr and George Antheil design a radio link that can't easily be jammed."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hedy_Lamarr"
+    ]
+  },
+  {
+    "id": "mincemeat",
+    "title": "The officer who never was",
+    "guess": {
+      "q": "In 1943 a fisherman found the body of a British officer off Spain, with secret letters. What was wrong with him?",
+      "right": "He didn't exist",
+      "wrong": [
+        "He was a double agent",
+        "He was an actor pretending to be dead"
+      ]
+    },
+    "story": [
+      "The body was that of Glyndwr Michael, a homeless man who had died in London. British intelligence dressed him as \"Major William Martin\" and filled his pockets with a life: ticket stubs, letters, a photo of a fiancée.",
+      "He also carried letters hinting that the Allies would land in Greece and Sardinia. Spain was neutral, and the British were counting on the letters reaching German hands. They did.",
+      "German reinforcements went to the wrong places, and the Allies landed in Sicily. The idea goes back to a list of tricks that is often credited to a young officer named Ian Fleming, who later invented James Bond."
+    ],
+    "moment": {
+      "year": 1943,
+      "title": "Operation Mincemeat",
+      "text": "A dead man with false papers helps hide the invasion of Sicily."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Operation_Mincemeat"
+    ]
+  },
+  {
+    "id": "ming-giraffe",
+    "title": "The giraffe at the emperor's court",
+    "guess": {
+      "q": "Around 1415 a giraffe from Africa arrived in China. What did people at court take it for?",
+      "right": "A qilin, a magical beast of good fortune",
+      "wrong": [
+        "A kind of dragon",
+        "A very tall camel"
+      ]
+    },
+    "story": [
+      "Between 1405 and 1433, Admiral Zheng He led seven enormous voyages from China across the Indian Ocean, as far as East Africa. His fleets carried silk and porcelain out, and brought back envoys, spices and animals.",
+      "The giraffe from Malindi, in today's Kenya, caused a sensation. The qilin of legend was said to appear when a ruler was wise and just, which suited the emperor very well.",
+      "Then the voyages stopped. New rulers had other priorities. When Portuguese ships rounded Africa at the end of the century, China's great fleet was long gone."
+    ],
+    "moment": {
+      "year": 1415,
+      "when": "about 1415",
+      "title": "A giraffe reaches China",
+      "text": "Zheng He's fleet brings an animal from East Africa that the court takes for a good omen."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zheng_He"
+    ]
   }
 ]

@@ -1,0 +1,288 @@
+{
+  "id": "checklist-manifesto",
+  "title": "The Checklist Manifesto",
+  "author": "Atul Gawande",
+  "year": 2009,
+  "about": "A surgeon finds that one of the best ways to help very skilled people is also one of the humblest: a short list.",
+  "lessons": [
+    {
+      "id": "checklist-manifesto-1",
+      "title": "Too much for one person to fly",
+      "idea": [
+        "We used to fail mostly because we didn't know enough. Gawande, a surgeon, argues that in many fields this has changed. The knowledge is there. We fail because there is so much of it that nobody can apply all of it, correctly, every time.",
+        "More training doesn't solve this on its own, because the people who forget a step are often the best-trained ones. They've done it a thousand times, their mind is on the hard part, and the easy part slips by.",
+        "That's the kind of mistake a checklist is made for. It doesn't teach you your job. It catches what an expert drops."
+      ],
+      "example": [
+        "In October 1935, the US Army held a flying competition for a new bomber. Boeing's entry, the Model 299, was far ahead of its rivals. It was bigger, faster and could fly further. The contest looked like a formality.",
+        "The plane took off, climbed, stalled, and crashed in flames. Two of the five men on board died, including the pilot, Major Ployer Hill. He was one of the most experienced test pilots the army had. Nothing was wrong with the aircraft. He had forgotten to release a lock on the tail controls.",
+        "The Model 299 had more to look after than any plane before it, and a newspaper called it too much airplane for one man to fly. The army chose a smaller design.",
+        "A few people still believed in it. A group of pilots sat down and thought about what to do. They didn't ask for more training, since it was hard to imagine anyone better trained than Hill. They wrote a list of simple checks for take-off, flight and landing, short enough to fit on a card. Everything on it was something every pilot already knew.",
+        "With the list in hand, they flew the plane for 1.8 million miles without a single accident. The army ordered almost 13,000. We know it as the B-17.",
+        "The pilots weren't insulted by the card. It let them stop using their memory for the boring parts, so that they could give their full attention to flying. Doctors, builders and cooks have borrowed the same trick."
+      ],
+      "try": "Think of something you do well and often, such as packing for a trip or locking up at night. What do you forget when you're distracted? Write those three or four things on a card, and leave out everything you never forget.",
+      "quiz": [
+        {
+          "q": "Why did the Model 299 crash?",
+          "right": "An experienced pilot forgot to release a control lock",
+          "wrong": [
+            "The engines failed",
+            "The weather turned"
+          ],
+          "why": "The plane was fine. One simple step was missed among many."
+        },
+        {
+          "q": "Why didn't the pilots ask for more training?",
+          "right": "The man who crashed was already among the best",
+          "wrong": [
+            "There was no money for it",
+            "Training was forbidden"
+          ],
+          "why": "Skill wasn't what was missing, so more of it wouldn't have helped."
+        },
+        {
+          "q": "What was on the checklist?",
+          "right": "Basic steps every pilot already knew",
+          "wrong": [
+            "Secrets about the engine",
+            "Advice on dogfighting"
+          ],
+          "why": "It was there to catch what slips from memory, not to teach."
+        }
+      ],
+      "moment": {
+        "year": 1935,
+        "title": "A crash leads to the pilot's checklist",
+        "text": "Boeing's best bomber goes down because of a forgotten lock. Pilots answer with a list on a card."
+      },
+      "sources": [
+        "https://www.newyorker.com/magazine/2007/12/10/the-checklist",
+        "https://en.wikipedia.org/wiki/Boeing_B-17_Flying_Fortress"
+      ]
+    },
+    {
+      "id": "checklist-manifesto-2",
+      "title": "Five steps and the right to say stop",
+      "idea": [
+        "Skipping a step once usually has no consequences. That's the problem. You wash your hands nine times out of ten, nothing terrible happens on the tenth, and you learn without noticing that the step is optional.",
+        "A list makes the minimum visible. It says that these things happen every time, including when you're busy, when it's late and when you're important.",
+        "But Gawande found that a list on paper isn't enough. Someone has to be allowed to point at it."
+      ],
+      "example": [
+        "In 2001 Peter Pronovost, a doctor at Johns Hopkins Hospital, chose one small problem. Patients in intensive care are often given a thin tube into a large vein, and these tubes can cause deadly infections. He wrote five steps on a sheet of paper. Wash your hands. Clean the patient's skin with antiseptic. Cover the patient with sterile sheets. Wear a mask, hat, gown and gloves. Put a sterile dressing over the spot afterwards.",
+        "No doctor would have learned anything from it. But when nurses quietly watched for a month, they saw that in more than a third of cases, at least one step was left out.",
+        "So Pronovost persuaded the hospital to do something new. Nurses could now stop a doctor who skipped a step. The list gave them the words, and the hospital promised to back them up. Over the next year, the rate of these infections, counted over the first ten days, went from 11 percent to zero.",
+        "Then it was tried across the state of Michigan, in more than a hundred intensive care units. Within three months, the typical unit had cut these infections from 2.7 per thousand days of use to none. The team estimated that around 1,500 lives were saved in the first year and a half.",
+        "The five steps cost almost nothing. The thing that had been missing was an agreement that anyone in the room could say \"you forgot one\".",
+        "Every unit in Michigan also got a senior manager who came by each month, listened to complaints and fixed things. Some units turned out not to have the right antiseptic soap at all."
+      ],
+      "try": "In one thing that you do with someone else, such as driving, cooking or a project at work, agree on one step that matters. Give the other person clear permission to stop you if you miss it. Then thank them the first time they do.",
+      "quiz": [
+        {
+          "q": "What did Pronovost's list contain?",
+          "right": "Five basic steps doctors already knew",
+          "wrong": [
+            "A new medicine",
+            "Fifty detailed rules"
+          ],
+          "why": "It was deliberately ordinary. The trouble was that steps were being skipped."
+        },
+        {
+          "q": "What new power did nurses get?",
+          "right": "To stop a doctor who skipped a step",
+          "wrong": [
+            "To operate",
+            "To choose the patients"
+          ],
+          "why": "Without somebody allowed to speak up, a list is only paper."
+        },
+        {
+          "q": "What did the nurses' month of watching show?",
+          "right": "At least one step was missed in over a third of cases",
+          "wrong": [
+            "Nobody ever washed their hands",
+            "Everything was done perfectly"
+          ],
+          "why": "Each slip seemed harmless, which is why it kept happening."
+        }
+      ],
+      "moment": {
+        "year": 2001,
+        "title": "Five steps against infection",
+        "text": "Peter Pronovost writes down what every doctor knows, and infections in his unit nearly vanish."
+      },
+      "caveat": "In Michigan, the list came together with regular coaching, tracking of results and support from hospital bosses. The list probably wasn't working by itself.",
+      "sources": [
+        "https://www.newyorker.com/magazine/2007/12/10/the-checklist",
+        "https://pubmed.ncbi.nlm.nih.gov/17192537/",
+        "https://en.wikipedia.org/wiki/Peter_Pronovost"
+      ]
+    },
+    {
+      "id": "checklist-manifesto-3",
+      "title": "Bad lists and good ones",
+      "idea": [
+        "Most people who hate checklists have met bad ones. They're long and vague, and they were written at a desk by someone who has never done the job. They treat the reader as a fool, and they get ticked off at the end of the day all at once.",
+        "To find out what a good one looks like, Gawande went to see the people at Boeing who write them for pilots. Theirs have to work in an emergency, with alarms going off, so there is no room for decoration.",
+        "What he brought back can be used by anybody. A good list is short, precise and easy to use in a hard moment. It doesn't try to spell out everything."
+      ],
+      "example": [
+        "The first thing to choose is the pause. When, exactly, do you stop and look? Before the engines start. Before the first cut. Before you press send. A list without a clear moment of its own will be forgotten, however good it is.",
+        "The second choice is the type. In one kind, people do their jobs from memory, then stop and confirm that everything was done. This suits experienced people who need freedom. In the other, you read each line and do it as you go, like a recipe. This suits rare or frightening situations, when memory can't be trusted.",
+        "Then comes the length. The rule of thumb is between five and nine items for each pause, or roughly what fits in a minute. After that, people start taking shortcuts. So you leave out what nobody ever forgets, and keep what is both dangerous to skip and sometimes skipped. Pilots' lists don't tell them to fly the plane, or nearly so. One emergency list for a failed engine does begin with exactly that reminder, because under stress some pilots forgot.",
+        "Lastly, a list has to be tried out in the real world. The first version always fails. Something is unclear or it takes too long, and you fix it and try again. Nobody gets it right at the desk.",
+        "Good lists are also honest about what they're for. They free up your head, and they don't replace your judgement."
+      ],
+      "try": "Take a list that you already use, for shopping, travel or work. Cut it to nine lines or fewer. Then write at the top the exact moment when you'll look at it, such as \"before I close the front door\".",
+      "quiz": [
+        {
+          "q": "What should you leave out of a checklist?",
+          "right": "Things nobody ever forgets",
+          "wrong": [
+            "Anything dangerous",
+            "The moment to use it"
+          ],
+          "why": "Every needless line makes people less likely to read the ones that matter."
+        },
+        {
+          "q": "When is it best to read each step and do it as you go?",
+          "right": "In rare or stressful situations",
+          "wrong": [
+            "In routines you do every day",
+            "Never"
+          ],
+          "why": "When you're under pressure or out of practice, memory is at its worst."
+        },
+        {
+          "q": "What is a \"pause point\"?",
+          "right": "The moment when you stop and use the list",
+          "wrong": [
+            "A coffee break",
+            "A gap in the instructions"
+          ],
+          "why": "A list needs its own clear moment or it won't be used at all."
+        }
+      ],
+      "sources": [
+        "https://www.harvardmagazine.com/2010/01/atul-gawande-checklist-manifesto",
+        "https://sachachua.com/blog/2015/03/sketched-book-checklist-manifesto-get-things-right-atul-gawande/",
+        "https://www.stevegrossi.com/on/the-checklist-manifesto"
+      ]
+    },
+    {
+      "id": "checklist-manifesto-4",
+      "title": "Say your name first",
+      "idea": [
+        "We picture a great surgeon or a great pilot working alone. In fact, the hard things are done by groups of people, and often by people who met that morning. Groups have their own way of failing. Somebody notices a problem and doesn't mention it.",
+        "They may be new or junior, or simply not sure. By the time they're sure, it's too late. Gawande came to believe that some of the most powerful lines on a checklist aren't about equipment. They're about talking.",
+        "People who have already spoken once in a room find it much easier to speak again."
+      ],
+      "example": [
+        "Around 2007, Gawande led a project for the World Health Organization to make surgery safer all over the world. The result was a single page with 19 checks, used at three moments: before the anaesthetic, before the first cut, and before the patient leaves the room.",
+        "Some were what you'd expect. Is this the right patient? Is it the right side of the body? Have antibiotics been given? But one check asked everybody in the room to introduce themselves by name and role. Another asked the surgeon, the anaesthetist and the nurses to say what worried them about this case.",
+        "It was tried in eight hospitals, from Seattle and London to a rural district in Tanzania. Among nearly 4,000 patients after the change, major complications fell from 11 percent to 7, and deaths from 1.5 percent to 0.8.",
+        "Gawande began using the list himself and didn't expect to need it. He was Harvard-trained, after all. He has admitted that hardly a week goes by without it catching something.",
+        "The introductions can look like good manners and nothing more. But a nurse who has told you her name is no longer just \"nurse\". And when she sees that something's wrong, she has already used her voice in that room. Gawande calls it an activation."
+      ],
+      "try": "At the next meeting, dinner or game where some people don't know each other, make sure that everybody says their name and one short thing in the first five minutes. Notice whether the quiet ones speak up more later on.",
+      "quiz": [
+        {
+          "q": "Why does the list ask people to introduce themselves?",
+          "right": "Those who've spoken once are more likely to speak up again",
+          "wrong": [
+            "It is required by law",
+            "To fill time before the operation"
+          ],
+          "why": "Problems are often noticed by someone who doesn't dare to mention them."
+        },
+        {
+          "q": "What happened to deaths in the eight test hospitals?",
+          "right": "They fell from 1.5 percent to 0.8",
+          "wrong": [
+            "They stayed the same",
+            "They doubled"
+          ],
+          "why": "Major complications fell as well, from 11 percent to 7."
+        },
+        {
+          "q": "When did the team use the list?",
+          "right": "At three set moments in every operation",
+          "wrong": [
+            "Once a year",
+            "Only when something went wrong"
+          ],
+          "why": "The checks were tied to natural pauses in the work."
+        }
+      ],
+      "moment": {
+        "year": 2009,
+        "title": "A one-page list for surgeons",
+        "text": "Nineteen checks, tried in eight hospitals around the world, are followed by fewer deaths after surgery."
+      },
+      "caveat": "Later results are mixed. When hospitals in Ontario, Canada, were all told to adopt such lists, a large study in 2014 found no significant drop in deaths. Many researchers think it matters whether teams truly use the list or merely tick the boxes.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/19144931/",
+        "https://pubmed.ncbi.nlm.nih.gov/24620866/",
+        "https://en.wikipedia.org/wiki/WHO_Surgical_Safety_Checklist",
+        "https://www.npr.org/2010/01/05/122226184/atul-gawandes-checklist-for-surgery-success"
+      ]
+    },
+    {
+      "id": "checklist-manifesto-5",
+      "title": "The bowl of sweets that wasn't a joke",
+      "idea": [
+        "When something is too complicated to check completely, you can choose one small detail that tells you whether the rest was taken seriously. It has to be easy to see, and it should only come out right if someone has read the instructions.",
+        "Gawande noticed that people who manage very complex work often have a test like this. It looks fussy from the outside. From the inside, it's a fast way to find out whether you need to look harder.",
+        "The detail isn't important in itself. It's a question: did anybody read this?"
+      ],
+      "example": [
+        "In the 1980s, the rock band Van Halen was famous for an absurd demand. Their contract said that there must be a bowl of M&M's backstage with every brown one taken out. If there were brown ones, the band could cancel the show at the organiser's expense. Newspapers loved it as an example of spoiled rock stars.",
+        "The singer, David Lee Roth, later explained. Their show was enormous, with far more equipment than most halls had ever had to handle. The contract was full of technical instructions about weight, wiring and the strength of the floor. If the crew missed something, people could get hurt.",
+        "So they buried the line about the sweets in the middle. When Roth walked backstage and saw a brown M&M, he knew that the contract hadn't been read, and they went through the whole set-up again line by line. They were sure to find mistakes, he said. At one show in Pueblo, Colorado, the organisers hadn't read the weight limits, and the stage sank into the hall's new floor.",
+        "You can use the same idea in small ways. Ask for a particular word in the subject line when people apply for a job. Look at the toilets before you judge a restaurant's kitchen. It isn't proof. It's a hint about where to look next.",
+        "It also works on yourself. An unmade bed or an unopened letter may be your own brown M&M: no disaster, but a sign that you've stopped reading your own instructions."
+      ],
+      "try": "Choose your own brown M&M. What small thing is the first to slip when you're doing too much? The next time you notice it, don't scold yourself. Take it as a signal to spend five minutes checking the bigger things.",
+      "quiz": [
+        {
+          "q": "What did a brown M&M tell the band?",
+          "right": "The contract hadn't been read carefully",
+          "wrong": [
+            "The organisers were mean",
+            "The sweets were old"
+          ],
+          "why": "If the small line had been missed, a dangerous one might have been missed too."
+        },
+        {
+          "q": "Why was the contract so detailed?",
+          "right": "The show was heavy and could be dangerous",
+          "wrong": [
+            "The band loved paperwork",
+            "The halls had asked for it"
+          ],
+          "why": "Weight, wiring and floors all had to be right, or people could be hurt."
+        },
+        {
+          "q": "What makes a good signal like this?",
+          "right": "It's easy to see and depends on someone having paid attention",
+          "wrong": [
+            "It's the most important item",
+            "It's kept secret from everybody"
+          ],
+          "why": "It's a quick clue that tells you whether to look more closely."
+        }
+      ],
+      "moment": {
+        "year": 1982,
+        "title": "No brown M&M's",
+        "text": "Van Halen's contract hides a strange demand that works as a safety check."
+      },
+      "sources": [
+        "https://www.snopes.com/fact-check/brown-out/",
+        "https://en.wikipedia.org/wiki/Van_Halen",
+        "https://www.npr.org/2010/01/05/122226184/atul-gawandes-checklist-for-surgery-success"
+      ]
+    }
+  ]
+}

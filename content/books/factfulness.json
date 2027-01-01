@@ -1,0 +1,279 @@
+{
+  "id": "factfulness",
+  "title": "Factfulness",
+  "author": "Hans Rosling",
+  "year": 2018,
+  "about": "A Swedish doctor shows why nearly everyone gets the world wrong, and gives you simple habits for seeing it as it is.",
+  "lessons": [
+    {
+      "id": "factfulness-1",
+      "title": "Most people live in the middle",
+      "idea": [
+        "We like to split things in two: rich and poor, them and us, the developed world and the developing one. Rosling, a Swedish doctor who taught global health, calls this the gap instinct. It gives us a picture of two groups with an empty space between them.",
+        "The picture is decades out of date. If you look at how people really live, you find that the space in between is where most of them are.",
+        "Two groups make a better story, so the idea survives. And two averages set side by side always look like a gap, even when the people behind them overlap almost completely."
+      ],
+      "example": [
+        "Rosling replaced the two boxes with four levels, based on what a person has to live on each day. On Level 1, it's less than two dollars. You walk barefoot to fetch water, and there's one meal to cook, over an open fire. On Level 2, up to about eight dollars, you might have a bicycle, a gas canister and sandals. On Level 3, up to about thirty-two, there's a tap, a fridge and perhaps a motorbike. Level 4 is everything above that. If you're reading this, it is probably where you live.",
+        "Each level is a completely different life. Moving from 1 to 2 changes everything. But from Level 4, Rosling noted, the other three all look equally poor, in the same way that from the top of a tall building, all the houses below look equally low.",
+        "So how many people are on each? At the time of the book, about one billion were on Level 1, three billion on Level 2, two billion on Level 3 and one billion on Level 4. Five billion of the seven billion were in the middle.",
+        "The habit he recommends is simple. Whenever someone tells you about a gap, look for the majority. Ask where most people are. It's usually right where the gap is supposed to be.",
+        "The levels are averages too, of course. A country can have people on all four, and so can a single city. Rosling's point was that four rough steps are much closer to real life than two boxes."
+      ],
+      "try": "The next time you read that two groups are \"worlds apart\", ask how much they overlap. If the article gives only two averages or two extreme cases, you haven't been shown a gap yet. Look for where most people are.",
+      "quiz": [
+        {
+          "q": "Where did most people live at the time of Rosling's book, in his four levels?",
+          "right": "On Levels 2 and 3",
+          "wrong": [
+            "On Level 1",
+            "On Level 4"
+          ],
+          "why": "About five billion out of seven were in the middle."
+        },
+        {
+          "q": "Why do people on Level 4 find the other levels hard to tell apart?",
+          "right": "They all look equally poor from above",
+          "wrong": [
+            "There's no real difference",
+            "The numbers are kept secret"
+          ],
+          "why": "From a tall building, every house below looks low, though the lives in them differ enormously."
+        },
+        {
+          "q": "What should you look for when someone describes a gap?",
+          "right": "The majority",
+          "wrong": [
+            "The richest person",
+            "The most shocking photo"
+          ],
+          "why": "Comparing extremes or averages hides where most people are."
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Factfulness",
+        "https://www.gapminder.org/factfulness/gap/",
+        "https://www.weforum.org/agenda/2018/04/bill-gates-says-he-now-lumps-the-the-world-into-4-income-groups-here-s-how-it-breaks-down"
+      ]
+    },
+    {
+      "id": "factfulness-2",
+      "title": "Bad and better at the same time",
+      "idea": [
+        "Ask people whether the world is getting better or worse, and most say worse. Rosling found this again and again, in rich countries and among experts. On many basic measures, they're wrong.",
+        "He put it down to the negativity instinct. Bad things happen suddenly, and they make the news. Good things often happen slowly, and nobody announces them. There's no headline that says \"another 100,000 children did not die this month\".",
+        "His answer wasn't to be cheerful. He disliked being called an optimist. His answer was to hold two thoughts at once: things can be bad, and they can be getting better."
+      ],
+      "example": [
+        "He compared the world to a premature baby in an incubator. Her breathing and heart rate are checked all the time. After a week, she's improving on every measure, but she still has to stay there because her condition is critical. Is she doing badly? Yes. Is she getting better? Yes. Nobody would say that because she's improving, everyone can go home.",
+        "The numbers on child deaths work in the same way. Historians think that for most of human history, around half of all children died before they grew up. Today, it's about 4 in every 100 worldwide. This is one of the greatest things people have ever done.",
+        "And it is still awful. Those 4 in 100 add up to almost six million children a year, and most of those deaths could be prevented. In the countries where children are safest, fewer than one in 200 die.",
+        "Researchers at Our World in Data put the whole thing in three short statements. The world is awful. The world is much better. The world can be much better. All three are true, and the third follows from the other two. If you only hear the first, you might conclude that nothing works. If you only hear the second, you might think there's nothing left to do.",
+        "Rosling's advice was to expect bad news. When you hear some, ask whether you'd have been told about it if things had improved by just as much."
+      ],
+      "try": "Take one piece of bad news that bothers you today. Look up how the same thing was 30 years ago. Then say both halves out loud: \"It's bad, and it's...\" Fill in better or worse, whichever the numbers show.",
+      "quiz": [
+        {
+          "q": "What was Rosling's point about the baby in the incubator?",
+          "right": "Something can be critical and improving at once",
+          "wrong": [
+            "Babies need more checks",
+            "Improvement means the danger is over"
+          ],
+          "why": "\"Bad\" describes the level, and \"better\" describes the direction."
+        },
+        {
+          "q": "Why does the news make the world look as if it's getting worse?",
+          "right": "Bad events are sudden, and progress is slow and quiet",
+          "wrong": [
+            "Journalists aren't allowed to print good news",
+            "Good things have stopped happening"
+          ],
+          "why": "Gradual improvement rarely counts as an event."
+        },
+        {
+          "q": "Roughly how many children died before growing up, for most of history?",
+          "right": "About half",
+          "wrong": [
+            "About 1 in 100",
+            "About 1 in 20"
+          ],
+          "why": "Today it's about 4 in 100, which is far better and still much too high."
+        }
+      ],
+      "sources": [
+        "https://ourworldindata.org/much-better-awful-can-be-better",
+        "https://www.gapminder.org/factfulness/negativity/",
+        "https://en.wikipedia.org/wiki/Factfulness"
+      ]
+    },
+    {
+      "id": "factfulness-3",
+      "title": "Lines don't stay straight",
+      "idea": [
+        "When we see a line going up, we carry on drawing it in our heads. Rosling called this the straight line instinct. It helps you catch a ball or cross a road. It's a poor guide to the future.",
+        "Most things that grow don't grow in a straight line. Babies put on weight very quickly in the first months. If they kept it up, they'd be enormous by the age of ten. Nobody worries, because we've all seen how children grow. With less familiar lines, we don't notice our mistake.",
+        "So he suggested asking what shape the curve really is. It may be an S, a slide or a hump, and you usually can't tell from the middle."
+      ],
+      "example": [
+        "His favourite example was the world's population. Most people have the impression that it's simply growing and growing, and that something drastic will have to be done to stop it.",
+        "The total is still going up. But the growth rate reached its peak in the 1960s, at over two percent a year. It has been falling ever since, and is now under one percent. The United Nations expects the total to level off before the end of this century.",
+        "The reason is that families have become smaller nearly everywhere. As children survive, as girls go to school and as people leave extreme poverty, parents choose to have fewer children.",
+        "Rosling popularised a name for the turning point: \"peak child\", the moment when the number of children in the world stops growing. According to the UN's figures, the number of children under five peaked around 2017.",
+        "Then why does the population keep rising for decades more? Because the big generations born earlier are still growing up and growing older. Rosling liked to explain this by filling up rows of adults with cardboard boxes or toilet rolls. There don't have to be more children than now for there to be many more adults.",
+        "None of this means the future will look after itself. It means that the curve already had a bend in it, and that most of us were arguing about a straight line that wasn't there."
+      ],
+      "try": "Find a chart or a claim that says something \"will\" reach a certain number if it goes on like this. Cover the future part with your thumb. Draw two other ways in which the line could go, and ask what would have to be true for each.",
+      "quiz": [
+        {
+          "q": "When did the world's population grow fastest in percentage terms?",
+          "right": "In the 1960s",
+          "wrong": [
+            "In the last five years",
+            "In the 1700s"
+          ],
+          "why": "Growth peaked at over two percent a year, and has more than halved since then."
+        },
+        {
+          "q": "What does \"peak child\" mean?",
+          "right": "The number of children stops growing",
+          "wrong": [
+            "Families have more children than ever",
+            "Children are taller than before"
+          ],
+          "why": "UN figures put the peak for children under five at around 2017."
+        },
+        {
+          "q": "If there are no more children than before, why does the population keep rising?",
+          "right": "Large generations already born are growing older",
+          "wrong": [
+            "The figures are wrong",
+            "People are moving between countries"
+          ],
+          "why": "The adult age groups fill up over time, even with a steady number of births."
+        }
+      ],
+      "moment": {
+        "year": 1968,
+        "title": "Population growth starts to slow",
+        "text": "The world's growth rate peaks in the late 1960s. The worries carry on for decades."
+      },
+      "sources": [
+        "https://ourworldindata.org/population-growth",
+        "https://en.wikipedia.org/wiki/World_population",
+        "https://en.wikipedia.org/wiki/Factfulness"
+      ]
+    },
+    {
+      "id": "factfulness-4",
+      "title": "Never leave a number on its own",
+      "idea": [
+        "A large number on its own can make you feel that something is enormous, or a catastrophe, or a triumph. But there's no such thing as a large number by itself. It's only large compared to something.",
+        "Rosling called this the size instinct. His remedy was nearly a reflex. When you're given one number, ask for at least one more. What was it last year, or 50 years ago? What is it somewhere else? What happens if you divide it by the number of people?",
+        "Dividing is often what changes the story most. A total tells you how big a country is as much as it tells you how it's doing."
+      ],
+      "example": [
+        "He tells this with the most painful number he could find. In 2016, 4.2 million babies died before their first birthday. You can't read that without feeling something, and you shouldn't. Each one was a family's whole world.",
+        "Now add a second number. In 1950, it was 14.4 million. That means ten million fewer in a single year, though many more babies were being born. The first number on its own says that the world is failing. With the second one beside it, you see that something is working. And then you can ask what it is, and how to do more of it.",
+        "Rosling had learned to think in proportions the hard way. Around 1980 he was the only doctor for a large district in Mozambique. He came to see that if he gave everything to the patients in front of him in the hospital, he would miss the much larger number of children who were dying at home and never got there. Clean water, vaccinations and trained village health workers could save more lives than he ever could on the ward.",
+        "It felt heartless to count. He decided that refusing to count was worse, because then the people he couldn't see didn't matter.",
+        "Comparing isn't a way to make bad things sound small. Sometimes the second number shows that a problem is much bigger than you thought. You don't know which until you look.",
+        "Gapminder, the foundation he started with his son and daughter-in-law, puts it briefly: big numbers always look big."
+      ],
+      "try": "The next big number you see today, put a second one next to it. Divide it by the number of people, or find the same figure from ten years ago. Notice whether your feeling about it changes.",
+      "quiz": [
+        {
+          "q": "What should you do with a single impressive number?",
+          "right": "Compare it with another one",
+          "wrong": [
+            "Memorise it",
+            "Round it up"
+          ],
+          "why": "A number only becomes large or small next to something else."
+        },
+        {
+          "q": "What did Rosling add to the 4.2 million infant deaths of 2016?",
+          "right": "The figure for 1950, which was 14.4 million",
+          "wrong": [
+            "A photograph",
+            "The cost of hospitals"
+          ],
+          "why": "The second number shows an enormous improvement that the first one hides."
+        },
+        {
+          "q": "What did Rosling realise in Mozambique?",
+          "right": "Most of the dying children never reached his hospital",
+          "wrong": [
+            "The hospital had too many doctors",
+            "Counting patients was pointless"
+          ],
+          "why": "Simple measures outside the hospital could save more lives than work inside it."
+        }
+      ],
+      "sources": [
+        "https://www.nehrlich.com/blog/2018/06/26/factfulness-by-hans-rosling/",
+        "https://www.gapminder.org/factfulness/size/",
+        "https://en.wikipedia.org/wiki/Hans_Rosling"
+      ]
+    },
+    {
+      "id": "factfulness-5",
+      "title": "Be careful when it feels urgent",
+      "idea": [
+        "\"Now or never.\" \"We have to do something.\" Rosling called the feeling behind those words the urgency instinct. It saved our ancestors from lions. In a complicated problem, it makes us act before we understand.",
+        "The pressure to do something can be so strong that nobody asks what the something will do. We judge the decision by how bold it looks, and the side effects come later and happen to someone else.",
+        "His rule was to take a breath. It's hardly ever now or never, and it's hardly ever one or the other. Ask for more information, and for a smaller step."
+      ],
+      "example": [
+        "He told a painful story to explain why he cared so much about this. In 1981 he was a young doctor in Nacala, in Mozambique, when people started turning up with paralysed legs. He had never seen the illness in any book. It might have been infectious.",
+        "The mayor wanted to protect the city and asked whether the army should block the road. Rosling didn't know. He felt that something had to be done, and he agreed.",
+        "The next morning the buses didn't run. Women on their way to sell their goods at the market persuaded some fishermen to take them round by sea instead. The small boats turned over in the waves, and mothers, children and fishermen drowned.",
+        "The illness wasn't infectious at all. After a long investigation, he and his colleagues traced it to cassava, a root that contains poison unless it's carefully prepared. In a hungry year, people had cut corners. The disease is now called konzo.",
+        "Rosling spent days studying the illness and less than a minute thinking about what closing the road would do. He carried that with him for 35 years, and wrote it down near the end of his life so that others would pause.",
+        "Its neighbour in the book is the blame instinct. When something goes wrong, we look for a villain and then stop looking. He could have blamed the mayor. Instead he asked what had made a bad decision so easy for a sensible person to take.",
+        "People who want to sell you something know this feeling too. That's what countdown clocks are for."
+      ],
+      "try": "The next time you feel you must decide this minute, ask two questions first. \"What happens if I wait a day?\" and \"Who gets hurt if this goes wrong?\" If waiting costs nothing, wait.",
+      "quiz": [
+        {
+          "q": "Why did people drown after the road was closed?",
+          "right": "They tried to get to market by boat",
+          "wrong": [
+            "The illness made them fall into the sea",
+            "The road was flooded"
+          ],
+          "why": "Closing the road solved one imagined problem and created a real one."
+        },
+        {
+          "q": "What caused the mysterious illness?",
+          "right": "Badly prepared cassava",
+          "wrong": [
+            "A virus carried by travellers",
+            "Dirty well water"
+          ],
+          "why": "In a hungry year, people didn't have time to prepare the root properly."
+        },
+        {
+          "q": "What is Rosling's advice when something feels urgent?",
+          "right": "Take a breath and look for a smaller step",
+          "wrong": [
+            "Act first and explain later",
+            "Find out who is to blame"
+          ],
+          "why": "Most decisions aren't really now or never."
+        }
+      ],
+      "moment": {
+        "year": 1981,
+        "title": "Rosling investigates a mystery illness",
+        "text": "In Mozambique, a young doctor tracks a paralysing disease to badly prepared cassava."
+      },
+      "sources": [
+        "https://www.gapminder.org/factfulness/urgency/",
+        "https://www.gapminder.org/factfulness/blame/",
+        "https://en.wikipedia.org/wiki/Hans_Rosling",
+        "https://quillette.com/2018/06/19/factfulness-a-review"
+      ]
+    }
+  ]
+}

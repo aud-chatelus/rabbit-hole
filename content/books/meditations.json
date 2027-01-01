@@ -1,0 +1,287 @@
+{
+  "id": "meditations",
+  "title": "Meditations",
+  "author": "Marcus Aurelius",
+  "year": 175,
+  "about": "The most powerful man in the Roman world kept a notebook to remind himself how to behave. He never meant us to read it.",
+  "lessons": [
+    {
+      "id": "meditations-1",
+      "title": "Expect difficult people",
+      "idea": [
+        "It's the morning, and you haven't met anyone yet. Marcus Aurelius suggests using this moment to tell yourself what's coming. Today you'll run into people who interfere, people who are ungrateful, people who are arrogant, dishonest or jealous.",
+        "It sounds gloomy. But he's doing it to stay kind. What makes us lose our temper is often the surprise. If you've already expected the rude driver and the colleague who takes the credit, you don't need to be shocked when they turn up.",
+        "Then comes the second half, and it matters just as much. These people aren't a different species. They're relatives."
+      ],
+      "example": [
+        "Marcus ruled the Roman Empire from the year 161 to 180. He could have had difficult people removed. Instead he had to listen to them all day long: senators, generals, lawyers and people asking for favours. In the evenings he wrote notes to himself in Greek, and this one opens the second book.",
+        "His argument goes like this. People who behave badly do so because they don't know what's truly good. I do know something about it, or at least I'm trying. So they can't really harm me, since nobody else can make me behave badly. And I can't hate them either, because we're made to work together, like two hands, or like the upper and lower teeth.",
+        "The teeth are a good picture. They press against each other all day, and that's how they do their job. A mouth in which the upper teeth resented the lower ones wouldn't work very well.",
+        "He isn't saying that you should put up with everything. He was a judge and a commander, and he made hard decisions. He wanted to make them without hatred, as it clouds the mind of the person who carries it around.",
+        "Notice, too, that he had to keep writing it down. If it had come easily to him, one note would have been enough.",
+        "And there's a quiet joke in it, if you look for it. On some days, the difficult person that others have to prepare for is you. He knew that too, and often reminds himself of his own faults before he judges someone else's."
+      ],
+      "try": "Tomorrow, before your first meeting or message, name one annoying thing that somebody will probably do. Decide now how you'd like to react. When it happens, you can say to yourself, \"Ah, there it is.\"",
+      "quiz": [
+        {
+          "q": "Why does Marcus list unpleasant people first thing in the morning?",
+          "right": "So that they don't catch him by surprise",
+          "wrong": [
+            "To decide whom to punish",
+            "To find a reason to stay in bed"
+          ],
+          "why": "If you already expect it, it's easier to stay calm and decent."
+        },
+        {
+          "q": "Which picture does he use for people who have to work together?",
+          "right": "The upper and lower teeth",
+          "wrong": [
+            "Bees and flowers",
+            "The sun and the moon"
+          ],
+          "why": "They press against each other, and that's how they do their work."
+        },
+        {
+          "q": "Why, in his view, do people behave badly?",
+          "right": "They don't know what's truly good",
+          "wrong": [
+            "They were born evil",
+            "They enjoy being hated"
+          ],
+          "why": "He sees it as a kind of ignorance, which makes it easier not to hate them."
+        }
+      ],
+      "moment": {
+        "year": 161,
+        "title": "Marcus Aurelius becomes emperor",
+        "text": "A man who'd rather study philosophy takes charge of the Roman Empire."
+      },
+      "sources": [
+        "https://www.gutenberg.org/ebooks/15877",
+        "https://en.wikipedia.org/wiki/Meditations",
+        "https://en.wikipedia.org/wiki/Marcus_Aurelius"
+      ]
+    },
+    {
+      "id": "meditations-2",
+      "title": "Why get up?",
+      "idea": [
+        "One of the most human passages in the book is about not wanting to get out of bed. The ruler of the known world is lying there under the covers, where it's warm, and he's arguing with himself.",
+        "His answer is that he's getting up to do the work of a human being. That's what he's here for. Was I made, he asks, to lie under a blanket and keep warm?",
+        "And the other half of him replies, but it's nicer here. He writes that down as well. It's what makes the passage so convincing."
+      ],
+      "example": [
+        "He answers by pointing to nature. Look at the plants, the sparrows, the ants, the spiders and the bees. Each of them does its own small part to keep the world in order. Nobody has to drag them out of bed. And you don't want to do your part?",
+        "Then the lazy half objects again: but one has to rest sometimes. Of course, says Marcus. Nature has set a limit to that, as she has to eating and drinking. You've gone past the limit on rest. When it comes to work, you haven't got anywhere near it.",
+        "He had plenty of reasons to stay where he was. He often suffered from poor health. Much of his reign was taken up by wars on the Danube, far from Rome, and by an epidemic that killed millions across the empire. At least part of the notebook was written in army camps.",
+        "It helps that he doesn't talk about success. He doesn't tell himself to get up because he'll be admired, or because great things are going to happen. He gets up because there's something useful to do, and he's someone who can do it. That reason works on dull days too.",
+        "He also notices that people who love their craft forget to eat and sleep for it. He asks whether helping other people deserves any less care than that.",
+        "It's a comfort to know that this argument is at least 1,800 years old. An emperor with an army had it too, and some mornings he must have lost."
+      ],
+      "try": "Tonight, finish this sentence and put it where you'll see it when you wake up: \"I'm getting up tomorrow to...\" Don't write down a task such as answering emails. Write down who will be a little better off because of it.",
+      "quiz": [
+        {
+          "q": "What reason does Marcus give himself for getting up?",
+          "right": "To do the work of a human being",
+          "wrong": [
+            "To become famous",
+            "To be up before his enemies"
+          ],
+          "why": "He thinks of it as his part in something larger."
+        },
+        {
+          "q": "How does he answer the argument that we need rest?",
+          "right": "Yes, but there's a limit to it",
+          "wrong": [
+            "Rest is for the weak",
+            "Sleep is bad for you"
+          ],
+          "why": "He agrees that rest is natural, and says that he's had enough of it."
+        },
+        {
+          "q": "Where was part of the book written?",
+          "right": "In army camps near the Danube",
+          "wrong": [
+            "In a school in Athens",
+            "On a ship"
+          ],
+          "why": "Two of the books carry notes that place them on the northern frontier."
+        }
+      ],
+      "moment": {
+        "year": 165,
+        "title": "A plague spreads through the Roman Empire",
+        "text": "Soldiers coming home from the east bring a disease that will kill millions during Marcus's reign."
+      },
+      "sources": [
+        "https://www.gutenberg.org/ebooks/15877",
+        "https://en.wikipedia.org/wiki/Antonine_Plague",
+        "https://en.wikipedia.org/wiki/Meditations"
+      ]
+    },
+    {
+      "id": "meditations-3",
+      "title": "It's the opinion that hurts",
+      "idea": [
+        "Something happens, and we feel bad. It looks as if the event had caused the feeling. Marcus keeps reminding himself that there's a step in between. First comes the event, then what I tell myself about it, and only then the pain.",
+        "If you're troubled by something outside you, he writes, it isn't the thing that troubles you but your own judgment of it. And that's something you can change.",
+        "He had learned this from older Stoic teachers. The best known of them, Epictetus, had been born a slave. So the same idea served a man who owned nothing and a man who owned everything."
+      ],
+      "example": [
+        "In the notes, he practises sticking to the facts. Suppose you hear that somebody has spoken badly of you. That's the report. The report doesn't say that you've been harmed. You added that. Or: I see that my child is ill. That's what I see. That he's in danger, I don't see. Stay with the first impression, he says, and don't add anything to it from inside.",
+        "For Marcus, this wasn't a game with words. He and his wife Faustina had at least a dozen children, and most of them died before he did. When he writes about a sick child, he knows what he's talking about.",
+        "Nor does he say that you should feel nothing. He's asking you to look closely at the sentence that you've added. \"She didn't reply\" is an event. \"She's angry with me\" is an opinion. You can check the second one, and quite often it turns out to be wrong.",
+        "There's another line that's easy to miss. If what hurts is that you aren't doing something you believe to be right, he says, why don't you do it, and stop complaining? Sometimes the pain is useful. It's telling you to act.",
+        "This is one of the roots of modern talking therapies. The founders of cognitive therapy pointed to the Stoics, and to Epictetus in particular, as an early source of their main idea."
+      ],
+      "try": "The next time something upsets you, write two lines. In the first, put only what a camera would have recorded. In the second, put what you added to it. Read the first line again on its own, and see how much of the feeling is left.",
+      "quiz": [
+        {
+          "q": "According to Marcus, what disturbs us when something happens?",
+          "right": "Our judgment of it",
+          "wrong": [
+            "The event itself",
+            "The weather"
+          ],
+          "why": "Between what happens and how we feel, there's something that we tell ourselves."
+        },
+        {
+          "q": "Which of these is only the event, with nothing added?",
+          "right": "She didn't reply",
+          "wrong": [
+            "She's ignoring me",
+            "She's angry with me"
+          ],
+          "why": "The other two are guesses about what the silence means."
+        },
+        {
+          "q": "What should you do if you're upset because you aren't doing what's right?",
+          "right": "Go and do it",
+          "wrong": [
+            "Think about something else",
+            "Wait until the feeling passes"
+          ],
+          "why": "In that case, the discomfort is a good reason to act."
+        }
+      ],
+      "caveat": "This idea is helpful for everyday worries. It isn't a test you've failed if you are grieving, ill or in danger, and it's no reason to put up with being treated badly.",
+      "sources": [
+        "https://www.gutenberg.org/ebooks/15877",
+        "https://en.wikipedia.org/wiki/Epictetus",
+        "https://en.wikipedia.org/wiki/Marcus_Aurelius"
+      ]
+    },
+    {
+      "id": "meditations-4",
+      "title": "What's in the way becomes the way",
+      "idea": [
+        "We make a plan, and something gets in the way. Our first thought is that the plan is spoiled. Marcus looks at it differently. People and events can block what I do, he says, but they can't block what I intend, or how I behave. My mind can adapt and turn the obstacle to its own purpose.",
+        "He finishes with a thought that has become famous: what stood in the way of the action now helps it forward, and what blocked the road becomes the road.",
+        "This doesn't mean that everything happens for a good reason. It means that there's always something good left to do, even if it isn't what you'd planned."
+      ],
+      "example": [
+        "If someone is rude while you're trying to be efficient, you can't be efficient any longer. But you can be patient. Your train is cancelled, and so there's no meeting. You can use the hour, or help the person next to you who's lost. The original aim is closed, and another one has opened.",
+        "Marcus compares it to fire. A small flame goes out if you throw too much on it. A strong one takes hold of whatever lands on it, and burns higher because of it.",
+        "His own life gave him a lot of practice. He'd been drawn to philosophy since he was a boy. What he got was an empire with an epidemic, floods, a rebellion by one of his best generals, and years of war on a cold frontier. He never had the quiet life of study that he might have liked. But it was there, among the things that got in his way, that he wrote the notebook for which we remember him.",
+        "He also knew when not to make too much of things. A bitter cucumber? Throw it away. Thorns on the path? Walk round them. That's enough, he says. You don't need to add, \"Why do such things exist?\"",
+        "The skill is to tell the two apart: the things you step around, and the things that you can use. Most days bring some of each, and it takes practice to see which is which."
+      ],
+      "try": "Think of something that's blocking you this week. Finish this sentence: \"I can't do ___ now, so this is a chance to practise ___.\" It might be patience, asking for help, or a different skill. Do that one thing today.",
+      "quiz": [
+        {
+          "q": "What can an obstacle not block, according to Marcus?",
+          "right": "Your intention and how you behave",
+          "wrong": [
+            "Your travel plans",
+            "Other people's opinions"
+          ],
+          "why": "Actions can be stopped, but you can choose how to respond."
+        },
+        {
+          "q": "What does a strong fire do with the things thrown on it?",
+          "right": "It uses them to burn higher",
+          "wrong": [
+            "It goes out",
+            "It pushes them away"
+          ],
+          "why": "He uses it as a picture of a mind that can work with whatever comes."
+        },
+        {
+          "q": "What does he say about a bitter cucumber?",
+          "right": "Throw it away and leave it at that",
+          "wrong": [
+            "Eat it to become stronger",
+            "Ask why it's bitter"
+          ],
+          "why": "Some problems are small, and they don't need a philosophy."
+        }
+      ],
+      "moment": {
+        "year": 175,
+        "title": "A general rebels against Marcus Aurelius",
+        "text": "Avidius Cassius claims the throne after a false report that the emperor is dead. The revolt falls apart within months."
+      },
+      "sources": [
+        "https://www.gutenberg.org/ebooks/15877",
+        "https://en.wikipedia.org/wiki/Marcus_Aurelius",
+        "https://en.wikipedia.org/wiki/Meditations"
+      ]
+    },
+    {
+      "id": "meditations-5",
+      "title": "A holiday in your own head",
+      "idea": [
+        "People dream of getting away from it all, Marcus writes. They want a house in the country, by the sea or in the mountains. He admits that he does too. But then he tells himself that he can have it at any moment, because there's no place more peaceful than his own mind, if it's in good order.",
+        "That \"if\" is important. If your mind is full of old quarrels, going there isn't a rest. So he keeps a few short, simple thoughts ready, which he can go back to, and which calm him down quickly.",
+        "He wanted it to be brief. You go in, put things straight, and go back to what you were doing without resentment."
+      ],
+      "example": [
+        "What did he find there? Mostly, he made things smaller. Are you annoyed with people? Remember that we exist for each other, and that they don't do wrong on purpose. Are you worried about your reputation? Look how quickly everything is forgotten. The Earth is only a point in space, and the corner that you live in is a tiny part of it. How many people are there in it, and what are they like, who are going to praise you?",
+        "For a Roman emperor, that was a strong medicine. There were statues of him everywhere. He was surrounded by people who told him how great he was. In the same notebook, he warns himself not to be turned into a Caesar, or dyed in the purple.",
+        "We don't know of any plan to publish the book. The manuscript had no title that we can be sure of. One early name for it means something like \"to himself\". How it survived is a mystery, and for centuries hardly anybody mentions it.",
+        "So when you read it, you're looking over someone's shoulder. It isn't a teacher speaking to a class. It's a tired man who is trying to talk himself into being good again tomorrow. That may be why it has helped so many others.",
+        "You don't need his philosophy in order to borrow his method. You only need a few words you trust, and a place to keep them."
+      ],
+      "try": "Write down two or three short sentences that calm you when you read them. Keep them to one line each. The next time you reach for your phone because you need to get away, read those first and take five slow breaths.",
+      "quiz": [
+        {
+          "q": "Where does Marcus say that you can find the best retreat?",
+          "right": "In your own mind",
+          "wrong": [
+            "By the sea",
+            "In the palace garden"
+          ],
+          "why": "You can go there at any moment, as long as you keep it in good order."
+        },
+        {
+          "q": "What did he probably plan to do with the notebook?",
+          "right": "Keep it to himself",
+          "wrong": [
+            "Sell copies in Rome",
+            "Use it as a law book"
+          ],
+          "why": "There's no sign that he meant it to be published."
+        },
+        {
+          "q": "How does he deal with worries about his reputation?",
+          "right": "He remembers how quickly everything is forgotten",
+          "wrong": [
+            "He orders more statues",
+            "He asks his friends to praise him"
+          ],
+          "why": "Seen from far enough away, fame looks very small."
+        }
+      ],
+      "moment": {
+        "year": 180,
+        "title": "Marcus Aurelius dies on campaign",
+        "text": "The philosopher emperor dies near the northern frontier. His private notebook somehow survives."
+      },
+      "sources": [
+        "https://www.gutenberg.org/ebooks/15877",
+        "https://en.wikipedia.org/wiki/Meditations",
+        "https://en.wikipedia.org/wiki/Marcus_Aurelius"
+      ]
+    }
+  ]
+}

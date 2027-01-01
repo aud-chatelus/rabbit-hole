@@ -63,6 +63,10 @@ export function Help() {
         Links from Shortcuts open in Safari. If you also add this app to your home screen, the iPhone can treat the two as
         separate apps, each with its own points. Pick one and stick with it. With the automation above, that means Safari.
       </p>
+      <p>
+        On recent iPhones, people report that an address starting with <b>webapp://</b> instead of <b>https://</b> opens the
+        home screen version. It's worth a try if you prefer the icon, but Apple doesn't promise it.
+      </p>
 
       <h2>Keep your progress safe</h2>
       <p>Progress lives on this device only. Safari can clear it if you don't open this app for about a week of Safari use, so save a backup now and then.</p>

@@ -1,0 +1,290 @@
+{
+  "id": "make-it-stick",
+  "title": "Make It Stick",
+  "author": "Peter C. Brown, Henry L. Roediger III and Mark A. McDaniel",
+  "year": 2014,
+  "about": "Two memory scientists and a storyteller explain why the ways we like to study are often the ones that work least.",
+  "lessons": [
+    {
+      "id": "make-it-stick-1",
+      "title": "Pull it out, don't push it in",
+      "idea": [
+        "When we want to remember something, we read it again. It feels right. The second time goes more smoothly, and the page looks familiar. The authors of Make It Stick, two of whom are memory researchers, say that this is one of the least useful things you can do.",
+        "What works is the reverse: close the book and try to recall it. Each time you pull a memory out, you make it easier to find next time. Scientists call it retrieval practice, or the testing effect.",
+        "So a quiz isn't only a way to measure what you've learned. It's one of the best ways to learn it. That's also why this app asks you questions."
+      ],
+      "example": [
+        "In 2006, Henry Roediger, one of the authors, and Jeffrey Karpicke gave students short texts to learn. Some of them read the text again and again. Others read it, then put it away and wrote down everything they could remember, without being told what they'd got right.",
+        "Five minutes later, those who had reread the text did better. If you stopped the experiment there, you'd say that rereading wins.",
+        "But the researchers also tested people after two days and after a week. Now it was the other way round. The students who had practised remembering had kept a great deal more. Rereading had filled them up quickly, and it had drained away just as fast.",
+        "One more result is worth knowing. The students who reread felt more confident that they'd remember. The method that worked better felt worse, because struggling to remember something is uncomfortable. We take that struggle as a sign of failure, though it's what makes the memory stronger.",
+        "You don't need an exam for this. You can ask yourself on the way home what the talk was about. You can tell a friend the three main points of an article. If you get stuck, all the better. Look it up, and it will stay with you longer.",
+        "It works for more than facts. A surgeon can go over an operation in her mind afterwards, and a cook can try to make last week's dish without the recipe. What did I do? What worked? What would I change next time?"
+      ],
+      "try": "Tonight, before you look at a screen, write down everything you remember from today's lessons or from something you read this morning. Give it three minutes, without looking. Only then check what you missed.",
+      "quiz": [
+        {
+          "q": "After a week, which students remembered more?",
+          "right": "Those who had practised recalling the text",
+          "wrong": [
+            "Those who had reread it",
+            "Both groups the same"
+          ],
+          "why": "Rereading only won when the test came five minutes later."
+        },
+        {
+          "q": "Which group felt more confident?",
+          "right": "The ones who reread",
+          "wrong": [
+            "The ones who tested themselves",
+            "Neither"
+          ],
+          "why": "Rereading feels smooth, and it's easy to mistake that for knowing."
+        },
+        {
+          "q": "What should you make of it when it's hard to remember something?",
+          "right": "The effort is helping the memory",
+          "wrong": [
+            "You should stop and reread at once",
+            "You never learned it"
+          ],
+          "why": "Pulling something out with effort is what strengthens it."
+        }
+      ],
+      "moment": {
+        "year": 2006,
+        "title": "Tests turn out to teach",
+        "text": "Roediger and Karpicke show that recalling a text beats rereading it, once a few days have passed."
+      },
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+        "https://en.wikipedia.org/wiki/Testing_effect"
+      ]
+    },
+    {
+      "id": "make-it-stick-2",
+      "title": "Leave a gap",
+      "idea": [
+        "Five hours on one evening, or one hour on five evenings? It's the same amount of work, but the result is very different. Learning that's spread out lasts much longer. It's one of the oldest and best-tested findings in psychology.",
+        "We don't like it, because cramming feels so productive. At the end of a long evening, everything is fresh in your mind. Come back a few days later and a lot of it has gone, and you have to work to get it back.",
+        "That work is exactly the point. A little forgetting makes the next round of practice more useful. The authors call this kind of thing a desirable difficulty, a phrase from the psychologists Elizabeth and Robert Bjork."
+      ],
+      "example": [
+        "In the 1880s, the German psychologist Hermann Ebbinghaus tested this on himself. He learned long lists of meaningless syllables and measured how fast he lost them. Most of the loss came early. He also found that practice spread over several days needed fewer repetitions than practice all at once.",
+        "In 2008 a team led by Nicholas Cepeda asked a more practical question: how long should the gap be? More than 1,350 people learned a set of facts, went over them again after a delay, and were finally tested up to a year later.",
+        "The best gap depended on how long people needed to remember. For a test a week away, it was best to wait a day or two before going over the facts. For a test a year away, it was better to wait several weeks. If the gap was too short, the second round was almost wasted.",
+        "You can turn that into a rule of thumb. The longer you want to keep something, the longer you should wait before coming back to it. It also takes away some guilt. If you put a language or an instrument aside for a week, you haven't ruined anything. You've created a gap, and now is a good time to come back.",
+        "It's also why a few minutes a day can beat a heroic weekend."
+      ],
+      "try": "Choose something you learned this week that you'd like to know in a year. Put three reminders in your calendar: in two days, in two weeks and in two months. Each time, try to recall it before you look it up.",
+      "quiz": [
+        {
+          "q": "What is better for lasting memory, with the same total time?",
+          "right": "Several sessions spread out",
+          "wrong": [
+            "One long session",
+            "It makes no difference"
+          ],
+          "why": "The gaps let you forget a little, and working to get it back strengthens it."
+        },
+        {
+          "q": "You want to remember something for a year. How long should you wait before reviewing it?",
+          "right": "Several weeks",
+          "wrong": [
+            "Ten minutes",
+            "You should never review it"
+          ],
+          "why": "In the 2008 study, the best gap grew longer as the final test moved further away."
+        },
+        {
+          "q": "What did Ebbinghaus find out about forgetting?",
+          "right": "Most of it happens soon after learning",
+          "wrong": [
+            "It doesn't start for a month",
+            "It only happens with boring facts"
+          ],
+          "why": "The steepest loss comes early, which is why the first review is valuable."
+        }
+      ],
+      "moment": {
+        "year": 1885,
+        "title": "Ebbinghaus measures forgetting",
+        "text": "After years of learning nonsense syllables, a German psychologist shows how memories fade."
+      },
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/19076480/",
+        "https://en.wikipedia.org/wiki/Spacing_effect",
+        "https://en.wikipedia.org/wiki/Forgetting_curve",
+        "https://en.wikipedia.org/wiki/Desirable_difficulty"
+      ]
+    },
+    {
+      "id": "make-it-stick-3",
+      "title": "Mix it up",
+      "idea": [
+        "The normal way to practise is one thing at a time. Twenty of these, then twenty of those. You get visibly better with each round, and it's very satisfying.",
+        "The trouble is that after the third one, you no longer need to think. You know what's coming. In real life, you never do. The hard part is often to see what kind of problem you've got, and block practice leaves that part out completely.",
+        "If you mix different types together, practice gets slower and more irritating. What you learn from it, though, holds up much better when it counts."
+      ],
+      "example": [
+        "The book tells of an experiment with college baseball players in California. They were already good hitters. For six weeks, they got extra batting practice twice a week, with 45 throws each time: fifteen fastballs, fifteen curveballs and fifteen changeups.",
+        "One group had them in blocks. By the end of each block they were in the rhythm and hitting nicely. The other group had exactly the same throws in random order. They never knew what was coming, and in practice they looked worse.",
+        "Then everyone was tested with throws in random order, as in a real game. The players who had practised in blocks had improved by about 25 percent. Those who had practised with the mixture had improved by about 57 percent. They had learned to do the one thing the others hadn't practised, which was to read the ball as it left the pitcher's hand.",
+        "You can do the same with sums, paintings, birds or chords. Don't do a whole page of the same kind of exercise. Shuffle the flash cards. Cook three dishes in turn instead of the same one three times.",
+        "And be ready for it to feel bad. The players in the mixed group could easily have decided that the method didn't work. The improvement shows up later, and somewhere else.",
+        "The authors make the same point about solving problems. A page of one type of sum tells you which formula to use before you've even read the question. An exam doesn't, and neither does life. Mixed practice is a rehearsal for the real thing."
+      ],
+      "try": "Take something you're practising and list three variations of it. In your next session, switch between them every few minutes. Judge the method by how you do next week, not by how it feels today.",
+      "quiz": [
+        {
+          "q": "Which players improved most in the test?",
+          "right": "Those who got the throws in random order",
+          "wrong": [
+            "Those who practised in blocks",
+            "Those with no extra practice"
+          ],
+          "why": "They improved by about 57 percent, compared with about 25 for the block group."
+        },
+        {
+          "q": "What does mixed practice teach that blocks don't?",
+          "right": "To recognise what kind of problem you're facing",
+          "wrong": [
+            "To repeat a movement faster",
+            "To relax"
+          ],
+          "why": "In a block you already know what's coming, so you never practise telling things apart."
+        },
+        {
+          "q": "How does mixed practice usually feel?",
+          "right": "Slower and more frustrating",
+          "wrong": [
+            "Easier and smoother",
+            "Exactly the same"
+          ],
+          "why": "The feeling misleads us, because the benefit only shows later."
+        }
+      ],
+      "moment": {
+        "year": 1994,
+        "title": "Baseball players learn from a muddle",
+        "text": "Batters who practise with mixed throws improve about twice as much as those who repeat one kind."
+      },
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/8084699/",
+        "https://en.wikipedia.org/wiki/Interleaving"
+      ]
+    },
+    {
+      "id": "make-it-stick-4",
+      "title": "Feeling that you know isn't knowing",
+      "idea": [
+        "How do you decide that you've studied enough? For most people, it's when it feels familiar. The authors warn that this feeling is a bad judge. Familiar means that you've seen it before. It doesn't mean that you could explain it, use it or find it again tomorrow.",
+        "They call these illusions of knowing. Neat notes, a clear teacher and a highlighted page can all create them. Everything makes sense while it's in front of you.",
+        "The only cure is to check from the outside. Try to do the thing without help, and see what happens."
+      ],
+      "example": [
+        "Here's an example that isn't from the book but shows it very well. In 2002, two researchers at Yale, Leonid Rozenblit and Frank Keil, asked people how well they understood everyday objects such as a zip, a lock or a flush toilet. Most gave themselves decent marks.",
+        "Then they were asked to write down, step by step, how the thing really works. Try it with a zip. What do the teeth do? What does the slider do to them?",
+        "Most people got stuck quite quickly. When they were asked to rate themselves again, their marks went down. Nobody had taught them anything in between. They had only tried to explain, and had found out that what they had was a feeling of understanding, without the understanding itself.",
+        "This is why explaining to somebody else is such a good test. You can't wave your hands over the gap. If there's nobody around, explain it out loud to the wall, or write it in simple words as if for a child of ten.",
+        "The authors recommend a habit for this. Before you check the answer, say how sure you are. After a while you'll know what your own confidence is worth, and that's a useful thing to know about yourself.",
+        "It works for opinions as well. If you have a strong view on a policy, try to explain exactly how it would work, one step after the other. Most of us run out of steps sooner than we'd expect."
+      ],
+      "try": "Choose an object you use every day, such as a zip, a fridge or a door lock. Write down in five steps how it works, with no looking it up. Mark the step where you got vague. That's the one to look up.",
+      "quiz": [
+        {
+          "q": "What does a feeling of familiarity tell you?",
+          "right": "You've seen it before",
+          "wrong": [
+            "You can explain it",
+            "You'll remember it next month"
+          ],
+          "why": "Recognising something is much easier than producing it yourself."
+        },
+        {
+          "q": "What happened when people tried to explain a zip or a toilet?",
+          "right": "They rated their own understanding lower",
+          "wrong": [
+            "They became more confident",
+            "They refused to answer"
+          ],
+          "why": "Trying to explain shows you the gaps that the feeling had covered."
+        },
+        {
+          "q": "What is a good way to find out if you really understand something?",
+          "right": "Explain it in simple words without help",
+          "wrong": [
+            "Highlight it in two colours",
+            "Read it once more"
+          ],
+          "why": "You can't hide a gap when you have to put it into words."
+        }
+      ],
+      "moment": {
+        "year": 2002,
+        "title": "People discover they can't explain a zip",
+        "text": "Two Yale researchers show how much less we understand than we think."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illusion_of_explanatory_depth",
+        "https://en.wikipedia.org/wiki/Testing_effect"
+      ]
+    },
+    {
+      "id": "make-it-stick-5",
+      "title": "You're not a \"visual learner\"",
+      "idea": [
+        "Many of us were told at school what type of learner we are. Some people learn by seeing, others by hearing, others by doing. It's a friendly idea, and nearly everyone believes it. The authors looked at the evidence and found that there's very little behind it.",
+        "People do have preferences. You may truly enjoy a diagram more than a lecture. But what has been claimed goes further: that you'll learn more if the teaching matches your type. That is the part that fails the test.",
+        "The belief isn't harmless either, because it gives us a reason to avoid things. \"I'm not a words person\" closes a door."
+      ],
+      "example": [
+        "To test the claim, you'd have to sort people by type, teach half of each group in \"their\" way and half in the other way, and then give everyone the same exam. If the idea is right, each type should do best with its own method.",
+        "In 2008, a team of four psychologists looked through the research for studies like that. One of the four was Mark McDaniel, an author of this book. They found very few that had been done properly, and most of those did not support the idea. A later review of newer studies came to much the same conclusion.",
+        "What does matter is the subject. Geography needs maps, for everyone. Pronunciation needs sound, for everyone. And most people learn best from a mixture of words and pictures.",
+        "The book replaces the label with something more hopeful. What counts is what you do with the material: whether you test yourself, space it out, mix it up, and connect it with what you already know. Those help regardless of type, and anybody can start using them today.",
+        "There's a wider lesson about labels here. Before you accept one, ask what it would stop you from trying.",
+        "So if a teacher once told you that you were a certain type, you don't need to be angry. They were being kind. You can simply put the label down and use every method there is, one after the other.",
+        "Curiosity is a better guide than a label."
+      ],
+      "try": "Finish this sentence: \"I've never been a ___ person.\" Maybe it's maths, languages or books. Then spend ten minutes on that thing in a way you think isn't \"yours\". Treat it as an experiment on the label, not on yourself.",
+      "quiz": [
+        {
+          "q": "What does the evidence say about learning styles?",
+          "right": "Matching teaching to a \"type\" hasn't been shown to help",
+          "wrong": [
+            "Visual learners do best",
+            "Most people are born listeners"
+          ],
+          "why": "People have preferences, but teaching to match them doesn't reliably improve results."
+        },
+        {
+          "q": "What should decide whether you use a map, a sound or a text?",
+          "right": "The subject you're learning",
+          "wrong": [
+            "Your personality type",
+            "Your age"
+          ],
+          "why": "Geography needs maps, whoever is studying it."
+        },
+        {
+          "q": "Why can the label do harm?",
+          "right": "It gives us a reason not to try",
+          "wrong": [
+            "It costs money",
+            "It makes people too confident in maths"
+          ],
+          "why": "If you believe a door is closed to you, you don't push it."
+        }
+      ],
+      "moment": {
+        "year": 2008,
+        "title": "Learning styles fail the test",
+        "text": "Four psychologists go looking for proof of \"visual\" and \"verbal\" learners, and hardly find any."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Learning_styles"
+      ]
+    }
+  ]
+}

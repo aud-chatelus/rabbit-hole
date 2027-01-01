@@ -1,0 +1,277 @@
+{
+  "id": "thinking-fast-slow",
+  "title": "Thinking, Fast and Slow",
+  "author": "Daniel Kahneman",
+  "year": 2011,
+  "about": "A Nobel-winning psychologist explains the quick, confident mind that runs most of your life, and the slow one that is supposed to check its work.",
+  "lessons": [
+    {
+      "id": "thinking-fast-slow-1",
+      "title": "The first answer arrives too easily",
+      "idea": [
+        "Kahneman describes thinking as the work of two characters. System 1 is fast and automatic. It reads faces, finishes sentences and steers the car on an empty road. System 2 is slow and takes effort. It fills in tax forms and works out 17 times 24.",
+        "They aren't parts of the brain. They're a way to talk about two styles of thought. The trouble comes from how they work together. System 1 offers an answer straight away, and System 2, which doesn't like exercise, often just signs it off.",
+        "So the feeling of being sure tells you how easily an answer came to you. It doesn't tell you whether the answer is right."
+      ],
+      "example": [
+        "Try this, and notice the first number that comes to mind. A bat and a ball cost $1.10 in total. The bat costs one dollar more than the ball. How much is the ball?",
+        "Nearly everybody thinks of ten cents. It pops up by itself and feels obviously right. But check it. If the ball costs ten cents and the bat costs a dollar more, the bat is $1.10 and together they cost $1.20. The ball costs five cents.",
+        "The sum is easy. Anyone who stops to check it will see the mistake. That's what makes the puzzle so useful. It was written by Shane Frederick, who worked with Kahneman, and it has been given to many thousands of students. Plenty of them at top universities get it wrong. They had the ability. Nothing made them use it.",
+        "System 1 isn't the villain here. It's right most of the time, and life would be impossible without it. You can't reason your way through crossing a street. The skill is to recognise the few situations where a quick answer is likely to be a wrong one. These are often situations with numbers in them, with a lot at stake, or where somebody would like you to hurry.",
+        "Checking doesn't need to be clever. Saying the problem out loud, or putting your answer back into the question, is usually enough to wake System 2 up."
+      ],
+      "try": "Once today, when an answer comes to you instantly and it matters, ask \"How would I check that?\" Then do the check. You're looking for just one case where the easy answer and the checked answer are different.",
+      "quiz": [
+        {
+          "q": "The ball in the puzzle costs five cents. Why do so many people say ten?",
+          "right": "It comes to mind at once and nobody checks it",
+          "wrong": [
+            "The sum is too hard for most people",
+            "The question leaves out a price"
+          ],
+          "why": "The arithmetic is easy, but the quick answer feels too right to question."
+        },
+        {
+          "q": "What is System 2?",
+          "right": "Slow, effortful thinking",
+          "wrong": [
+            "The left half of the brain",
+            "Your instincts"
+          ],
+          "why": "It's Kahneman's name for a style of thinking, not a place in the head."
+        },
+        {
+          "q": "What does a strong feeling of certainty tell you?",
+          "right": "That the answer came easily",
+          "wrong": [
+            "That the answer is correct",
+            "That you have thought for long enough"
+          ],
+          "why": "Ease and accuracy often go together, but not always."
+        }
+      ],
+      "moment": {
+        "year": 2005,
+        "title": "The bat and the ball",
+        "text": "Shane Frederick publishes a three-question test that catches out quick thinkers everywhere."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Thinking,_Fast_and_Slow",
+        "https://en.wikipedia.org/wiki/Cognitive_reflection_test"
+      ]
+    },
+    {
+      "id": "thinking-fast-slow-2",
+      "title": "The first number sticks",
+      "idea": [
+        "Before you can judge whether something is a lot or a little, you need something to compare it with. If nobody gives you a sensible comparison, your mind will grab whatever number is lying around.",
+        "Kahneman calls this anchoring. The first figure you hear pulls your own estimate towards it, even if you know that figure has nothing to do with the question. You adjust away from it, but usually not far enough.",
+        "This would be a curiosity if it only happened in the lab. But house prices, salaries, discounts and opening offers are all first numbers, and somebody else often gets to choose them."
+      ],
+      "example": [
+        "In the 1970s, Kahneman and his colleague Amos Tversky rigged a wheel of fortune. It looked as though it could land on anything from 0 to 100, but it always stopped at either 10 or 65.",
+        "They span it in front of people and asked them to write down the number. Then came a question about something else entirely: what percentage of African countries are members of the United Nations? Few people know. They had to guess.",
+        "People who had just seen the wheel stop at 10 guessed 25 percent on average. Those who had seen 65 guessed 45 percent. A wheel of fortune knows nothing about the United Nations, and everyone in the room understood that. It still moved their answers by 20 points.",
+        "The effect has turned up in many experiments since then. It works on experts as well as beginners. Being warned about it doesn't help very much.",
+        "What does help is deciding on your own number first. Somebody who has written down \"this car is worth 6,000 to me\" before seeing the price tag is in a very different position from somebody who starts from the tag and tries to work down. In a negotiation, if the first offer is absurd, Kahneman's advice is not to answer with an equally absurd one. Make it clear that you won't be bargaining from that number at all.",
+        "Shops know all this. \"Was 120, now 60\" puts the 120 there for a reason. So does a very expensive bottle at the top of the wine list, which makes the second one look sensible."
+      ],
+      "try": "Before you look at the next price, estimate or deadline, write down what you'd expect or what it's worth to you. Only then look. If the real figure is far from yours, ask who chose it.",
+      "quiz": [
+        {
+          "q": "What did the rigged wheel have to do with African countries in the UN?",
+          "right": "Nothing, and it still changed the guesses",
+          "wrong": [
+            "It gave a hint",
+            "It showed last year's figure"
+          ],
+          "why": "That's what makes the result so striking. A plainly random number acted as an anchor."
+        },
+        {
+          "q": "What is a good defence against an anchor?",
+          "right": "Settling on your own number first",
+          "wrong": [
+            "Being told that anchors exist",
+            "Answering faster"
+          ],
+          "why": "Warnings barely help, but a number you chose beforehand gives you something else to hold on to."
+        },
+        {
+          "q": "Where does anchoring matter in daily life?",
+          "right": "Price tags and opening offers",
+          "wrong": [
+            "Remembering birthdays",
+            "Learning to swim"
+          ],
+          "why": "The first figure in a negotiation often sets the range for everything that follows."
+        }
+      ],
+      "moment": {
+        "year": 1974,
+        "title": "A rigged wheel bends people's guesses",
+        "text": "Tversky and Kahneman show that even a random number can drag our estimates towards it."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Anchoring_effect",
+        "https://en.wikipedia.org/wiki/Thinking,_Fast_and_Slow"
+      ]
+    },
+    {
+      "id": "thinking-fast-slow-3",
+      "title": "After a great day comes an ordinary one",
+      "idea": [
+        "Anything that depends partly on skill and partly on luck has a habit that fools nearly everybody. An unusually good result tends to be followed by a less good one, and an unusually bad result by a better one. Nobody has to do anything to make it happen.",
+        "The reason is simple. On your best day, you were probably good and also lucky. The skill will be there tomorrow. The luck probably won't. So the next result slides back towards your average. Statisticians call it regression to the mean.",
+        "It's not a force that pulls you down. It's just that luck doesn't repeat itself on demand. But we see the change, and we want a story to explain it."
+      ],
+      "example": [
+        "As a young man, Kahneman was teaching flight instructors in the Israeli air force. He told them that praise teaches better than punishment. An experienced instructor stood up and disagreed. When he praised a cadet for a beautiful manoeuvre, he said, the next one was usually worse. When he screamed at a cadet for a bad one, the next was usually better. So please don't tell us that praise works and punishment doesn't.",
+        "Kahneman later described that as one of the most satisfying moments of his career. The instructor's observations were perfectly correct. His conclusion was wrong. A cadet who had just flown far better than usual was likely to do worse next time, whatever anyone said. One who had just flown terribly was likely to improve. The shouting came right before the improvement, and so it took the credit.",
+        "Kahneman saw something sad in this. We tend to be kind to people when they've done well, and harsh when they've done badly. Because of plain chance, life then seems to punish us for being kind and reward us for being harsh.",
+        "Once you know the pattern, you'll see it all over the place. The brilliant first album is followed by a weaker second. The cold is at its worst on the day you finally take a remedy, and then it gets better."
+      ],
+      "try": "Think of something that recently got better or worse just after you did something about it. Ask what would probably have happened if you'd done nothing. If the starting point was extreme, be slow to hand out credit or blame.",
+      "quiz": [
+        {
+          "q": "Why did cadets usually do worse after being praised?",
+          "right": "They'd just had an unusually good flight",
+          "wrong": [
+            "Praise made them lazy",
+            "They were tired"
+          ],
+          "why": "An exceptional result is normally followed by one closer to average."
+        },
+        {
+          "q": "What was right about the instructor's argument?",
+          "right": "What he had seen",
+          "wrong": [
+            "His explanation",
+            "His method of teaching"
+          ],
+          "why": "He had noticed a real pattern, and misread what caused it."
+        },
+        {
+          "q": "You take a remedy on the worst day of a cold and then feel better. What does that prove?",
+          "right": "Not much, because you'd probably have improved anyway",
+          "wrong": [
+            "That the remedy works",
+            "That you never had a cold"
+          ],
+          "why": "Worst days are followed by better ones with or without a remedy."
+        }
+      ],
+      "sources": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/biographical/",
+        "https://en.wikipedia.org/wiki/Regression_toward_the_mean"
+      ]
+    },
+    {
+      "id": "thinking-fast-slow-4",
+      "title": "Ask how long it took other people",
+      "idea": [
+        "When we plan something, we imagine the steps and add them up. Then it takes twice as long. Next time we do exactly the same. Kahneman and Tversky called it the planning fallacy.",
+        "The plan goes wrong because it's built from the inside. You look at your own project, with all its special features, and you picture the way things ought to go. You can't picture the illness, the lost file or the colleague who leaves, because you don't know which of them it will be. You only know that something usually happens.",
+        "The cure is the outside view. Forget your own case for a moment. Find a group of similar projects, and ask how they turned out."
+      ],
+      "example": [
+        "Kahneman learned this from his own mistake. In the 1970s he put together a team in Israel to write a school course on judgment and decision making. After about a year, he asked everybody to write down how long it would take to finish. The guesses were all around two years.",
+        "Then he thought to ask the curriculum expert on the team a different question. Had he known other groups like theirs? How long had they taken? The man went quiet. About 40 percent of those groups had never finished at all, he said. Of the rest, he couldn't think of one that had taken under seven years, or more than ten.",
+        "The expert had known this all along. But when he wrote down his own guess a few minutes before, he hadn't connected it with the team he was sitting in.",
+        "What happened next is the most human part. Nobody wanted to spend seven more years on it. They talked for a few minutes, and then went on as if nothing had been said. The book took eight years in all. By then, the Ministry of Education had lost interest, and it was hardly used.",
+        "Having the right number wasn't enough. They also had to be willing to let it change the plan."
+      ],
+      "try": "Take one thing you plan to finish soon. Find three similar things that you or somebody else finished, and write down how long they really took. Use the middle one as your estimate. If you don't like the answer, that's a reason to look again at the plan.",
+      "quiz": [
+        {
+          "q": "What is the \"outside view\"?",
+          "right": "Looking at how similar projects turned out",
+          "wrong": [
+            "Asking a stranger to do the planning",
+            "Planning outdoors"
+          ],
+          "why": "It uses real results from other cases instead of your picture of how things ought to go."
+        },
+        {
+          "q": "How did the expert's own guess compare with what he knew?",
+          "right": "He guessed about two years, though he knew similar groups took at least seven",
+          "wrong": [
+            "He guessed ten years",
+            "He refused to guess"
+          ],
+          "why": "He had the information and didn't connect it with his own team."
+        },
+        {
+          "q": "What did the team do with the bad news?",
+          "right": "Carried on as before",
+          "wrong": [
+            "Gave up that day",
+            "Doubled the team"
+          ],
+          "why": "It took eight years in all, and the book was hardly used."
+        }
+      ],
+      "sources": [
+        "https://edge.org/3rd_culture/kahneman07/kahneman07_index.html",
+        "https://en.wikipedia.org/wiki/Planning_fallacy",
+        "https://en.wikipedia.org/wiki/Reference_class_forecasting"
+      ]
+    },
+    {
+      "id": "thinking-fast-slow-5",
+      "title": "You don't remember how long it lasted",
+      "idea": [
+        "There are two of you, in a way. One lives through things moment by moment. The other looks back and tells the story. Kahneman calls them the experiencing self and the remembering self, and he shows that they can want different things.",
+        "The remembering self doesn't add up all the moments. It mostly keeps two: the most intense one and the last one. How long something went on hardly counts.",
+        "This matters because the one who remembers is the one who decides. When you choose a holiday, a job or a dentist, you're choosing on the basis of a memory."
+      ],
+      "example": [
+        "In one experiment, people held a hand in painfully cold water, at 14 degrees, for sixty seconds. At another time they did it with the other hand, for the same sixty seconds at the same temperature, and then kept it in for thirty seconds more while the water was warmed by about one degree. It was still unpleasant, but slightly less so.",
+        "The second version contains all the pain of the first plus some extra. Anyone who adds up the moments should prefer the short one. But when people were asked which to repeat, most chose the long one. It had ended better.",
+        "Kahneman and a doctor, Donald Redelmeier, found the same pattern in patients having a colonoscopy, which at that time was often painful. What people remembered depended on the worst moment and on the last few minutes. How long the procedure took made almost no difference. In a later trial, leaving the instrument still for a few extra minutes, when it was uncomfortable but no longer painful, gave patients a better memory of the whole thing.",
+        "You can use this kindly. A good last hour can rescue a mixed day. And a long, happy stretch that ended badly was still a long, happy stretch, even if your memory says it was ruined.",
+        "It's also worth remembering when you ask somebody about their holiday. You'll hear about the best day and the journey home."
+      ],
+      "try": "Plan the ending of something this week. It can be a meal, a visit, or just your evening. Make the last ten minutes the nicest ones, and put the chores earlier. Tomorrow, notice which part comes back to you first.",
+      "quiz": [
+        {
+          "q": "Which two moments count most in how we remember an experience?",
+          "right": "The most intense and the last",
+          "wrong": [
+            "The first and the longest",
+            "The quietest and the loudest"
+          ],
+          "why": "Kahneman called this the peak-end rule."
+        },
+        {
+          "q": "Why did people choose the longer cold-water trial?",
+          "right": "It ended a little less painfully",
+          "wrong": [
+            "They misread the clock",
+            "The water was warm from the start"
+          ],
+          "why": "It contained more pain in total but left a better memory."
+        },
+        {
+          "q": "What does the remembering self mostly ignore?",
+          "right": "How long something lasted",
+          "wrong": [
+            "How it ended",
+            "How bad the worst moment was"
+          ],
+          "why": "Kahneman called this duration neglect."
+        }
+      ],
+      "moment": {
+        "year": 1993,
+        "title": "Cold hands and a better ending",
+        "text": "An experiment finds that people will choose more pain over less, if it finishes more gently."
+      },
+      "caveat": "These studies have held up well. Another part of the book, the chapter on \"priming\", leaned on small studies that often failed when repeated, and Kahneman later said he had put too much faith in them. These lessons leave that chapter out.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Peak%E2%80%93end_rule",
+        "https://en.wikipedia.org/wiki/Thinking,_Fast_and_Slow",
+        "https://retractionwatch.com/2017/02/20/placed-much-faith-underpowered-studies-nobel-prize-winner-admits-mistakes/"
+      ]
+    }
+  ]
+}

@@ -148,5 +148,1381 @@
       "https://en.wikipedia.org/wiki/Annie_Oakley",
       "https://www.pbs.org/wgbh/americanexperience/films/oakley/"
     ]
+  },
+  {
+    "id": "maya",
+    "videoId": "5ZYb5jPtG9Q",
+    "title": "Ancient Maya Metropolis",
+    "channel": "NOVA PBS",
+    "channelId": "UCjHz5SVHeMT0AViCYZvsGDA",
+    "seconds": 3226,
+    "embeddable": true,
+    "countries": 249,
+    "checked": "2026-12-31",
+    "hook": "They built great cities in the rainforest, tracked the planets and wrote books. Then, one after another, they walked away from many of their greatest cities. The people never vanished. So what made them leave?",
+    "quiz": [
+      {
+        "q": "How many theories have been counted for why the great Maya cities emptied?",
+        "right": "More than 80",
+        "wrong": [
+          "Three",
+          "About a dozen"
+        ],
+        "why": "There is still no single accepted answer, though drought has become a leading one."
+      },
+      {
+        "q": "What did the Maya use as a kind of money?",
+        "right": "Cacao beans",
+        "wrong": [
+          "Gold coins",
+          "Seashells from the Pacific"
+        ],
+        "why": "Cacao was valuable enough that people forged it, stuffing empty shells with dirt or avocado rind."
+      },
+      {
+        "q": "By when was the great city of Tikal abandoned?",
+        "right": "The end of the 900s",
+        "wrong": [
+          "The end of the 1400s",
+          "Around 200 BCE"
+        ],
+        "why": "Its population fell sharply after about 830, and it was empty by the end of the 10th century."
+      }
+    ],
+    "moment": {
+      "year": 830,
+      "when": "about 830",
+      "title": "Maya cities begin to empty",
+      "text": "After centuries of growth, the population of great cities such as Tikal starts a steep fall."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Classic_Maya_collapse",
+      "https://en.wikipedia.org/wiki/Tikal",
+      "https://en.wikipedia.org/wiki/Maya_civilization"
+    ]
+  },
+  {
+    "id": "walking-whales",
+    "videoId": "J5rxaBv9_IU",
+    "title": "When Whales Could Walk",
+    "channel": "NOVA PBS",
+    "channelId": "UCjHz5SVHeMT0AViCYZvsGDA",
+    "seconds": 3213,
+    "embeddable": true,
+    "countries": 7,
+    "checked": "2026-12-31",
+    "hook": "In the middle of the Sahara lie the skeletons of whales. Some of them have feet. Follow the fossil hunters piecing together one of the strangest journeys any animal has ever made.",
+    "quiz": [
+      {
+        "q": "What does the name of the early whale Basilosaurus mean?",
+        "right": "King lizard",
+        "wrong": [
+          "Walking fish",
+          "Desert giant"
+        ],
+        "why": "The man who named it thought the huge bones came from a reptile, and the name stuck."
+      },
+      {
+        "q": "Which living land animal is the closest relative of whales?",
+        "right": "The hippopotamus",
+        "wrong": [
+          "The elephant",
+          "The walrus"
+        ],
+        "why": "Genetic evidence puts hippos and whales on neighbouring branches of the family tree."
+      },
+      {
+        "q": "Where were the first fossils of Pakicetus, one of the earliest whales, found?",
+        "right": "Pakistan",
+        "wrong": [
+          "Egypt",
+          "Peru"
+        ],
+        "why": "The name means \"whale from Pakistan\". It was about the size of a wolf and lived around 48 million years ago."
+      }
+    ],
+    "moment": {
+      "year": -48000000,
+      "when": "about 48 million years ago",
+      "title": "A whale the size of a wolf",
+      "text": "Pakicetus, one of the first whales, wades through streams on four legs in what is now Pakistan."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wadi_al_Hitan",
+      "https://en.wikipedia.org/wiki/Basilosaurus",
+      "https://en.wikipedia.org/wiki/Pakicetus",
+      "https://en.wikipedia.org/wiki/Evolution_of_cetaceans"
+    ]
+  },
+  {
+    "id": "black-holes",
+    "videoId": "1LYSfpKog4w",
+    "title": "Black Hole Apocalypse",
+    "channel": "NOVA PBS",
+    "channelId": "UCjHz5SVHeMT0AViCYZvsGDA",
+    "seconds": 6784,
+    "embeddable": true,
+    "countries": 249,
+    "checked": "2026-12-31",
+    "hook": "They swallow stars, bend time and can't be seen. For most of history nobody thought they could be real, and even Einstein had his doubts. Astrophysicist Janna Levin goes looking for the darkest things in the universe.",
+    "quiz": [
+      {
+        "q": "What is the edge of a black hole called, past which nothing can return?",
+        "right": "The event horizon",
+        "wrong": [
+          "The dark rim",
+          "The gravity wall"
+        ],
+        "why": "Not even light can get back out once it has crossed this boundary."
+      },
+      {
+        "q": "In 1975 Stephen Hawking made a bet about the object Cygnus X-1. What did he bet?",
+        "right": "That it was not a black hole",
+        "wrong": [
+          "That it would explode",
+          "That it was a comet"
+        ],
+        "why": "He bet against what he hoped for, so that he would win something if his life's work was wrong. He gave in in 1990."
+      },
+      {
+        "q": "What did scientists detect for the first time in September 2015?",
+        "right": "Ripples in space from two black holes merging",
+        "wrong": [
+          "Light from inside a black hole",
+          "A black hole entering our solar system"
+        ],
+        "why": "They were gravitational waves, picked up by the LIGO detectors."
+      }
+    ],
+    "moment": {
+      "year": 1784,
+      "title": "A clergyman imagines a dark star",
+      "text": "John Michell works out that a big enough star could hold back its own light."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Black_hole",
+      "https://en.wikipedia.org/wiki/Cygnus_X-1",
+      "https://en.wikipedia.org/wiki/First_observation_of_gravitational_waves"
+    ]
+  },
+  {
+    "id": "da-vinci",
+    "videoId": "NGsUFvwgvCo",
+    "title": "Decoding da Vinci",
+    "channel": "NOVA PBS",
+    "channelId": "UCjHz5SVHeMT0AViCYZvsGDA",
+    "seconds": 3216,
+    "embeddable": true,
+    "countries": 249,
+    "checked": "2026-12-31",
+    "hook": "Her smile seems to change as you look at it. That was no accident. Scientists examine the Mona Lisa and find a painter who cut open bodies, studied light like a physicist, and never quite finished.",
+    "quiz": [
+      {
+        "q": "What is the Mona Lisa painted on?",
+        "right": "A wooden panel",
+        "wrong": [
+          "Canvas",
+          "Plaster"
+        ],
+        "why": "It is oil paint on a panel of poplar wood."
+      },
+      {
+        "q": "What is the name for Leonardo's soft, smoky blending of light and shade?",
+        "right": "Sfumato",
+        "wrong": [
+          "Fresco",
+          "Impasto"
+        ],
+        "why": "It leaves the corners of the mouth and eyes uncertain, which is where an expression is read."
+      },
+      {
+        "q": "What made the Mona Lisa famous with the general public?",
+        "right": "It was stolen in 1911",
+        "wrong": [
+          "Napoleon bought it",
+          "It appeared on a banknote"
+        ],
+        "why": "A Louvre worker named Vincenzo Peruggia took it, and newspapers around the world carried the story."
+      }
+    ],
+    "moment": {
+      "year": 1503,
+      "when": "about 1503",
+      "title": "Leonardo begins the Mona Lisa",
+      "text": "He starts a portrait in Florence and keeps it with him for years afterwards."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mona_Lisa",
+      "https://en.wikipedia.org/wiki/Leonardo_da_Vinci"
+    ]
+  },
+  {
+    "id": "chauvet-cave",
+    "videoId": "Z8RQwJ9tGDo",
+    "title": "The Secret Cave of Chauvet",
+    "channel": "NOVA PBS",
+    "channelId": "UCjHz5SVHeMT0AViCYZvsGDA",
+    "seconds": 3247,
+    "embeddable": true,
+    "countries": 7,
+    "checked": "2026-12-31",
+    "hook": "A rockfall sealed it for about 20,000 years. In 1994 three explorers squeezed through a gap and found lions, rhinos and horses that look as if they were drawn last week. Who made them, and why so deep in the dark?",
+    "quiz": [
+      {
+        "q": "When was the Chauvet Cave found again?",
+        "right": "1994",
+        "wrong": [
+          "1879",
+          "1940"
+        ],
+        "why": "Three cave explorers found it on 18 December 1994."
+      },
+      {
+        "q": "Roughly how old are most of the black drawings?",
+        "right": "More than 33,000 years",
+        "wrong": [
+          "About 5,000 years",
+          "About 12,000 years"
+        ],
+        "why": "A 2016 study using many radiocarbon dates put them in a period between 37,000 and 33,500 years ago."
+      },
+      {
+        "q": "What did one later visitor leave behind?",
+        "right": "A child's footprints",
+        "wrong": [
+          "A bronze axe",
+          "A carved name"
+        ],
+        "why": "The footprints were left thousands of years after most of the paintings were made."
+      }
+    ],
+    "moment": {
+      "year": -35000,
+      "when": "about 35,000 years ago",
+      "title": "Artists at work in Chauvet Cave",
+      "text": "By torchlight, people draw lions, rhinos and horses on the walls of a cave in southern France."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chauvet_Cave"
+    ]
+  },
+  {
+    "id": "einsteins-mind",
+    "videoId": "WXOz9HHaO3I",
+    "title": "Inside Einstein's Mind",
+    "channel": "NOVA PBS",
+    "channelId": "UCjHz5SVHeMT0AViCYZvsGDA",
+    "seconds": 3246,
+    "embeddable": true,
+    "countries": 249,
+    "checked": "2026-12-31",
+    "hook": "He had no laboratory and no team. He had a desk, a stubborn streak, and a habit of imagining what it would feel like to fall. This is how one person thought his way to a new universe.",
+    "quiz": [
+      {
+        "q": "Where did Einstein work when he published his first great papers?",
+        "right": "The Swiss Patent Office",
+        "wrong": [
+          "The University of Berlin",
+          "An observatory"
+        ],
+        "why": "He was an assistant examiner in Bern from 1902 to 1909."
+      },
+      {
+        "q": "Which planet had an odd orbit that his theory finally explained?",
+        "right": "Mercury",
+        "wrong": [
+          "Neptune",
+          "Mars"
+        ],
+        "why": "Its slow drift had puzzled astronomers since 1859."
+      },
+      {
+        "q": "What did astronomers photograph in 1919 to test his idea?",
+        "right": "Stars near the sun during an eclipse",
+        "wrong": [
+          "The far side of the moon",
+          "A comet passing Earth"
+        ],
+        "why": "If gravity bends light, the stars should appear to shift. They did."
+      }
+    ],
+    "moment": {
+      "year": 1915,
+      "title": "Einstein rewrites gravity",
+      "text": "General relativity describes gravity as the bending of space and time."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Albert_Einstein",
+      "https://en.wikipedia.org/wiki/General_relativity",
+      "https://en.wikipedia.org/wiki/Solar_eclipse_of_May_29,_1919"
+    ]
+  },
+  {
+    "id": "cat-tales",
+    "videoId": "8ImtbHTX9gc",
+    "title": "Cat Tales",
+    "channel": "NOVA PBS",
+    "channelId": "UCjHz5SVHeMT0AViCYZvsGDA",
+    "seconds": 3212,
+    "embeddable": true,
+    "countries": 247,
+    "checked": "2026-12-31",
+    "hook": "We tamed dogs, cattle and horses. Cats may simply have moved in. Worshipped, feared and adored, they have lived beside us for thousands of years. Did we ever really domesticate them?",
+    "quiz": [
+      {
+        "q": "Which wild animal are house cats descended from?",
+        "right": "The African wildcat",
+        "wrong": [
+          "The lynx",
+          "The snow leopard"
+        ],
+        "why": "A 2007 genetic study of cats from around the world pointed to Felis lybica."
+      },
+      {
+        "q": "On which island was a cat found buried near a person about 9,500 years ago?",
+        "right": "Cyprus",
+        "wrong": [
+          "Ireland",
+          "Madagascar"
+        ],
+        "why": "Cats are not native there, so people must have brought them by boat."
+      },
+      {
+        "q": "Which Egyptian goddess was shown with the head of a cat?",
+        "right": "Bastet",
+        "wrong": [
+          "Isis",
+          "Nut"
+        ],
+        "why": "Large numbers of cat mummies have been found at Egyptian sites."
+      }
+    ],
+    "moment": {
+      "year": -7500,
+      "when": "about 7500 BCE",
+      "title": "A cat is buried beside a person",
+      "text": "On Cyprus, a wildcat is laid close to a human grave. Someone must have brought it over the sea."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cat",
+      "https://en.wikipedia.org/wiki/Domestication_of_the_cat",
+      "https://en.wikipedia.org/wiki/Cats_in_ancient_Egypt"
+    ]
+  },
+  {
+    "id": "perception-deception",
+    "videoId": "HU6LfXNeQM4",
+    "title": "Your Brain: Perception Deception",
+    "channel": "NOVA PBS",
+    "channelId": "UCjHz5SVHeMT0AViCYZvsGDA",
+    "seconds": 3212,
+    "embeddable": true,
+    "countries": 249,
+    "checked": "2026-12-31",
+    "hook": "You have never seen the world as it is. Your brain guesses, fills gaps, and doesn't mention it. Neuroscientist Heather Berlin shows you the tricks yours is playing right now.",
+    "quiz": [
+      {
+        "q": "Look in a mirror and switch your gaze from one eye to the other. What do you never see?",
+        "right": "Your own eyes moving",
+        "wrong": [
+          "Your own pupils",
+          "Yourself blinking"
+        ],
+        "why": "The brain blocks the blurred picture during each jump. A friend standing beside you can see the movement."
+      },
+      {
+        "q": "Why does each eye have a blind spot?",
+        "right": "The optic nerve leaves the eye there",
+        "wrong": [
+          "The eyelid covers it",
+          "The lens is thinner there"
+        ],
+        "why": "There are no light-detecting cells at that point, and the brain hides the gap."
+      },
+      {
+        "q": "In 2015 huge numbers of people saw a photo of a dress as white and gold. What colour was it?",
+        "right": "Blue and black",
+        "wrong": [
+          "Green and silver",
+          "It really was white and gold"
+        ],
+        "why": "Brains made different guesses about the lighting in the photo."
+      }
+    ],
+    "moment": {
+      "year": 1976,
+      "title": "Two scientists hear with their eyes",
+      "text": "McGurk and MacDonald find that seeing lips move can change the sound you hear."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Saccadic_masking",
+      "https://en.wikipedia.org/wiki/Blind_spot_(vision)",
+      "https://en.wikipedia.org/wiki/The_dress",
+      "https://en.wikipedia.org/wiki/McGurk_effect"
+    ]
+  },
+  {
+    "id": "apollo-11",
+    "videoId": "zToQmwQct0s",
+    "title": "Apollo 11: The Moon Landing in Real Time",
+    "channel": "American Experience | PBS",
+    "channelId": "UC5zrlRzhT_cFI9zT6uQSijg",
+    "seconds": 6818,
+    "embeddable": true,
+    "countries": 249,
+    "checked": "2026-12-31",
+    "hook": "You know how it ends. You have probably never felt it like this. Restored footage and the voices of those who were there put you inside the most watched days of the 20th century.",
+    "quiz": [
+      {
+        "q": "Who stayed in orbit while Armstrong and Aldrin walked on the moon?",
+        "right": "Michael Collins",
+        "wrong": [
+          "John Glenn",
+          "Jim Lovell"
+        ],
+        "why": "Mission Control noted that no human since Adam had known such solitude. Collins said he felt very much a part of it."
+      },
+      {
+        "q": "About how long did the two men walk on the surface?",
+        "right": "Two and a half hours",
+        "wrong": [
+          "Twenty minutes",
+          "Two days"
+        ],
+        "why": "In that time they collected 21.5 kilograms of rock and soil."
+      },
+      {
+        "q": "How far does the moon drift away from us each year?",
+        "right": "About 3.8 centimetres",
+        "wrong": [
+          "About 3 kilometres",
+          "Not at all"
+        ],
+        "why": "Scientists measure it by bouncing lasers off reflectors, some of them left by Apollo astronauts."
+      }
+    ],
+    "moment": {
+      "year": 1969,
+      "title": "People walk on the moon",
+      "text": "Armstrong and Aldrin spend two and a half hours outside while Collins circles above."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Apollo_11",
+      "https://en.wikipedia.org/wiki/Michael_Collins_(astronaut)",
+      "https://en.wikipedia.org/wiki/Lunar_Laser_Ranging_experiments"
+    ]
+  },
+  {
+    "id": "smog",
+    "videoId": "l49YvJ-Fuu0",
+    "title": "How L.A.'s Toxic Smog Changed America",
+    "channel": "American Experience | PBS",
+    "channelId": "UC5zrlRzhT_cFI9zT6uQSijg",
+    "seconds": 3209,
+    "embeddable": true,
+    "countries": 249,
+    "checked": "2026-12-31",
+    "hook": "One morning in July 1943, people in Los Angeles could barely see across the street. Their eyes burned. Many thought it was a chemical attack. The real culprit was much closer to home, and nobody wanted to hear it.",
+    "quiz": [
+      {
+        "q": "What had the scientist who explained the smog been studying before?",
+        "right": "The flavour of pineapples",
+        "wrong": [
+          "Volcanoes",
+          "Car engines"
+        ],
+        "why": "Arie Haagen-Smit used his flavour-chemistry methods to work out what was in the air."
+      },
+      {
+        "q": "What turned out to be the main source?",
+        "right": "Car exhaust and fuel fumes reacting in sunlight",
+        "wrong": [
+          "A secret weapons plant",
+          "Forest fires"
+        ],
+        "why": "Sunlight turns the fumes into ozone and other irritants."
+      },
+      {
+        "q": "Which two words make up \"smog\"?",
+        "right": "Smoke and fog",
+        "wrong": [
+          "Smell and fog",
+          "Soot and smoke"
+        ],
+        "why": "The blend was popularised in the early 1900s to describe the air of London."
+      }
+    ],
+    "moment": {
+      "year": 1943,
+      "title": "A brown cloud falls on Los Angeles",
+      "text": "Smog so thick that people suspect a chemical attack. The hunt for the cause begins."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arie_Jan_Haagen-Smit",
+      "https://en.wikipedia.org/wiki/Smog",
+      "https://en.wikipedia.org/wiki/Pollution_in_California"
+    ]
+  },
+  {
+    "id": "gilded-age",
+    "videoId": "yjpYzFtxfjU",
+    "title": "The Gilded Age",
+    "channel": "American Experience | PBS",
+    "channelId": "UC5zrlRzhT_cFI9zT6uQSijg",
+    "seconds": 6791,
+    "embeddable": true,
+    "countries": 249,
+    "checked": "2026-12-31",
+    "hook": "In one generation the population of America doubled, and the country became staggeringly rich. Some families built marble palaces. Others worked twelve-hour days and could barely pay the rent. The argument over who had earned what never really ended.",
+    "quiz": [
+      {
+        "q": "Who came up with the name \"The Gilded Age\"?",
+        "right": "Mark Twain and a co-author",
+        "wrong": [
+          "Andrew Carnegie",
+          "Abraham Lincoln"
+        ],
+        "why": "It was the title of a novel he wrote with his neighbour, Charles Dudley Warner, in 1873."
+      },
+      {
+        "q": "What was Andrew Carnegie's first job in America?",
+        "right": "Changing spools of thread in a cotton mill",
+        "wrong": [
+          "Selling newspapers",
+          "Clerk in a bank"
+        ],
+        "why": "He was about 13 and worked 12 hours a day, six days a week."
+      },
+      {
+        "q": "What happened at the Homestead steelworks in 1892?",
+        "right": "Striking workers fought private guards",
+        "wrong": [
+          "It was destroyed by fire",
+          "Carnegie gave it to the workers"
+        ],
+        "why": "It remains one of the most famous clashes in American labour history."
+      }
+    ],
+    "moment": {
+      "year": 1892,
+      "title": "Battle at Homestead",
+      "text": "Striking steelworkers and hired guards fight on a Pennsylvania riverbank."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Gilded_Age:_A_Tale_of_Today",
+      "https://en.wikipedia.org/wiki/Andrew_Carnegie",
+      "https://en.wikipedia.org/wiki/Homestead_strike"
+    ]
+  },
+  {
+    "id": "perfect-crime",
+    "videoId": "J9b115R-3_Q",
+    "title": "The Perfect Crime",
+    "channel": "American Experience | PBS",
+    "channelId": "UC5zrlRzhT_cFI9zT6uQSijg",
+    "seconds": 3200,
+    "embeddable": true,
+    "countries": 249,
+    "checked": "2026-12-31",
+    "hook": "Chicago, 1924. Two brilliant, wealthy students murder a boy to prove they are clever enough to get away with it. The case shakes the country, and then the most famous lawyer in America takes their side. A dark one: it deals with the killing of a child.",
+    "quiz": [
+      {
+        "q": "What small object led police to Leopold?",
+        "right": "His glasses",
+        "wrong": [
+          "A train ticket",
+          "A button"
+        ],
+        "why": "The hinge was so unusual that only three customers in Chicago had bought a pair, and he was one."
+      },
+      {
+        "q": "Which lawyer defended the two young men?",
+        "right": "Clarence Darrow",
+        "wrong": [
+          "Robert Jackson",
+          "Thurgood Marshall"
+        ],
+        "why": "His closing argument against the death penalty lasted many hours."
+      },
+      {
+        "q": "What sentence did they receive?",
+        "right": "Life in prison plus 99 years",
+        "wrong": [
+          "Death",
+          "Ten years"
+        ],
+        "why": "Darrow had them plead guilty and argued for their lives."
+      }
+    ],
+    "moment": {
+      "year": 1924,
+      "title": "Darrow argues for two murderers' lives",
+      "text": "In a Chicago courtroom, Clarence Darrow makes a famous case against the death penalty."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leopold_and_Loeb",
+      "https://en.wikipedia.org/wiki/Clarence_Darrow"
+    ]
+  },
+  {
+    "id": "mongolia",
+    "videoId": "NRipDEuuiyg",
+    "title": "Mongolia: Rise and Fall of an Empire",
+    "channel": "DW Documentary",
+    "channelId": "UCW39zufHfsuGgpLviKh297Q",
+    "seconds": 3116,
+    "embeddable": true,
+    "countries": 249,
+    "checked": "2026-12-31",
+    "hook": "A boy abandoned by his own clan grew up to found the largest land empire in history. What is left of it today? A journey across the steppe, between horsemen, monasteries and a fast-growing capital.",
+    "quiz": [
+      {
+        "q": "What was Genghis Khan's name as a boy?",
+        "right": "Temüjin",
+        "wrong": [
+          "Kublai",
+          "Ögedei"
+        ],
+        "why": "After his father died, his family was left behind by their own people."
+      },
+      {
+        "q": "What record does the Mongol Empire still hold?",
+        "right": "The largest connected land empire ever",
+        "wrong": [
+          "The longest-lasting empire",
+          "The first empire with a navy"
+        ],
+        "why": "The British Empire covered more land, but it was scattered over the world."
+      },
+      {
+        "q": "How did Mongol messengers cover up to 300 kilometres a day?",
+        "right": "Relay stations with fresh horses",
+        "wrong": [
+          "Messenger pigeons",
+          "Boats along the rivers"
+        ],
+        "why": "Stations stood roughly 30 to 60 kilometres apart, with food, shelter and spare horses."
+      }
+    ],
+    "moment": {
+      "year": 1206,
+      "title": "Temüjin becomes Genghis Khan",
+      "text": "The tribes of the steppe unite behind one leader."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Genghis_Khan",
+      "https://en.wikipedia.org/wiki/Mongol_Empire",
+      "https://en.wikipedia.org/wiki/Yam_(route)"
+    ]
+  },
+  {
+    "id": "stasi",
+    "videoId": "haxkWC6MgcQ",
+    "title": "The Stasi and the Berlin Wall",
+    "channel": "DW Documentary",
+    "channelId": "UCW39zufHfsuGgpLviKh297Q",
+    "seconds": 2546,
+    "embeddable": true,
+    "countries": 246,
+    "checked": "2026-12-31",
+    "hook": "For most Berliners, the Wall was a disaster. For one organisation it was the making of it. This is how East Germany's secret police grew up alongside the Wall, and how the two fell together.",
+    "quiz": [
+      {
+        "q": "About how many people worked full-time for the Stasi in 1989?",
+        "right": "91,000",
+        "wrong": [
+          "9,000",
+          "900,000"
+        ],
+        "why": "On top of those, it had around 173,000 unofficial informants inside the country."
+      },
+      {
+        "q": "What did an East German leader say two months before the Wall went up?",
+        "right": "That nobody intended to build a wall",
+        "wrong": [
+          "That a wall was his life's dream",
+          "That the border would open"
+        ],
+        "why": "Walter Ulbricht said it at a press conference in June 1961."
+      },
+      {
+        "q": "What happened to many Stasi files in 1989?",
+        "right": "Officers tore them up by hand",
+        "wrong": [
+          "They were sold at auction",
+          "They were buried in a forest"
+        ],
+        "why": "The shredders broke down. About 16,000 bags of scraps were saved, and people have been piecing them together."
+      }
+    ],
+    "moment": {
+      "year": 1961,
+      "title": "The Berlin Wall goes up",
+      "text": "On 13 August, East Germany begins to seal off West Berlin."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stasi",
+      "https://en.wikipedia.org/wiki/Berlin_Wall",
+      "https://en.wikipedia.org/wiki/Stasi_Records_Agency"
+    ]
+  },
+  {
+    "id": "gothic",
+    "videoId": "1yzXF5zCArM",
+    "title": "Gothic Architecture: Up to the Heavens",
+    "channel": "DW Documentary",
+    "channelId": "UCW39zufHfsuGgpLviKh297Q",
+    "seconds": 2656,
+    "embeddable": true,
+    "countries": 249,
+    "checked": "2026-12-31",
+    "hook": "In the 1100s, builders with no steel and no engineering textbooks began to raise stone higher than anyone thought safe, and to replace walls with coloured light. How did they know it would stand? Sometimes it didn't.",
+    "quiz": [
+      {
+        "q": "Which building is considered the first in the Gothic style?",
+        "right": "The abbey of Saint-Denis, near Paris",
+        "wrong": [
+          "Notre-Dame in Paris",
+          "Westminster Abbey"
+        ],
+        "why": "Its new choir was finished in 1144."
+      },
+      {
+        "q": "\"Gothic\" started out as what?",
+        "right": "An insult",
+        "wrong": [
+          "A builder's surname",
+          "A type of stone"
+        ],
+        "why": "Renaissance critics used it with contempt for a style they thought barbarous."
+      },
+      {
+        "q": "What happened to the 153-metre tower of Beauvais Cathedral?",
+        "right": "It collapsed after four years",
+        "wrong": [
+          "It is still the tallest in France",
+          "It was never begun"
+        ],
+        "why": "For a short time it made the church the tallest building in the world. It fell in 1573."
+      }
+    ],
+    "moment": {
+      "year": 1144,
+      "title": "The first Gothic building",
+      "text": "Near Paris, Abbot Suger opens a church choir filled with coloured light."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gothic_architecture",
+      "https://en.wikipedia.org/wiki/Basilica_of_Saint-Denis",
+      "https://en.wikipedia.org/wiki/Beauvais_Cathedral"
+    ]
+  },
+  {
+    "id": "renaissance",
+    "videoId": "BmHTQsxxkPk",
+    "title": "The Renaissance: Michelangelo and Leonardo",
+    "channel": "DW Documentary",
+    "channelId": "UCW39zufHfsuGgpLviKh297Q",
+    "seconds": 2546,
+    "embeddable": true,
+    "countries": 249,
+    "checked": "2026-12-31",
+    "hook": "Around 1400 something began to shift in a handful of Italian cities. Within a century painting, science, money and the idea of a person had all changed. What set it off? Part one of two, and it stands on its own.",
+    "quiz": [
+      {
+        "q": "What record does the dome of Florence Cathedral still hold?",
+        "right": "The largest brick or stone dome ever built",
+        "wrong": [
+          "The oldest dome in Europe",
+          "The heaviest bell"
+        ],
+        "why": "Filippo Brunelleschi, a goldsmith by training, worked out how to raise it."
+      },
+      {
+        "q": "What was Michelangelo's David carved from?",
+        "right": "A huge block that had been quarried decades before",
+        "wrong": [
+          "Several blocks joined together",
+          "Limestone from Rome"
+        ],
+        "why": "The marble was bought in the 1460s. Michelangelo began work on it in 1501."
+      },
+      {
+        "q": "What did Brunelleschi receive in 1421?",
+        "right": "One of the first modern patents",
+        "wrong": [
+          "A knighthood",
+          "The keys to Rome"
+        ],
+        "why": "It was for a boat meant to carry heavy loads on the river Arno."
+      }
+    ],
+    "moment": {
+      "year": 1436,
+      "title": "Florence's dome is finished",
+      "text": "Brunelleschi closes a dome that nobody had known how to build."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Florence_Cathedral",
+      "https://en.wikipedia.org/wiki/Filippo_Brunelleschi",
+      "https://en.wikipedia.org/wiki/David_(Michelangelo)"
+    ]
+  },
+  {
+    "id": "nuremberg",
+    "videoId": "cCEX7jV2cx8",
+    "title": "The First Nuremberg Trial",
+    "channel": "DW Documentary",
+    "channelId": "UCW39zufHfsuGgpLviKh297Q",
+    "seconds": 4966,
+    "embeddable": true,
+    "countries": 249,
+    "checked": "2026-12-31",
+    "hook": "In a bomb-damaged city, the men who had run Nazi Germany were put in the dock. Nobody had ever tried the leaders of a country like this. The rules were being written as they went along. Includes material on Nazi crimes.",
+    "quiz": [
+      {
+        "q": "Which defence did the court rule out in advance?",
+        "right": "\"I was only following orders\"",
+        "wrong": [
+          "\"I was not in the country\"",
+          "\"I have an alibi\""
+        ],
+        "why": "It could be considered when deciding a sentence, but it was no excuse for the crime."
+      },
+      {
+        "q": "What was unusual about the chief American prosecutor, Robert Jackson?",
+        "right": "He was a serving Supreme Court judge",
+        "wrong": [
+          "He was a film director",
+          "He had fought for Germany"
+        ],
+        "why": "He took leave from the US Supreme Court to lead the case."
+      },
+      {
+        "q": "How did Hermann Göring avoid being hanged?",
+        "right": "He took poison the night before",
+        "wrong": [
+          "He escaped",
+          "He was pardoned"
+        ],
+        "why": "He had managed to hide a cyanide capsule."
+      }
+    ],
+    "moment": {
+      "year": 1946,
+      "title": "Judgment at Nuremberg",
+      "text": "After months of hearings, an international court sentences twelve leading Nazis to death."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nuremberg_trials",
+      "https://en.wikipedia.org/wiki/Robert_H._Jackson",
+      "https://en.wikipedia.org/wiki/Hermann_G%C3%B6ring"
+    ]
+  },
+  {
+    "id": "memory",
+    "videoId": "Pp_2XXvtBQE",
+    "title": "Our Memory: A Phenomenal Storage System",
+    "channel": "DW Documentary",
+    "channelId": "UCW39zufHfsuGgpLviKh297Q",
+    "seconds": 2546,
+    "embeddable": true,
+    "countries": 249,
+    "checked": "2026-12-31",
+    "hook": "Your memory decides what to keep, rewrites it, and throws most of it away. It also makes you who you are. Can it be trained? And what is it doing while you sleep?",
+    "quiz": [
+      {
+        "q": "What could the patient known as H.M. no longer do after brain surgery in 1953?",
+        "right": "Form new memories",
+        "wrong": [
+          "Speak",
+          "Recognise himself"
+        ],
+        "why": "Henry Molaison took part in research for the rest of his life and changed what we know about memory."
+      },
+      {
+        "q": "What does the word \"hippocampus\" mean?",
+        "right": "Seahorse",
+        "wrong": [
+          "Storehouse",
+          "Small helmet"
+        ],
+        "why": "An anatomist in 1587 thought this part of the brain looked like one."
+      },
+      {
+        "q": "What do many memory champions use to remember long lists?",
+        "right": "An imagined walk through a familiar place",
+        "wrong": [
+          "A photographic memory",
+          "Repeating the list aloud a hundred times"
+        ],
+        "why": "It is called the memory palace, and it goes back to ancient Greece and Rome."
+      }
+    ],
+    "moment": {
+      "year": 1953,
+      "title": "The patient who could not remember",
+      "text": "An operation leaves Henry Molaison unable to form new memories, and shows where they begin."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Henry_Molaison",
+      "https://en.wikipedia.org/wiki/Hippocampus",
+      "https://en.wikipedia.org/wiki/Method_of_loci"
+    ]
+  },
+  {
+    "id": "orca-language",
+    "videoId": "4kbLFBcBB4A",
+    "title": "Do Whales and Humans Speak the Same Language?",
+    "channel": "DW Documentary",
+    "channelId": "UCW39zufHfsuGgpLviKh297Q",
+    "seconds": 2546,
+    "embeddable": true,
+    "countries": 248,
+    "checked": "2026-12-31",
+    "hook": "Every orca family has its own dialect. Researchers are now using artificial intelligence to listen in. Are we about to understand another species, or hearing what we want to hear?",
+    "quiz": [
+      {
+        "q": "What kind of animal is an orca, or killer whale?",
+        "right": "The largest dolphin",
+        "wrong": [
+          "A true whale",
+          "A seal"
+        ],
+        "why": "It is the biggest member of the oceanic dolphin family."
+      },
+      {
+        "q": "Who do many orcas spend their whole lives with?",
+        "right": "Their mother's family",
+        "wrong": [
+          "A single mate",
+          "Nobody, they live alone"
+        ],
+        "why": "Some orca groups are among the most stable families of any animal."
+      },
+      {
+        "q": "Which 1970 album helped start the movement to save the whales?",
+        "right": "Songs of the Humpback Whale",
+        "wrong": [
+          "Yellow Submarine",
+          "Sounds of the Deep"
+        ],
+        "why": "It became a surprise hit, and a later magazine pressed over ten million copies of an extract."
+      }
+    ],
+    "moment": {
+      "year": 1970,
+      "title": "Whale song becomes a hit record",
+      "text": "An album of humpback whales singing helps turn the public against whaling."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Killer_whale",
+      "https://en.wikipedia.org/wiki/Songs_of_the_Humpback_Whale_(album)"
+    ]
+  },
+  {
+    "id": "neuschwanstein",
+    "videoId": "DI9VQ9tRs4s",
+    "title": "Neuschwanstein: The Fairytale Castle",
+    "channel": "DW Documentary",
+    "channelId": "UCW39zufHfsuGgpLviKh297Q",
+    "seconds": 5157,
+    "embeddable": true,
+    "countries": 249,
+    "checked": "2026-12-31",
+    "hook": "King Ludwig II wanted somewhere to escape from being king. He borrowed a fortune to build a medieval castle with modern plumbing, and then lost his throne, and his life, within days. A strange, sad and beautiful story.",
+    "quiz": [
+      {
+        "q": "Whose operas inspired the castle's design?",
+        "right": "Richard Wagner's",
+        "wrong": [
+          "Mozart's",
+          "Verdi's"
+        ],
+        "why": "Ludwig was devoted to Wagner and supported him for years."
+      },
+      {
+        "q": "Who paid for the castle?",
+        "right": "Ludwig himself, with a lot of borrowed money",
+        "wrong": [
+          "The Bavarian taxpayer",
+          "The Pope"
+        ],
+        "why": "He used his own fortune and ran up huge debts."
+      },
+      {
+        "q": "What happened soon after Ludwig died in 1886?",
+        "right": "The castle opened to paying visitors",
+        "wrong": [
+          "The castle was knocked down",
+          "Wagner moved in"
+        ],
+        "why": "The man who built it to be alone now has crowds of visitors every year."
+      }
+    ],
+    "moment": {
+      "year": 1886,
+      "title": "The fairytale king dies",
+      "text": "Ludwig II of Bavaria is declared insane and found dead in a lake days later. His castle opens to the public."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Neuschwanstein_Castle",
+      "https://en.wikipedia.org/wiki/Ludwig_II_of_Bavaria"
+    ]
+  },
+  {
+    "id": "industrial-revolution",
+    "videoId": "YgCTX8hevjo",
+    "title": "1700 to 1851: The Industrial Revolution",
+    "channel": "Timeline - World History Documentaries",
+    "channelId": "UC88lvyJe7aHZmcvzvubDFRg",
+    "seconds": 3493,
+    "embeddable": false,
+    "countries": 2,
+    "checked": "2026-12-31",
+    "hook": "Why there? Why then? It starts with a lump of coal on a beach and ends in a palace made of glass. In between, almost everything about daily life changed.",
+    "quiz": [
+      {
+        "q": "What were the first practical steam engines used for?",
+        "right": "Pumping water out of mines",
+        "wrong": [
+          "Pulling trains",
+          "Lighting streets"
+        ],
+        "why": "Newcomen's engine did this job from 1712, long before the railways."
+      },
+      {
+        "q": "What was James Watt's great improvement?",
+        "right": "A separate condenser, which wasted far less heat",
+        "wrong": [
+          "The idea of steam power",
+          "Wheels"
+        ],
+        "why": "Steam engines already existed. His version needed much less coal."
+      },
+      {
+        "q": "How many visits were made to the Great Exhibition of 1851?",
+        "right": "About six million",
+        "wrong": [
+          "About sixty thousand",
+          "About sixty million"
+        ],
+        "why": "That was equal to a third of the population of England and Wales at the time."
+      }
+    ],
+    "moment": {
+      "year": 1851,
+      "title": "The Great Exhibition opens",
+      "text": "London shows off the machine age in a vast building of iron and glass."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newcomen_atmospheric_engine",
+      "https://en.wikipedia.org/wiki/James_Watt",
+      "https://en.wikipedia.org/wiki/Great_Exhibition"
+    ]
+  },
+  {
+    "id": "waterloo",
+    "videoId": "aR2-RPhsHsI",
+    "title": "Battle of Waterloo",
+    "channel": "Timeline - World History Documentaries",
+    "channelId": "UC88lvyJe7aHZmcvzvubDFRg",
+    "seconds": 2889,
+    "embeddable": true,
+    "countries": 241,
+    "checked": "2026-12-31",
+    "hook": "He had been beaten, exiled, and had come back to rule France again. In June 1815 Napoleon gambled everything on one muddy field in Belgium. Stand on the ground where it was decided.",
+    "quiz": [
+      {
+        "q": "Where had Napoleon been exiled before his return in 1815?",
+        "right": "Elba",
+        "wrong": [
+          "Corsica",
+          "Malta"
+        ],
+        "why": "He spent under ten months there before sailing back to France."
+      },
+      {
+        "q": "Whose arrival late in the day helped to decide the battle?",
+        "right": "Blücher's Prussians",
+        "wrong": [
+          "The Russian army",
+          "The Spanish fleet"
+        ],
+        "why": "Blücher was 72, and Napoleon had beaten him only two days earlier at Ligny."
+      },
+      {
+        "q": "Why did Napoleon wait until late morning to attack?",
+        "right": "The ground was soaked by rain",
+        "wrong": [
+          "He had overslept",
+          "His maps were lost"
+        ],
+        "why": "Heavy rain had fallen in the night, and mud made it hard to move guns."
+      }
+    ],
+    "moment": {
+      "year": 1815,
+      "title": "Waterloo",
+      "text": "Wellington and Blücher defeat Napoleon for the last time."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Battle_of_Waterloo",
+      "https://en.wikipedia.org/wiki/Hundred_Days",
+      "https://en.wikipedia.org/wiki/Gebhard_Leberecht_von_Bl%C3%BCcher"
+    ]
+  },
+  {
+    "id": "tudor-killers",
+    "videoId": "GgbEVDi8Zdc",
+    "title": "Hidden Killers of the Tudor Home",
+    "channel": "Timeline - World History Documentaries",
+    "channelId": "UC88lvyJe7aHZmcvzvubDFRg",
+    "seconds": 3525,
+    "embeddable": true,
+    "countries": 249,
+    "checked": "2026-12-31",
+    "hook": "New chimneys, new foods, new luxuries: Tudor homes had never been so comfortable. Historian Suzannah Lipscomb shows how many of the latest improvements could kill you.",
+    "quiz": [
+      {
+        "q": "What was in the white face make-up of the age?",
+        "right": "Lead",
+        "wrong": [
+          "Flour",
+          "Crushed pearls"
+        ],
+        "why": "Venetian ceruse damaged the skin and could cause lead poisoning."
+      },
+      {
+        "q": "How fast could the \"sweating sickness\" kill?",
+        "right": "Within hours",
+        "wrong": [
+          "After about a month",
+          "After about a year"
+        ],
+        "why": "It struck England several times between 1485 and 1551, then vanished. Nobody is sure what it was."
+      },
+      {
+        "q": "Which now-ordinary part of a house became common in the 1500s and 1600s?",
+        "right": "The chimney",
+        "wrong": [
+          "The front door",
+          "The roof"
+        ],
+        "why": "Before that, smoke from an open hearth usually drifted out through the roof."
+      }
+    ],
+    "moment": {
+      "year": 1551,
+      "title": "The sweating sickness strikes for the last time",
+      "text": "A disease that could kill in hours makes its final sweep through England. It is still unexplained."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Venetian_ceruse",
+      "https://en.wikipedia.org/wiki/Sweating_sickness",
+      "https://en.wikipedia.org/wiki/Chimney"
+    ]
+  },
+  {
+    "id": "titanic",
+    "videoId": "N8oK4DYXWsU",
+    "title": "Titanic: The 10 Fatal Mistakes",
+    "channel": "Timeline - World History Documentaries",
+    "channelId": "UC88lvyJe7aHZmcvzvubDFRg",
+    "seconds": 4177,
+    "embeddable": true,
+    "countries": 5,
+    "checked": "2026-12-31",
+    "hook": "It took more than an iceberg. Follow the ship from the drawing board to the last hours and watch ten decisions line up, each one reasonable at the time.",
+    "quiz": [
+      {
+        "q": "How long did the Titanic take to sink?",
+        "right": "Two hours and forty minutes",
+        "wrong": [
+          "Twenty minutes",
+          "A whole day"
+        ],
+        "why": "It hit the iceberg shortly before midnight and was gone by 2.20 in the morning."
+      },
+      {
+        "q": "Did the ship carry as many lifeboats as the law required?",
+        "right": "Yes, more than required",
+        "wrong": [
+          "No, it broke the law",
+          "There was no law"
+        ],
+        "why": "It had twenty, four more than the outdated rules asked for, and still far too few."
+      },
+      {
+        "q": "How many flooded compartments at the front could the ship survive?",
+        "right": "Four",
+        "wrong": [
+          "One",
+          "Ten"
+        ],
+        "why": "The iceberg opened more than that."
+      }
+    ],
+    "moment": {
+      "year": 1912,
+      "title": "The Titanic sinks",
+      "text": "About 1,500 people die in the North Atlantic on the ship's first voyage."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sinking_of_the_Titanic",
+      "https://en.wikipedia.org/wiki/Titanic"
+    ]
+  },
+  {
+    "id": "ancient-rome",
+    "videoId": "XUXxMgtFz7E",
+    "title": "What Made the Roman Empire So Successful?",
+    "channel": "Timeline - World History Documentaries",
+    "channelId": "UC88lvyJe7aHZmcvzvubDFRg",
+    "seconds": 3128,
+    "embeddable": true,
+    "countries": 249,
+    "checked": "2026-12-31",
+    "hook": "A million people in one city, with running water, imported food and free entertainment. None of it came cheap, and somebody else usually paid. A tour of Rome and the army that kept it going.",
+    "quiz": [
+      {
+        "q": "What did the Colosseum have to keep the sun off the crowd?",
+        "right": "A huge awning worked by sailors",
+        "wrong": [
+          "A dome of glass",
+          "Rows of trees"
+        ],
+        "why": "Men from the Roman navy were brought in to handle the canvas."
+      },
+      {
+        "q": "About how much of the Roman road network was paved with stone?",
+        "right": "A fifth",
+        "wrong": [
+          "All of it",
+          "Almost none"
+        ],
+        "why": "Around 80,000 of more than 400,000 kilometres."
+      },
+      {
+        "q": "What story does Trajan's Column tell?",
+        "right": "A war against the Dacians",
+        "wrong": [
+          "The founding of Rome",
+          "The life of Julius Caesar"
+        ],
+        "why": "The carving winds round the column in one long spiral."
+      }
+    ],
+    "moment": {
+      "year": 113,
+      "title": "Trajan's Column is unveiled",
+      "text": "Rome carves a victory into a 30-metre column. The empire is near its greatest size."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Colosseum",
+      "https://en.wikipedia.org/wiki/Roman_roads",
+      "https://en.wikipedia.org/wiki/Trajan's_Column"
+    ]
+  },
+  {
+    "id": "enron",
+    "videoId": "JLCvsE5WVko",
+    "title": "Bigger Than Enron",
+    "channel": "FRONTLINE PBS",
+    "channelId": "UC3ScyryU9Oy9Wse3a8OAmYQ",
+    "seconds": 3259,
+    "embeddable": true,
+    "countries": 9,
+    "checked": "2026-12-31",
+    "hook": "In 2000 Enron was one of the most admired companies in America. A year later it was bankrupt. FRONTLINE asks a harder question: who was supposed to be watching? First shown in 2002, with the wreckage still smoking.",
+    "quiz": [
+      {
+        "q": "What happened to the price of an Enron share in just over a year?",
+        "right": "It fell from about $90 to under $1",
+        "wrong": [
+          "It doubled",
+          "It fell by half"
+        ],
+        "why": "It peaked in August 2000 and was nearly worthless by the end of November 2001."
+      },
+      {
+        "q": "Which accounting firm collapsed after checking Enron's books?",
+        "right": "Arthur Andersen",
+        "wrong": [
+          "Lehman Brothers",
+          "Price Waterhouse"
+        ],
+        "why": "It had been one of the biggest accounting firms in the world."
+      },
+      {
+        "q": "What must top managers do under the law passed in 2002?",
+        "right": "Personally certify their company's figures",
+        "wrong": [
+          "Publish their tax returns",
+          "Work without a bonus"
+        ],
+        "why": "The Sarbanes-Oxley Act made them answerable for the accounts."
+      }
+    ],
+    "moment": {
+      "year": 2001,
+      "title": "Enron collapses",
+      "text": "One of America's largest companies goes bankrupt after hiding its debts."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Enron_scandal",
+      "https://en.wikipedia.org/wiki/Arthur_Andersen",
+      "https://en.wikipedia.org/wiki/Sarbanes%E2%80%93Oxley_Act"
+    ]
+  },
+  {
+    "id": "diamonds",
+    "videoId": "1AEqyI-cE9E",
+    "title": "The Diamond Rush: Myth, Power and Marketing",
+    "channel": "DW Documentary",
+    "channelId": "UCW39zufHfsuGgpLviKh297Q",
+    "seconds": 5359,
+    "embeddable": true,
+    "countries": 249,
+    "checked": "2026-12-31",
+    "hook": "It is a lump of carbon. So how did it come to mean love, and cost a fortune? A story of mines, monopolies and some of the cleverest advertising ever made.",
+    "quiz": [
+      {
+        "q": "What are diamonds made of?",
+        "right": "Carbon",
+        "wrong": [
+          "Quartz",
+          "Glass"
+        ],
+        "why": "Graphite, the grey stuff in pencils, is made of exactly the same element."
+      },
+      {
+        "q": "Roughly how old are most natural diamonds?",
+        "right": "Between 1 and 3.5 billion years",
+        "wrong": [
+          "About a million years",
+          "About 10,000 years"
+        ],
+        "why": "Most are older than all animal life."
+      },
+      {
+        "q": "How much of the world's rough diamond trade did De Beers control for most of the 1900s?",
+        "right": "More than 80 per cent",
+        "wrong": [
+          "About 10 per cent",
+          "About a third"
+        ],
+        "why": "Its share had fallen to about a quarter by 2021."
+      }
+    ],
+    "moment": {
+      "year": 1888,
+      "title": "De Beers is founded",
+      "text": "Cecil Rhodes sets up a company that will control most of the world's diamonds for a century."
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Diamond",
+      "https://en.wikipedia.org/wiki/De_Beers"
+    ]
   }
 ]
