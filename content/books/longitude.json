@@ -4,6 +4,7 @@
   "author": "Dava Sobel",
   "year": 1995,
   "about": "How a carpenter with no formal training solved the problem that had defeated the best scientific minds in Europe: knowing where you are at sea.",
+  "extra": true,
   "lessons": [
     {
       "id": "longitude-1",

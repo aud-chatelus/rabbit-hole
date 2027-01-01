@@ -1,0 +1,266 @@
+{
+  "id": "multipliers",
+  "title": "Multipliers",
+  "author": "Liz Wiseman",
+  "year": 2010,
+  "about": "Why are people brilliant around some leaders and dull around others? Written with Greg McKeown, this book is about getting the best out of the minds you already have.",
+  "lessons": [
+    {
+      "id": "multipliers-1",
+      "title": "Who makes you smarter?",
+      "idea": [
+        "Think of the best boss you ever had. Chances are, you were better at your job around that person. You had ideas, you tried harder, you surprised yourself. Now think of the worst. You were the same person, with the same brain, and you used a fraction of it.",
+        "Liz Wiseman calls the first kind Multipliers and the second Diminishers. The difference isn't how clever they are. Diminishers are often very clever. They just need to be the cleverest person in the room, so everyone else switches off.",
+        "Behind it lies a belief. A Diminisher assumes that people won't work it out without me. A Multiplier assumes that people are smart and will work it out. Each of them treats others in a way that makes the belief come true."
+      ],
+      "example": [
+        "Wiseman worked for many years at the software company Oracle, where she was surrounded by highly intelligent leaders. Some of them, she noticed, made everyone around them sharper. Others seemed to drain the room.",
+        "With Greg McKeown she studied more than 150 leaders. They asked experienced people to name one of each kind from their own careers, and then asked a simple question: how much of your ability did that person get?",
+        "For the Diminishers, the answers were mostly between 20 and 50 percent. For the Multipliers, they ran from 70 to 100. On average, people said that they'd given the Multipliers about twice as much.",
+        "Think about what that means. An organisation may have twice the brainpower it uses, already hired and already paid. It's sitting in meetings and keeping quiet.",
+        "This isn't only about bosses. You multiply or diminish people in every project you share with them. When you explain an analysis, do the others leave with ideas of their own, or only with yours? When you help somebody, can they do more on their own next time?"
+      ],
+      "try": "Write down the name of someone who made you better at your work. List three things that they actually did, not what they were like. Choose one of the three, and do it for a colleague this week. If you can, write to the person on your list and tell them.",
+      "quiz": [
+        {
+          "q": "What is a Multiplier?",
+          "right": "A leader who gets people to use their full ability",
+          "wrong": [
+            "A leader who doubles the size of a team",
+            "The cleverest person in the room"
+          ],
+          "why": "It's about what happens to the minds around them."
+        },
+        {
+          "q": "What does a Diminisher believe about others?",
+          "right": "They won't work it out without me",
+          "wrong": [
+            "They know more than I do",
+            "They should be paid less"
+          ],
+          "why": "People who are treated that way soon stop trying."
+        },
+        {
+          "q": "How much more did people say they gave to Multipliers?",
+          "right": "About twice as much",
+          "wrong": [
+            "About ten times as much",
+            "About a tenth more"
+          ],
+          "why": "Roughly 70 to 100 percent of their ability, compared with 20 to 50."
+        }
+      ],
+      "caveat": "The \"twice as much\" comes from people's memories of a very good and a very bad boss. It shows how they felt, and it isn't a measurement of output.",
+      "sources": [
+        "https://resources.rework.com/libraries/leadership/multipliers-vs-diminishers",
+        "https://nextbigideaclub.com/magazine/conversation-are-you-a-multiplier-or-a-diminisher/22732/",
+        "https://www.gsb.stanford.edu/alumni/news/books/multipliers-how-best-leaders-make-everyone-smarter"
+      ]
+    },
+    {
+      "id": "multipliers-2",
+      "title": "Ask instead of telling",
+      "idea": [
+        "If you know the answer, it seems efficient to give it. It's quick and it's helpful. But each time you do it, the other person learns something else as well: that thinking is your job.",
+        "Wiseman's most practical advice is to move from answers to questions. She doesn't mean test questions, where you already know the answer and wait to see whether they do. She means questions that hand over the thinking.",
+        "For someone who knows a lot, this is hard. The more expert you are, the faster the answer jumps to your lips."
+      ],
+      "example": [
+        "She learned it at home. Wiseman had three small children, aged six, four and two, and bedtime had become a long string of orders. Put that away. Brush your teeth. Get into your pyjamas. No, not five books. She told a colleague named Brian that she felt like a dictator in her own house.",
+        "Brian could have nodded in sympathy. Instead he gave her a challenge: tonight, speak to them only in questions.",
+        "So she tried it. What time is it? Bedtime, they said. Who needs help with their pyjamas? Which story shall we read? Who's ready for bed? To her surprise, the children knew exactly what to do. They ran to their beds. She was left wondering how long they had known.",
+        "She took the question to work and found the same thing. People didn't need her to tell them what to do as often as she'd thought. They needed a good question, and then some room.",
+        "She tells another story, about three top executives at Oracle. Their strategy had been badly received, and she kept explaining the criticism to them. At last one of them said that they understood the problem. They just didn't know how to do it, because they'd never run a company that big. It was a brave thing to say. After that, they learned quickly, and they began to lead with questions about strategy instead of slides full of answers.",
+        "So asking has a partner, which is admitting what you don't know. If a question is real, you're already saying that the other person might know better."
+      ],
+      "try": "Pick one conversation this week and get through it almost entirely with questions. Start with \"What have you tried?\", then \"What do you think is going on?\", then \"What would you do next?\" Count how often you were about to give the answer. If you truly must add something, save it for the end.",
+      "quiz": [
+        {
+          "q": "What does a person learn each time you hand them the answer?",
+          "right": "That thinking is your job",
+          "wrong": [
+            "That you respect them",
+            "That the problem was easy"
+          ],
+          "why": "It's a side effect of being helpful."
+        },
+        {
+          "q": "What was the challenge that Wiseman's colleague set her?",
+          "right": "To speak to her children only in questions",
+          "wrong": [
+            "To leave work earlier",
+            "To read five books a night"
+          ],
+          "why": "The children turned out to know the whole routine."
+        },
+        {
+          "q": "What kind of question does she recommend?",
+          "right": "One that hands over the thinking",
+          "wrong": [
+            "One that tests whether they know the answer",
+            "One that can be answered with yes"
+          ],
+          "why": "You shouldn't be waiting for the answer you already have."
+        }
+      ],
+      "sources": [
+        "https://marriott.byu.edu/magazine/speech/the-power-of-not-knowing",
+        "https://resources.rework.com/libraries/leadership/multipliers-vs-diminishers"
+      ]
+    },
+    {
+      "id": "multipliers-3",
+      "title": "Helpful habits that shrink people",
+      "idea": [
+        "Hardly anybody sets out to make others smaller. Wiseman says that most of the harm is done by people with good intentions, who'd be shocked to hear it. She calls them accidental diminishers.",
+        "The uncomfortable part is that these habits often come from your strengths. You're full of ideas. You care. You're fast. You have high standards. Each of these, turned up a little too far, leaves no space for anyone else."
+      ],
+      "example": [
+        "She has described a number of types. See whether one of them makes you wince.",
+        "The idea person throws out a new idea every hour, hoping to get others going. But the others are busy chasing yesterday's idea, and after a while they stop having any of their own.",
+        "The rescuer can't bear to watch someone struggle, and steps in to help. The struggling person never finds out that they could have managed.",
+        "The rapid responder answers each message within a minute. Everybody else learns to wait, because it'll be dealt with before they've read it. The pacesetter runs ahead to set an example, and looks back to find that the others have become spectators.",
+        "The optimist says that it'll be easy. That's meant to encourage, but it tells those who are finding it hard that nobody has noticed. And the perfectionist improves everything a little. People see a page full of red marks, and next time they hand it in half done, since it'll be rewritten anyway.",
+        "If you're the person people turn to for data, two of these are especially tempting. You rescue, because you can fix the spreadsheet faster than you can explain it. And you respond at once, because it feels like good service. Both make you popular, and both make sure you'll be asked again tomorrow.",
+        "The cure isn't to care less. It's to wait a little. Let the message sit for an hour. Ask what they've tried so far. Keep the sixth idea to yourself.",
+        "And be gentle with yourself about it. Wiseman found that nearly everybody has one of these tendencies. It isn't a flaw in your character. It's a habit, and habits can be changed once you've seen them."
+      ],
+      "try": "Choose the type that sounds most like you. Ask a colleague you trust, \"When do I make it harder for you to do your own thinking?\" Don't defend yourself. Then set one small rule for a week, such as sharing only one idea per meeting, or waiting an hour before you step in.",
+      "quiz": [
+        {
+          "q": "What is an accidental diminisher?",
+          "right": "Someone with good intentions who holds others back",
+          "wrong": [
+            "A boss who enjoys criticising",
+            "A new manager without training"
+          ],
+          "why": "The habits often grow out of real strengths."
+        },
+        {
+          "q": "What happens around a rapid responder?",
+          "right": "Others learn to sit back and wait",
+          "wrong": [
+            "Others become faster too",
+            "Others send fewer messages"
+          ],
+          "why": "Why answer, if it'll be dealt with in a minute?"
+        },
+        {
+          "q": "What does Wiseman's rescuer take away from people?",
+          "right": "The chance to find out that they could have managed",
+          "wrong": [
+            "Their pay rise",
+            "Their holidays"
+          ],
+          "why": "Struggling a little is how they'd have learned."
+        }
+      ],
+      "sources": [
+        "https://www.globalleadership.org/article/new-insights-into-multipliers-and-diminishers-liz-wiseman-interview",
+        "https://resources.rework.com/libraries/leadership/multipliers-vs-diminishers"
+      ]
+    },
+    {
+      "id": "multipliers-4",
+      "title": "Name the genius",
+      "idea": [
+        "Everybody has something they do easily, without being asked, and better than most. Wiseman calls it native genius. The odd thing is that people often don't know what theirs is. It comes so naturally that they assume everyone can do it.",
+        "Multipliers look for it. They watch what a person does without effort, they give it a name, and then they find work that needs it. It isn't flattery. It's closer to good sorting.",
+        "And they don't ask first who somebody reports to. They look for talent everywhere, including in other departments. That makes it a habit for people without a team as well."
+      ],
+      "example": [
+        "What should you look for? Two signs help. The person does it easily, without having to get ready for it. And they do it freely, even when it isn't part of their job and nobody is paying for it.",
+        "Think of the colleague who always ends up drawing the diagram that calms everyone down. Or the one who notices who hasn't spoken. Or the one who can smell a wrong number from across the room. Ask them about it, and they'll probably shrug.",
+        "Saying it aloud changes something. \"You have a gift for seeing what a confused group really disagrees about. Could you help us with that on Thursday?\" Now the person knows what they're good at, others know it too, and it can be used on purpose instead of by luck.",
+        "Wiseman suggests a harder version for people who get on your nerves. Instead of asking whether this person is smart, ask in what way they're smart. The colleague who objects to everything may be the best risk-spotter in the building. Put to work at the right moment, the irritating habit becomes a service.",
+        "Her opposite number here is the empire builder, who collects talented people and then leaves them on the shelf. They look impressive on a chart of the organisation. They're also slowly getting worse at what they do.",
+        "Naming somebody's genius costs nothing, and it needs no authority. Few things make people gladder to work with you."
+      ],
+      "try": "Choose three people you work with. For each one, finish the sentence: \"Without seeming to try, this person...\" Tell one of them this week, with an example of when you saw it. Then pass them a task where it's needed, or mention it to somebody who could use it. Include one person you find difficult.",
+      "quiz": [
+        {
+          "q": "How can you recognise a native genius?",
+          "right": "The person does it easily and without being asked",
+          "wrong": [
+            "They have a certificate for it",
+            "They talk about it often"
+          ],
+          "why": "They may not even know that it's special."
+        },
+        {
+          "q": "What question helps with someone you find difficult?",
+          "right": "In what way is this person smart?",
+          "wrong": [
+            "Is this person smart?",
+            "Who hired this person?"
+          ],
+          "why": "It sends you looking for something useful."
+        },
+        {
+          "q": "What does an empire builder do with talented people?",
+          "right": "Collects them and doesn't use them fully",
+          "wrong": [
+            "Lends them to other teams",
+            "Trains them to leave"
+          ],
+          "why": "They look good on the chart, and their skills go stale."
+        }
+      ],
+      "sources": [
+        "https://readingraphics.com/book-summary-multipliers/",
+        "https://resources.rework.com/libraries/leadership/multipliers-vs-diminishers"
+      ]
+    },
+    {
+      "id": "multipliers-5",
+      "title": "Have the argument before the decision",
+      "idea": [
+        "Some leaders decide quickly, with two people they trust, and then announce it. It looks efficient. Then the real discussion begins, in corridors and private messages, among everyone who sees a problem and wasn't asked.",
+        "Debate makers do it the other way round. They have the argument first, in the open, with the people who know something. The decision takes longer. After that it goes faster, because those who have to carry it out understand it.",
+        "Good debate isn't a free-for-all. Someone has to prepare the question, explain why it matters, ask for evidence and not only opinions, and say how the decision will be made in the end."
+      ],
+      "example": [
+        "One figure from the book gives you something to check in yourself. In a typical meeting, a Multiplier spoke for about 10 percent of the time. A Diminisher spoke for about 30. In a meeting of ten people, 30 percent is three times your share.",
+        "This is where somebody in a data or operations role can have more influence than their title suggests. You often get to prepare the question. Here's an illustration of our own, not one from the book.",
+        "A company has to decide whether to close its smallest warehouse. You've been asked for the numbers. You could send a report with a recommendation. Then the discussion is about whether people like your recommendation.",
+        "Instead, you send one page two days earlier. It has the question in one sentence, the three facts that everyone agrees on, and the two that nobody knows. You ask each person to come with the strongest reason for and the strongest reason against.",
+        "In the meeting, you ask the warehouse manager to speak first, because she'll have to live with the result. Halfway through, you ask everyone to argue for the other side for five minutes. Someone brings up a contract that wasn't in your data at all.",
+        "You didn't decide anything. But it's a better decision because of you, and nobody will spend next month quietly working against it."
+      ],
+      "try": "Before the next decision you're involved in, send round a single clear question, and ask everyone to bring one reason for and one against, with some evidence. In the meeting, let the person most affected speak first. Keep track of how much you talk yourself, and aim for your fair share or less.",
+      "quiz": [
+        {
+          "q": "What happens when a decision is made by a small circle and then announced?",
+          "right": "The debate takes place afterwards, out of sight",
+          "wrong": [
+            "Everyone is relieved",
+            "It's carried out faster"
+          ],
+          "why": "People who weren't asked will still have their say somewhere."
+        },
+        {
+          "q": "How much did Multipliers speak in a typical meeting?",
+          "right": "About 10 percent of the time",
+          "wrong": [
+            "About half of the time",
+            "Not at all"
+          ],
+          "why": "Diminishers took up about three times as much."
+        },
+        {
+          "q": "What should be made clear at the start of a debate?",
+          "right": "The question, and how it will be decided",
+          "wrong": [
+            "Which answer the boss prefers",
+            "Who will be blamed"
+          ],
+          "why": "People argue better when they know what the argument is for."
+        }
+      ],
+      "sources": [
+        "https://resources.rework.com/libraries/leadership/multipliers-vs-diminishers",
+        "https://readingraphics.com/book-summary-multipliers/"
+      ]
+    }
+  ]
+}

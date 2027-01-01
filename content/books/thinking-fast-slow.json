@@ -4,6 +4,7 @@
   "author": "Daniel Kahneman",
   "year": 2011,
   "about": "A Nobel-winning psychologist explains the quick, confident mind that runs most of your life, and the slow one that is supposed to check its work.",
+  "extra": true,
   "lessons": [
     {
       "id": "thinking-fast-slow-1",

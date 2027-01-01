@@ -48,6 +48,7 @@ for (const b of books) {
   c.id(b)
   c.text(b, 'title', 'author', 'about')
   if (!Number.isInteger(b.year)) c.bad('"year" is missing')
+  if ('extra' in b && b.extra !== true) c.bad('"extra" must be true, or left out')
   if (!Array.isArray(b.lessons) || b.lessons.length < 5 || b.lessons.length > 10) {
     c.bad(`has ${b.lessons?.length ?? 0} lessons; it should have 5 to 10`)
   }

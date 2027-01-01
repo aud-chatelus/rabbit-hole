@@ -4,6 +4,7 @@
   "author": "James Clear",
   "year": 2018,
   "about": "Why small changes beat big resolutions, and how to set up your days so the good ones happen almost by themselves.",
+  "extra": true,
   "lessons": [
     {
       "id": "atomic-habits-1",

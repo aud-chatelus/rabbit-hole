@@ -4,6 +4,7 @@
   "author": "Rebecca Skloot",
   "year": 2010,
   "about": "Cells from one woman changed modern medicine. Nobody asked her, and for over twenty years nobody told her family.",
+  "extra": true,
   "lessons": [
     {
       "id": "henrietta-lacks-1",

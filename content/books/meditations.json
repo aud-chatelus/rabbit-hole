@@ -4,6 +4,7 @@
   "author": "Marcus Aurelius",
   "year": 175,
   "about": "The most powerful man in the Roman world kept a notebook to remind himself how to behave. He never meant us to read it.",
+  "extra": true,
   "lessons": [
     {
       "id": "meditations-1",

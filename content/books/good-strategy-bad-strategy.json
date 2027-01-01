@@ -1,0 +1,288 @@
+{
+  "id": "good-strategy-bad-strategy",
+  "title": "Good Strategy Bad Strategy",
+  "author": "Richard Rumelt",
+  "year": 2011,
+  "about": "A strategy professor explains why most strategies are only wishes, and how to write one that faces the real problem.",
+  "lessons": [
+    {
+      "id": "good-strategy-bad-strategy-1",
+      "title": "A goal is not a strategy",
+      "idea": [
+        "\"Our strategy is to grow by twenty percent.\" That's a hope with a number on it. It doesn't say what stands in the way, or what you'll do about it. Richard Rumelt has read a great many strategy papers, and he says this is the mistake he sees most.",
+        "He lists four signs of bad strategy. It's full of fluff, meaning grand words covering a thin idea. It doesn't name the challenge. It mistakes goals for strategy. And its objectives are a jumble, or can't be reached by any means the plan provides.",
+        "Bad strategy isn't an accident. It lets everyone avoid a hard choice. Nobody has to hear that their project won't be funded, and the document still looks splendid."
+      ],
+      "example": [
+        "One case in the book is a graphics company whose chief executive had a plan he called 20/20. Sales would grow by 20 percent a year, and profit would be 20 percent of sales. When Rumelt asked how, he found little behind it except determination. The plan said how much the boss wanted it. It didn't say why customers would suddenly buy more, or what the company would do that it hadn't done before.",
+        "Another is International Harvester, once a giant maker of farm machines and trucks. In 1979 it had a thick plan full of growth forecasts. What the plan didn't dwell on was that the company's factories were inefficient and that its relations with its workers were terrible. Everybody knew. It just wasn't in the document. The company then went through a long strike and huge losses, and had to be broken up.",
+        "The second story is the more useful, because the people who wrote that plan weren't fools. They had data and charts. They left out the one thing that was hard to say.",
+        "So when you read a strategy, look for the obstacle. If the page doesn't mention anything difficult, you aren't reading a strategy. And if you help to write these papers, or supply the numbers in them, you're well placed to ask about it."
+      ],
+      "try": "Find your team's or company's current strategy. Underline every sentence that says what you want, and circle every sentence that says what makes it hard. If there are no circles, write one yourself: \"This is difficult because...\" Share it as a question, not as a criticism.",
+      "quiz": [
+        {
+          "q": "Which of these is a goal rather than a strategy?",
+          "right": "Grow sales by 20 percent",
+          "wrong": [
+            "Win small clinics first, as rivals ignore them",
+            "Close two products to fix the third"
+          ],
+          "why": "It says what you want, and nothing about how or why it's hard."
+        },
+        {
+          "q": "What was missing from International Harvester's plan?",
+          "right": "Its factories' inefficiency and its bad relations with workers",
+          "wrong": [
+            "Any forecasts of growth",
+            "A summary for managers"
+          ],
+          "why": "The obstacle was known, but it stayed out of the document."
+        },
+        {
+          "q": "Why does bad strategy happen so often, according to Rumelt?",
+          "right": "It lets people avoid a hard choice",
+          "wrong": [
+            "Strategy is taught badly at school",
+            "Companies are short of data"
+          ],
+          "why": "A list that pleases everyone hasn't decided anything."
+        }
+      ],
+      "moment": {
+        "year": 1979,
+        "title": "A plan that left out the problem",
+        "text": "International Harvester forecasts growth and says little about its factories and its workers. A strike and huge losses follow."
+      },
+      "sources": [
+        "https://fs.blog/2012/04/a-primer-on-strategy/",
+        "https://www.supersummary.com/good-strategy-bad-strategy/summary/",
+        "https://en.wikipedia.org/wiki/International_Harvester",
+        "https://resources.rework.com/libraries/business-books/good-strategy-bad-strategy"
+      ]
+    },
+    {
+      "id": "good-strategy-bad-strategy-2",
+      "title": "The kernel",
+      "idea": [
+        "Strip a good strategy down, and three things are left. Rumelt calls them the kernel. Without them, the rest is decoration.",
+        "First comes a diagnosis: what's going on here? It picks out of a messy situation the one or two facts that matter most. Second comes a guiding policy: your overall way of dealing with that, which also rules things out. Third come coherent actions, steps that support one another instead of competing.",
+        "Most people jump straight to the third part. But if the diagnosis is wrong, good actions only get you to the wrong place sooner."
+      ],
+      "example": [
+        "The book opens at sea. On 21 October 1805, Admiral Nelson faced a French and Spanish fleet off Cape Trafalgar in Spain. They had 33 large ships and he had 27. The custom was for two fleets to sail in parallel lines and fire at each other. Fought like that, the bigger fleet had the better chance.",
+        "Nelson's diagnosis was that he was outnumbered, but that his crews were better. His captains and gunners had far more practice. In a tidy battle of lines, that advantage would count for less. In a confused fight at close quarters, it would count for a lot.",
+        "So his guiding policy was to break up the enemy's order. The action followed from it. He formed two columns and sailed them straight at the enemy line to cut it into pieces.",
+        "This had a price. As they approached, his leading ships would be under fire and barely able to answer. He judged that the other side's less practised gunners wouldn't hit much in the heavy swell that day. It was a calculated risk, and he was right. Nelson himself was killed, but the British didn't lose a single ship, and the enemy lost a large part of its fleet.",
+        "Look at how short it is. We're fewer but better trained. So make it chaotic. So attack in columns. You could explain it in a minute, and every captain could act on it when he could no longer see the signals.",
+        "The same shape works for small things. Say that requests to your team keep arriving late and unclear. The diagnosis isn't that people are careless. It's that they only hear of the deadline after it has passed. That leads to quite different actions than a stern reminder would."
+      ],
+      "try": "Take a problem that keeps coming back at work. Write three lines. \"What's really going on is...\" \"So our approach will be...\" \"Which means that first we'll...\" Spend most of your time on the first line. Then show it to someone who sees the problem from another side, and ask what you've missed.",
+      "quiz": [
+        {
+          "q": "What are the three parts of the kernel?",
+          "right": "Diagnosis, guiding policy, coherent action",
+          "wrong": [
+            "Vision, mission, values",
+            "Budget, staff, schedule"
+          ],
+          "why": "What's going on, how we'll deal with it, and what we'll do."
+        },
+        {
+          "q": "What was Nelson's diagnosis?",
+          "right": "Fewer ships, but better crews",
+          "wrong": [
+            "More ships, but worse weather",
+            "Equal fleets and poor maps"
+          ],
+          "why": "It pointed to a messy, close fight where skill would count."
+        },
+        {
+          "q": "What does a guiding policy do besides give direction?",
+          "right": "It rules things out",
+          "wrong": [
+            "It sets a deadline",
+            "It names a winner"
+          ],
+          "why": "If it doesn't exclude anything, it isn't guiding you."
+        }
+      ],
+      "moment": {
+        "year": 1805,
+        "title": "Battle of Trafalgar",
+        "text": "Outnumbered 33 to 27, Nelson sails straight at the enemy line to break it up. He wins the battle and loses his life."
+      },
+      "sources": [
+        "https://thinkers50.com/blog/how-nelson-did-it/",
+        "https://en.wikipedia.org/wiki/Battle_of_Trafalgar",
+        "https://fs.blog/2012/04/a-primer-on-strategy/",
+        "https://www.cbsnews.com/news/3-steps-to-a-great-strategy"
+      ]
+    },
+    {
+      "id": "good-strategy-bad-strategy-3",
+      "title": "Choose what to stop",
+      "idea": [
+        "A strategy that only adds things isn't a strategy. Time, money and attention are limited. If you give more to one thing, something else has to get less, and a good plan says what that is.",
+        "This is the part that hurts. Every project has someone who believes in it. That's why organisations tend to keep everything going at half strength, and why doing the obvious can be so surprising when somebody finally dares.",
+        "Rumelt's word for the gain is focus. When your actions all push in the same direction, they strengthen one another. Spread over fifteen directions, the same effort disappears."
+      ],
+      "example": [
+        "In September 1997 Apple was in deep trouble, and its co-founder Steve Jobs had just come back to run it. Many observers expected a dazzling new product, or a sale to a bigger company.",
+        "What he did first was cut. Apple had been making fifteen desktop models, and he reduced them to one. Laptops and handhelds were cut back to a single laptop. He stopped making printers and other accessories altogether. He cut back the software projects, and moved much of the manufacturing to Asia.",
+        "None of this was secret knowledge. Anyone could see that a small company with too many products was losing money. The surprise was that someone did it. The many models had existed because each of them pleased someone.",
+        "In 1998, Rumelt asked Jobs what came next. By every rule of the computer business, Apple could never be more than a small player. What was the long-term plan? Jobs didn't argue. He smiled and said he was going to wait for the next big thing.",
+        "It sounds like a joke, but it was part of the strategy. By making the company small and healthy, he had bought the time to wait for an opening. It came with the iPod, and later the iPhone. A company still feeding fifteen models might not have had the strength to take it.",
+        "Most of us can't close a product line. But everyone looks after something that lives on out of habit: a monthly report, a standing meeting, a chart nobody opens. Each one takes a little from the work that counts."
+      ],
+      "try": "List the regular things you produce: reports, meetings, updates, dashboards. Mark the one you think nobody would miss. Don't argue about it. Tell its readers that you'll pause it for a month unless someone needs it. Put the time you save into your most important project, and say so.",
+      "quiz": [
+        {
+          "q": "What did Steve Jobs do first when he came back to Apple?",
+          "right": "He cut the range of products sharply",
+          "wrong": [
+            "He launched the iPhone",
+            "He bought a rival"
+          ],
+          "why": "Fifteen desktop models became one."
+        },
+        {
+          "q": "Why was it surprising, if it was so obvious?",
+          "right": "Each product pleased someone, so nobody had dared",
+          "wrong": [
+            "The facts had been hidden",
+            "Apple was making record profits"
+          ],
+          "why": "Simple choices can be the hardest to make."
+        },
+        {
+          "q": "What did Jobs say his long-term plan was?",
+          "right": "To wait for the next big thing",
+          "wrong": [
+            "To beat Microsoft within a year",
+            "To go back to making printers"
+          ],
+          "why": "A smaller, healthy company could afford to wait for its chance."
+        }
+      ],
+      "moment": {
+        "year": 1997,
+        "title": "Apple cuts back to survive",
+        "text": "Steve Jobs returns to a company in trouble and reduces fifteen desktop models to one."
+      },
+      "sources": [
+        "https://commoncog.com/case/jobs-second-act-apple/",
+        "https://www.lesswrong.com/posts/4rSWMjW6MDWt28Qtc/review-good-strategy-bad-strategy"
+      ]
+    },
+    {
+      "id": "good-strategy-bad-strategy-4",
+      "title": "A target you can hit from here",
+      "idea": [
+        "Some goals are so far off that no one knows where to begin. \"Become a data-driven company\" is one of them. People nod, go back to their desks and carry on as before.",
+        "Rumelt suggests looking for what he calls a proximate objective. It's a target close enough that the people you have, with what they know now, can actually reach it. It should also open the way to the next one.",
+        "The more uncertain things are, the closer the target should be. A leader's job is to take away some of the uncertainty, so that others have a problem they can solve."
+      ],
+      "example": [
+        "In the 1960s, engineers at a NASA laboratory in California had to design Surveyor, an unmanned craft that would land gently on the Moon. They were stuck on a basic question. What was the surface like?",
+        "Nobody knew. It might be hard rock. It might be covered in sharp boulders. Some feared a deep layer of dust into which a lander would simply sink. You can't design legs for a ground you know nothing about.",
+        "Phyllis Buwalda, who worked on the project, wrote a description of the surface for the engineers to use. She assumed that it was roughly like the desert in the south-west of the United States.",
+        "Did she know that? No. But her reasoning was sound. If the surface turned out to be much worse, no lander would work anyway, so there was no use in designing for that. With her description, an impossible question became an ordinary one. The engineers could build a machine and try it out in a real desert.",
+        "On 2 June 1966 Surveyor 1 landed safely on the Moon and began to send back pictures. The ground was firm enough to hold it.",
+        "She hadn't removed the uncertainty. She had made a reasonable assumption, written it down and let people get to work.",
+        "Data work is full of moments like this. Which customers count as active? How clean is the old system? You can wait months for a perfect answer. Or you can write down your best assumption, where everyone can see it and correct it, and start."
+      ],
+      "try": "Think of a project that's stuck because nobody knows something. Write down a reasonable assumption, label it as an assumption, and say what would prove it wrong. Then name the nearest useful thing the team could finish in two weeks if it were true. Send that around and ask for objections.",
+      "quiz": [
+        {
+          "q": "What's a proximate objective?",
+          "right": "A target close enough to be reached with what you have",
+          "wrong": [
+            "The final goal of the company",
+            "The goal of your nearest rival"
+          ],
+          "why": "It gives people a problem they can solve."
+        },
+        {
+          "q": "What did Phyllis Buwalda give the engineers?",
+          "right": "A working assumption about the Moon's surface",
+          "wrong": [
+            "A sample of Moon dust",
+            "A larger budget"
+          ],
+          "why": "They could stop guessing and begin to build and test."
+        },
+        {
+          "q": "Should targets be nearer or further away when things are uncertain?",
+          "right": "Nearer",
+          "wrong": [
+            "Further",
+            "It makes no difference"
+          ],
+          "why": "You can't plan ten steps through a fog, but you can plan one."
+        }
+      ],
+      "moment": {
+        "year": 1966,
+        "title": "Surveyor 1 lands on the Moon",
+        "text": "An American craft built for an imagined desert lands softly and finds that the surface is firm."
+      },
+      "sources": [
+        "https://www.lesswrong.com/posts/4rSWMjW6MDWt28Qtc/review-good-strategy-bad-strategy",
+        "https://en.wikipedia.org/wiki/Surveyor_program",
+        "https://en.wikipedia.org/wiki/Surveyor_1"
+      ]
+    },
+    {
+      "id": "good-strategy-bad-strategy-5",
+      "title": "Find the weakest link",
+      "idea": [
+        "Some work is like a chain. It's only as strong as its weakest link, so making another link stronger changes nothing. Rumelt calls these chain-link systems.",
+        "A report is one. If the data is wrong, a better chart won't save it. If the data is perfect but arrives a day after the decision, the data doesn't matter either. Each step has to be good enough, or the effort put into the others is lost.",
+        "This explains why sensible improvements so often disappoint. A team improves its own part, sees no change in the result, and concludes that improving doesn't pay. In fact they were working on the wrong link."
+      ],
+      "example": [
+        "Rumelt tells of a manager who took over a machinery company where nearly everything was mediocre. The machines weren't good enough. The sales people couldn't explain them well. Costs were too high. If he improved quality alone, sales people who couldn't describe it would fail to sell it. If he trained the sales people alone, they'd be promoting a poor product.",
+        "So measuring each department separately and rewarding its progress would have led nowhere. For a while, no department could show a gain by its own efforts.",
+        "He handled it by taking the problems in turn. First the whole company worked on quality. When that was better, everyone worked on sales. Then came costs. He accepted that the early stages would show little profit, and he took responsibility for that himself instead of blaming the departments.",
+        "The same idea has a pleasant side. Once a chain is strong all the way along, it's very hard to copy. Rumelt points to the furniture company IKEA. Its flat packs, its own designs, its catalogue and its huge shops with stock on site all depend on one another. A rival that copies only one of them gains little.",
+        "If your work crosses several teams, you may be the only one who sees the whole chain. That's a kind of influence, even if you don't manage a single link.",
+        "It also means being honest about your own part. If your step already scores nine out of ten and the one before it scores four, polishing your step is a pleasant way of avoiding the problem."
+      ],
+      "try": "Draw one process you're part of as a chain of five or six steps, from the first request to the moment somebody uses the result. Give each step a mark from one to ten. Which is lowest? Ask the person who runs that step what would help them, and offer one hour of your own time.",
+      "quiz": [
+        {
+          "q": "What limits a chain-link system?",
+          "right": "Its weakest part",
+          "wrong": [
+            "Its most expensive part",
+            "Its newest part"
+          ],
+          "why": "Improving any other link leaves the result the same."
+        },
+        {
+          "q": "How did the manager fix the machinery company?",
+          "right": "One problem at a time, with everyone working on it",
+          "wrong": [
+            "By rewarding each department separately",
+            "By replacing all the sales staff"
+          ],
+          "why": "Quality first, then sales, then costs."
+        },
+        {
+          "q": "Why is IKEA hard to copy?",
+          "right": "Its parts depend on one another",
+          "wrong": [
+            "Its designs are secret",
+            "It has the lowest wages"
+          ],
+          "why": "Copying one link gains you very little."
+        }
+      ],
+      "sources": [
+        "https://www.lesswrong.com/posts/4rSWMjW6MDWt28Qtc/review-good-strategy-bad-strategy",
+        "https://resources.rework.com/libraries/business-books/good-strategy-bad-strategy"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "id": "measure-what-matters",
+  "title": "Measure What Matters",
+  "author": "John Doerr",
+  "year": 2018,
+  "about": "A venture capitalist passes on the goal-setting method he learned at Intel and took to Google: a few clear objectives, each with results you can check.",
+  "lessons": [
+    {
+      "id": "measure-what-matters-1",
+      "title": "A goal and its proof",
+      "idea": [
+        "Most goals fail a simple test: at the end of the quarter, two sensible people could argue about whether they were met. \"Improve data quality\" is a wish. Nobody can say when it's finished.",
+        "John Doerr's method, called OKRs, splits a goal in two. The objective says what you want, in words that people can care about. The key results say how you'll know you got there, and each one has a number or a clear yes or no.",
+        "The split matters because the two halves do different jobs. A number alone doesn't tell anyone why it's worth the effort. A fine sentence alone lets everyone believe they're doing well. You need the why and the proof side by side."
+      ],
+      "example": [
+        "Doerr didn't invent this. In the 1970s he was a young employee at Intel, where he took an in-house course on setting goals. The idea behind it came from Andy Grove, who was running the company's operations and later became its chief executive.",
+        "Grove was strict on one point. A key result had to be measurable, so that when the deadline came you could look and say whether you'd done it, without a debate. There was no grey area to hide in.",
+        "Doerr moved on to investing in young companies and took the method with him. In 1999 he showed it to the founders of a small search company that had plenty of ideas and little structure. Google adopted OKRs and has used them ever since. Larry Page, one of those founders, wrote the foreword to this book.",
+        "Here's an illustration of our own, not from the book. A data team writes \"Improve our reporting\". Rewritten, the objective becomes \"Managers trust the weekly numbers enough to stop keeping their own spreadsheets\". The key results might be: errors found after publication fall from nine a month to two, and eight of the ten departments close their private versions by June.",
+        "Notice what changed. The second version names who benefits. It can fail. And someone outside the team could check it without asking how the team feels about its work."
+      ],
+      "try": "Take one goal you're working towards now. Write a single sentence for what you want and why it matters, then two results that a stranger could check on a set date. If you can't think of a check, that's your first finding: the goal isn't clear yet.",
+      "quiz": [
+        {
+          "q": "What does a key result do?",
+          "right": "It shows whether the objective was reached",
+          "wrong": [
+            "It explains why the goal matters",
+            "It lists the tasks for the week"
+          ],
+          "why": "The objective is the what and why. The key result is the proof."
+        },
+        {
+          "q": "What did Andy Grove insist on for key results?",
+          "right": "That they could be measured",
+          "wrong": [
+            "That they were set by the chief executive",
+            "That they stayed secret until the end"
+          ],
+          "why": "If you can still argue about it at the deadline, it wasn't a key result."
+        },
+        {
+          "q": "What's the weakness in a goal like \"Improve data quality\"?",
+          "right": "Nobody can say when it has been met",
+          "wrong": [
+            "It is too ambitious",
+            "It involves too many people"
+          ],
+          "why": "A wish can't fail, so it can't really succeed either."
+        }
+      ],
+      "moment": {
+        "year": 1999,
+        "title": "Google adopts OKRs",
+        "text": "John Doerr shows the goal-setting method he learned at Intel to a young company with big ideas and little structure."
+      },
+      "sources": [
+        "https://www.whatmatters.com/faqs/okr-meaning-definition-example",
+        "https://en.wikipedia.org/wiki/Objectives_and_key_results",
+        "https://admiredleadership.com/wp-content/uploads/2022/02/AdmiredLeadership-BookSummary_MeasureWhatMatters.pdf"
+      ]
+    },
+    {
+      "id": "measure-what-matters-2",
+      "title": "Say no so the yes counts",
+      "idea": [
+        "A list of twenty priorities is a way of not choosing. Everyone can find their own project on it, so nobody has to be disappointed, and nothing gets enough attention to be finished.",
+        "Doerr calls the first strength of OKRs focus. A team picks a handful of objectives for the cycle and accepts that other good things will wait. Google's own guidance is three to five objectives, with about three key results each, and many teams do better with fewer.",
+        "The second strength is alignment. In this system goals are public. Anyone can look up what another team is trying to do this quarter. That's useful when you don't manage people, because you can link your work to what others have already promised instead of asking for favours out of the blue."
+      ],
+      "example": [
+        "Doerr's own early lesson came from Intel. Around 1980 the company had a new processor, the 8086, and it was losing sales to rivals, above all to Motorola. Intel's answer was a campaign with the blunt name Operation Crush.",
+        "The campaign had one aim that anyone could repeat. Intel wanted 2,000 \"design wins\" in 1980. A design win meant that another company had chosen an Intel chip for its product.",
+        "One number like that gives every department a question to ask. Engineers, trainers, writers and sales people each worked out what they could do to help a customer say yes. Intel also stopped arguing that its chip was faster. It sold the whole package instead: the support, the tools and the promise of chips to come.",
+        "Intel's own history puts the result at almost 2,500 design wins. Another account, from people who took part, says about 2,300. Either way the target was beaten. One of those wins looked modest at the time: a personal computer that IBM was planning. It became the pattern for most of the world's PCs.",
+        "The clear target didn't make the chip any better. It made hundreds of people pull the same way.",
+        "It also made saying no easier. If a request doesn't help win one of the 2,000, it can wait, and nobody has to take that personally."
+      ],
+      "try": "Write down everything you're supposed to be working on this month. Circle the two items that would matter most if they were truly finished. Then find out one goal another team has made public, and write a sentence on how your two items help it. Use that sentence the next time you need their help.",
+      "quiz": [
+        {
+          "q": "What did Intel count in Operation Crush?",
+          "right": "Customers who chose its chip for a product",
+          "wrong": [
+            "Chips made per day",
+            "Advertisements placed"
+          ],
+          "why": "A \"design win\" meant a customer had built Intel into its plans."
+        },
+        {
+          "q": "Why are public goals useful if you don't manage anyone?",
+          "right": "You can connect your work to what others have promised",
+          "wrong": [
+            "You can report people who fall behind",
+            "You can copy their targets"
+          ],
+          "why": "A shared aim is a better opening than a favour."
+        },
+        {
+          "q": "What does Google's guidance suggest as a number of objectives?",
+          "right": "Three to five",
+          "wrong": [
+            "Ten to fifteen",
+            "One for each employee"
+          ],
+          "why": "More than a few, and effort is spread too thin."
+        }
+      ],
+      "moment": {
+        "year": 1980,
+        "title": "Intel launches Operation Crush",
+        "text": "Losing sales to Motorola, Intel sets one goal: 2,000 products designed around its chip. One of the wins is the IBM PC."
+      },
+      "sources": [
+        "https://www.intel.com/content/www/us/en/history/virtual-vault/articles/the-8086-and-the-ibm-pc.html",
+        "https://computerhistory.org/collections/catalog/102746835",
+        "https://thechipletter.substack.com/p/trillion-dollar-stopgap-the-intel",
+        "https://resources.rework.com/libraries/business-books/measure-what-matters"
+      ]
+    },
+    {
+      "id": "measure-what-matters-3",
+      "title": "Promises and bets",
+      "idea": [
+        "Is it good to hit every goal? It depends on what kind of goal it was. Doerr separates two kinds, and a lot of trouble comes from mixing them up.",
+        "A committed goal is a promise. Payroll goes out on Friday. The report is ready before the board meets. You plan so that you reach it in full, and if you don't, you look into why.",
+        "An aspirational goal is a bet. You set it beyond what you know how to do, because it forces you to think differently. Getting about 70 percent of the way is a good result. If you always reach your bets, they weren't bets.",
+        "So say which kind it is, out loud, at the start. Otherwise people get blamed for missing a bet, and next time they'll aim low to be safe."
+      ],
+      "example": [
+        "When Google launched its Chrome browser in 2008, Sundar Pichai led the product. Chrome was late to a market where nearly everyone already had a browser. His team set a goal of 20 million weekly users by the end of the year, and missed it.",
+        "The usual reaction would be to ask for something more reasonable. They went the other way. For 2009 they aimed at 50 million and ended the year at 38 million. They had missed again, but look at the size of the miss. A \"failed\" 38 million was almost double the goal that had seemed out of reach a year before.",
+        "For 2010 Pichai proposed 100 million. Larry Page thought that was too timid, and they settled on 111 million. To get there, small improvements weren't enough. The team made deals with computer makers, advertised, and brought out versions for Mac and Linux.",
+        "Late in the year they tried something small: a quiet reminder to people who had installed Chrome and stopped using it. Within weeks the total jumped from 87 million to 107 million, and soon after that it reached 111 million.",
+        "The high goal hadn't told them how to do it. It had kept them looking.",
+        "One more thing made this possible. Nobody was punished for the first two years. If missing a brave goal costs you your reputation, you'll only do it once."
+      ],
+      "try": "Sort your current goals into two columns, promises and bets. If everything is a promise, pick one and ask what you'd do if it had to be three times better. If everything is a bet, choose one thing people can rely on. Then tell the person who depends on you which is which.",
+      "quiz": [
+        {
+          "q": "How much of an aspirational goal counts as a good result?",
+          "right": "About 70 percent",
+          "wrong": [
+            "All of it",
+            "About 20 percent"
+          ],
+          "why": "If you always get to 100, you're aiming too low."
+        },
+        {
+          "q": "What did the Chrome team do after missing its first goal?",
+          "right": "It set a higher one",
+          "wrong": [
+            "It lowered the goal",
+            "It stopped measuring users"
+          ],
+          "why": "The next miss, 38 million, was far more than the first goal."
+        },
+        {
+          "q": "What happens when people are blamed for missing a bet?",
+          "right": "They start to aim low",
+          "wrong": [
+            "They work faster",
+            "They set better bets"
+          ],
+          "why": "Safe goals are a sensible answer to unfair blame."
+        }
+      ],
+      "moment": {
+        "year": 2008,
+        "title": "Google launches Chrome",
+        "text": "A latecomer among browsers sets goals it keeps missing, and is at 111 million weekly users two years later."
+      },
+      "sources": [
+        "https://managers.org.uk/insights/news/2018/july/how-does-google-get-things-done",
+        "https://blog.metapulse.com/home/how-okrs-helped-google-chrome-become-the-most-popular-browser-in-the-world",
+        "https://www.whatmatters.com/resources/google-okr-playbook"
+      ]
+    },
+    {
+      "id": "measure-what-matters-4",
+      "title": "You get what you count",
+      "idea": [
+        "Once a number becomes a goal, people will move it. That's the point of having one. It's also the danger, because they'll move that number whether or not it still stands for what you wanted.",
+        "So the choice of measure is a real decision and not a detail for the end of the meeting. A good measure rises only when things truly get better for the people you serve. A poor one can rise while they get worse.",
+        "There's a simple protection, which Andy Grove taught at Intel: pair your measures. Next to the number that counts quantity, put one that watches quality. Speed goes with errors. New customers go with customers who stay."
+      ],
+      "example": [
+        "YouTube gives the hopeful example in this book. For years, a natural way to judge a video site was to count views. But a view is only a click. A misleading title can win a click and leave the viewer annoyed.",
+        "YouTube's team chose to care about watch time instead: how long people stay with a video. Their reasoning was that people who keep watching probably like what they found. They set a very high goal, a billion hours of watching every day, and the whole product was shaped to reach it. They did reach it.",
+        "Now a warning. At the American bank Wells Fargo, success was measured partly by how many products each customer held. Staff were given steep targets. Many opened accounts that customers had never asked for. The number looked wonderful, until it came out in 2016 that it had been partly made up. The bank was fined 185 million dollars at first, and much more later.",
+        "Both firms got what they counted. At the bank, the count could go up with no customer better off.",
+        "And watch time isn't innocent either. A measure of how long people stay can't tell whether they're glad afterwards. You may have an app on your phone that proves it."
+      ],
+      "try": "Take one number your team reports. Ask how someone under pressure could push it up without helping anyone. Write that down. Then choose one partner measure that would expose the trick, and suggest showing the two side by side in the next report.",
+      "quiz": [
+        {
+          "q": "Why did YouTube's team prefer watch time to views?",
+          "right": "A click doesn't show that people liked the video",
+          "wrong": [
+            "Views were too hard to count",
+            "Advertisers demanded it"
+          ],
+          "why": "A misleading title wins the click, but not the next ten minutes."
+        },
+        {
+          "q": "What does it mean to pair measures?",
+          "right": "Putting a quality measure next to a quantity one",
+          "wrong": [
+            "Giving two people the same target",
+            "Measuring everything twice"
+          ],
+          "why": "The partner shows when a number is rising for the wrong reasons."
+        },
+        {
+          "q": "What went wrong at Wells Fargo?",
+          "right": "Staff opened accounts customers hadn't asked for",
+          "wrong": [
+            "The targets were kept secret",
+            "Nobody measured anything"
+          ],
+          "why": "The count went up and customers were worse off."
+        }
+      ],
+      "moment": {
+        "year": 2016,
+        "title": "A sales target becomes a scandal",
+        "text": "Wells Fargo is fined 185 million dollars. Staff under pressure had opened accounts for customers who never asked for them."
+      },
+      "caveat": "The Wells Fargo story and the remark about watch time are our additions, from other sources. They aren't a summary of what Doerr says.",
+      "sources": [
+        "https://resources.rework.com/libraries/business-books/measure-what-matters",
+        "https://admiredleadership.com/wp-content/uploads/2022/02/AdmiredLeadership-BookSummary_MeasureWhatMatters.pdf",
+        "https://en.wikipedia.org/wiki/Wells_Fargo_cross-selling_scandal"
+      ]
+    },
+    {
+      "id": "measure-what-matters-5",
+      "title": "Goals need conversations",
+      "idea": [
+        "Goals written in January and opened again in December don't do anything. Between the two there has to be talk, and the second half of Doerr's book is about that talk.",
+        "He calls it CFR: conversations, feedback and recognition. Conversations are regular and short, about the work and what's in its way. Feedback goes in both directions. Recognition means saying thank you soon, for something specific, and it can come from anyone.",
+        "He also gives a firm warning: don't tie these goals directly to pay. Once a bonus depends on the number, people bargain for an easy number. Then you lose both the ambition and the honest news."
+      ],
+      "example": [
+        "The software company Adobe is his main example. Like many firms, it held a yearly review in which managers scored their staff. The trouble with such reviews is timing. A comment in December about a mistake in March helps nobody.",
+        "In 2012 Adobe dropped the yearly review and replaced it with what it called check-ins. These are ongoing conversations about goals, feedback and growth, without a score. Accounts of the change report that fewer people chose to leave afterwards.",
+        "Another story in the book is about starting badly. Jini Kim founded Nuna, a health data company, and was keen on OKRs. Her first attempt didn't take hold.",
+        "What helped was that she began with herself. She shared her own goals with the team and asked them to grade her. Her conclusion is a comfort to anyone trying to bring in a new habit: you probably won't get it right the first time.",
+        "That matters if you have no authority to make people take part. You can still go first, show your own goals with their honest scores, and ask a colleague how you're doing. People copy what they see far more readily than what they're told.",
+        "You don't need a new meeting for any of this. Two people who already talk every week can spend the first five minutes on the goal instead of on the to-do list."
+      ],
+      "try": "This week, have one ten-minute conversation about a goal, with a colleague rather than a boss. Ask two questions: \"What's getting in your way?\" and \"What could I do differently that would help you?\" Before you leave, thank them for one specific thing they did.",
+      "quiz": [
+        {
+          "q": "What does CFR stand for?",
+          "right": "Conversations, feedback, recognition",
+          "wrong": [
+            "Cost, focus, results",
+            "Check, fix, report"
+          ],
+          "why": "The goals say what. These talks are how it happens."
+        },
+        {
+          "q": "Why does Doerr keep OKRs away from pay?",
+          "right": "People would bargain for easy goals",
+          "wrong": [
+            "Bonuses are too expensive",
+            "Goals should be kept secret"
+          ],
+          "why": "A bonus turns a brave goal into a negotiation."
+        },
+        {
+          "q": "What did Jini Kim do when her first attempt failed?",
+          "right": "She shared her own goals and asked to be graded",
+          "wrong": [
+            "She hired a consultant",
+            "She dropped the idea"
+          ],
+          "why": "Going first is open to anyone, with or without a title."
+        }
+      ],
+      "moment": {
+        "year": 2012,
+        "title": "Adobe drops the yearly review",
+        "text": "Scores once a year give way to regular check-ins about goals, feedback and growth."
+      },
+      "caveat": "The Adobe results come from the company itself. Other things changed in those years too, so the check-ins may not explain all of it.",
+      "sources": [
+        "https://admiredleadership.com/wp-content/uploads/2022/02/AdmiredLeadership-BookSummary_MeasureWhatMatters.pdf",
+        "https://resources.rework.com/libraries/business-books/measure-what-matters",
+        "https://www.supersummary.com/measure-what-matters/summary"
+      ]
+    }
+  ]
+}

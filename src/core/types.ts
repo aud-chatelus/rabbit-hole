@@ -34,6 +34,8 @@ export interface Book {
   author: string
   year: number
   about: string
+  /** Extras join the daily cards only once the other books are read. */
+  extra?: true
   lessons: Lesson[]
 }
 

@@ -128,3 +128,14 @@ test('shuffling keeps every option and the same order each time', () => {
   const first = new Set(Array.from({ length: 40 }, (_, i) => shuffled(options, `q${i}`)[0]))
   assert.equal(first.size, 4)
 })
+
+test('extra books wait until the others are read, even after swapping', () => {
+  const withExtra = { ...content, books: content.books.map((b) => (b.id === 'c' ? b : { ...b, extra: true as const })) }
+  const lessons = (p: Progress) => keys(p).filter((k) => k.startsWith('lesson:'))
+  let p = openDay(withExtra, emptyProgress(), D1)
+  assert.deepEqual(lessons(p), ['lesson:c1', 'lesson:a1'])
+  p = openDay(withExtra, swapCard(withExtra, p, { kind: 'lesson', id: 'c1' }), D2)
+  assert.equal(lessons(p)[0], 'lesson:c1')
+  p = openDay(withExtra, finishAll(p, D2), '2026-01-03')
+  assert.equal(lessons(p)[0], 'lesson:c2')
+})

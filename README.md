@@ -5,6 +5,15 @@ documentary. Then it says you're done. There is no endless scroll, and a missed 
 
 It is free to run. There is no server, no account and no AI at runtime. Everything is plain files.
 
+The ten main books are about setting good goals, measuring, people and culture, and influencing without being the boss:
+
+- **Goals and strategy**: Measure What Matters, Radical Focus, Good Strategy Bad Strategy
+- **Measuring**: How to Measure Anything
+- **People and culture**: The Culture Code, The Fearless Organization, Multipliers
+- **Influence**: Influence Without Authority, Crucial Conversations, Switch
+
+Ten extra books on other subjects join the daily cards once those are read. You can open any of them from the Library before then.
+
 ## Run it
 
 You need [Node.js](https://nodejs.org) 22.18 or newer. In PowerShell, in this folder:
@@ -72,7 +81,8 @@ Everything is in `content/`. Edit, then run `npm.cmd run check`, which names the
 
 **A book**: add a file to `content/books/`. Copy an existing one for the shape. Use 5 to 10 lessons, one idea each, 3 to 5
 minutes. Each lesson has an `idea`, an `example`, something to `try`, three `quiz` questions and its `sources`. A
-`moment` puts it on the timeline, and a `caveat` says where the evidence is weak. To remove a book, delete its file.
+`moment` puts it on the timeline, and a `caveat` says where the evidence is weak. `"extra": true` makes a book
+wait until the main ones are read; leave it out to make it a main book. To remove a book, delete its file.
 
 **A film**: look it up first, using the part of its address after `v=`:
 
@@ -85,7 +95,9 @@ Add an entry to `content/documentaries.json` with those facts, a hook that doesn
 
 **A curiosity**: add an entry to `content/curiosities.json` with a guess, a short story, a moment and sources.
 
-House rules for writing: use your own words, check each claim against a source you link, and never invent an example and credit it to the author. Years before the common era are negative. Don't change an `id` once it's in use, as saved progress points to it.
+House rules for writing: use your own words, check each claim against a source you link, and never invent an example and
+credit it to the author. If an example is yours, say so in the text. Years before the common era are negative. Don't change
+an `id` once it's in use, as saved progress points to it.
 
 ## Where things are
 

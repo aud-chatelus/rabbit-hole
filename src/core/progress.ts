@@ -48,24 +48,24 @@ function exists(content: Content, card: Card): boolean {
   return list.some((x) => x.id === card.id)
 }
 
-/** Each book's next unread lesson, least recently read book first. */
-function nextLessons(content: Content, p: Progress): string[] {
+/** Each book's next unread lesson: extras last, then swapped away last, then least recently read book first. */
+function nextLessons(content: Content, p: Progress, passedAt: (id: string) => number): string[] {
   return content.books
     .filter((b) => !p.booksOff.includes(b.id))
     .flatMap((b) => {
       const next = b.lessons.find((l) => !p.finished[`lesson:${l.id}`])
       if (!next) return []
       const last = b.lessons.map((l) => p.finished[`lesson:${l.id}`] ?? '').reduce((a, x) => (x > a ? x : a), '')
-      return [{ id: next.id, last }]
+      return [{ id: next.id, last, extra: b.extra ? 1 : 0 }]
     })
-    .sort((a, b) => a.last.localeCompare(b.last))
+    .sort((a, b) => a.extra - b.extra || passedAt(a.id) - passedAt(b.id) || a.last.localeCompare(b.last))
     .map((x) => x.id)
 }
 
 /** Unfinished items of a kind, best choice first. */
 function candidates(kind: Kind, content: Content, p: Progress): string[] {
   const order = (id: string) => p.passed.indexOf(`${kind}:${id}`)
-  if (kind === 'lesson') return nextLessons(content, p).sort((a, b) => order(a) - order(b))
+  if (kind === 'lesson') return nextLessons(content, p, order)
   const list = kind === 'film' ? content.films : content.curiosities
   const open = list.map((x) => x.id).filter((id) => !p.finished[`${kind}:${id}`])
   // A film already started comes first, so you return to it instead of collecting beginnings.

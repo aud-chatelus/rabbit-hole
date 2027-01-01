@@ -4,6 +4,7 @@
   "author": "Atul Gawande",
   "year": 2009,
   "about": "A surgeon finds that one of the best ways to help very skilled people is also one of the humblest: a short list.",
+  "extra": true,
   "lessons": [
     {
       "id": "checklist-manifesto-1",

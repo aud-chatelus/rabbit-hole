@@ -1,0 +1,290 @@
+{
+  "id": "fearless-organization",
+  "title": "The Fearless Organization",
+  "author": "Amy Edmondson",
+  "year": 2018,
+  "about": "The Harvard researcher who made \"psychological safety\" famous explains why people stay silent at work, what it costs, and how to change it.",
+  "lessons": [
+    {
+      "id": "fearless-organization-1",
+      "title": "No bad news is bad news",
+      "idea": [
+        "If nobody reports any problems, is everything going well? It may be. Or people have learned that it's wiser to keep quiet. From the outside, the two look exactly the same.",
+        "Amy Edmondson has studied this for about thirty years. She calls the missing ingredient psychological safety: the shared belief that you can ask a question, admit a mistake or disagree, and not be humiliated or punished for it.",
+        "Without it, people do a quick and sensible sum. If I speak, I may look ignorant or difficult, and that happens to me, today. If I stay silent, the harm comes later and to someone else. So silence wins, again and again."
+      ],
+      "example": [
+        "She came across it by accident. In the 1990s she was a student helping with research on mistakes in hospitals. She wanted to know whether better teams made fewer errors with medicines. She measured how well the teams worked together, and compared that with the number of errors recorded.",
+        "The result was back to front. The better teams seemed to make more mistakes. For a young researcher, that was alarming. Could good teamwork be dangerous?",
+        "Then she had another thought. Perhaps the better teams didn't make more mistakes. Perhaps they talked about them more. If a nurse feels safe, she reports that she nearly gave the wrong dose, and everyone learns from it. If she doesn't, nobody ever hears of it, and the record looks beautifully clean.",
+        "Further study showed that she was right. The teams differed in how openly people could speak. A clean record could simply come from a place where people kept quiet.",
+        "Anyone who works with data should keep this story close. A number about problems always measures two things at once: how many problems there are, and how safe it is to mention them. A sudden drop may be good news. It may also be a new manager whom everybody is afraid of.",
+        "So before you celebrate a lower number, go and ask two of the people behind it how easy it is to report something. Their answer belongs in the report, next to the chart."
+      ],
+      "try": "Find a count of problems that you see regularly: errors, complaints, near misses, risks. Ask the person who collects it, \"What would make somebody decide not to report one?\" Then, in the next review, praise one person for a problem they raised early, before you discuss the number.",
+      "quiz": [
+        {
+          "q": "What did Edmondson find at first?",
+          "right": "The better teams seemed to make more errors",
+          "wrong": [
+            "The better teams made no errors",
+            "Teamwork made no difference"
+          ],
+          "why": "It looked as if good teamwork was harmful."
+        },
+        {
+          "q": "What was the explanation?",
+          "right": "Better teams were more willing to report errors",
+          "wrong": [
+            "The records had been lost",
+            "Better teams treated sicker patients"
+          ],
+          "why": "The count showed openness as much as mistakes."
+        },
+        {
+          "q": "Why do people stay silent at work?",
+          "right": "Speaking up carries a risk now, while the harm comes later",
+          "wrong": [
+            "They don't notice problems",
+            "They aren't paid to speak"
+          ],
+          "why": "It's a sensible choice for one person and a bad one for everybody."
+        }
+      ],
+      "moment": {
+        "year": 1996,
+        "title": "The better teams report more mistakes",
+        "text": "Amy Edmondson's hospital study shows that a clean record can be a sign of fear."
+      },
+      "sources": [
+        "https://www.aamc.org/news/amy-edmondson-psychological-safety-critically-important-medicine",
+        "https://en.wikipedia.org/wiki/Psychological_safety",
+        "https://en.wikipedia.org/wiki/Amy_Edmondson"
+      ]
+    },
+    {
+      "id": "fearless-organization-2",
+      "title": "Say why voices are needed",
+      "idea": [
+        "You can't make people speak by telling them that your door is always open. They need a reason to believe that speaking is part of the job. Edmondson calls this first step setting the stage, and the most important skill in it is framing the work.",
+        "To frame the work is to say what kind of task this is. Is it routine, where small slips must be caught? Is it new, so that we'll get things wrong before we get them right? Do we depend on one another, so that what you know may be what I'm missing?",
+        "If you don't say it, people bring their own frame. It's usually the one from school: don't make mistakes, and don't ask stupid questions."
+      ],
+      "example": [
+        "In 2007 Cynthia Carroll became the head of Anglo American, one of the world's largest mining companies. She was the first woman in the job, and the first who didn't come from South Africa. In the five years before she came, nearly 200 workers had died in the company's mines.",
+        "Carroll wouldn't accept that deaths were a sad but normal part of mining. She said that the goal was zero. When some of the old guard didn't take her seriously, she shut down one of the most dangerous mines, and said that it wouldn't open again until the workers had been asked how to make it safer.",
+        "That was easier said than done. The miners had no reason to believe that their opinion was wanted, and plenty of reasons to be careful. So the company used a South African form of village meeting, called a lekgotla, where everybody can speak.",
+        "They also changed the question. Instead of asking what was unsafe, which can sound like a request to accuse someone, they asked what it would take to create a workplace of care and respect. From there, people began to talk about what had to change. Workers and managers signed a contract together.",
+        "Two things can be copied here at any level. Say plainly why you need to hear from people. Then ask a question that they can answer without putting anyone in danger."
+      ],
+      "try": "At the start of your next project or meeting, add one sentence of framing: \"We haven't done this before, so we'll get some of it wrong, and I need to hear it early.\" Say what could go unnoticed if people keep quiet. Then ask one question that doesn't require anyone to blame a colleague.",
+      "quiz": [
+        {
+          "q": "What does it mean to frame the work?",
+          "right": "To say what kind of task it is and why voices matter",
+          "wrong": [
+            "To set a strict deadline",
+            "To describe each person's role"
+          ],
+          "why": "It gives people a reason to speak that isn't about courage."
+        },
+        {
+          "q": "How did Cynthia Carroll show that she was serious?",
+          "right": "She closed a dangerous mine",
+          "wrong": [
+            "She gave a speech",
+            "She offered a bonus for ideas"
+          ],
+          "why": "It would only open again once the workers had been heard."
+        },
+        {
+          "q": "Why did the company change its question to the miners?",
+          "right": "Asking about care and respect was safer to answer",
+          "wrong": [
+            "The first question was too long",
+            "The law demanded it"
+          ],
+          "why": "People could speak without accusing anyone."
+        }
+      ],
+      "moment": {
+        "year": 2007,
+        "title": "A mining chief shuts the mine",
+        "text": "Cynthia Carroll closes one of Anglo American's most dangerous mines until its workers have said how to make it safer."
+      },
+      "sources": [
+        "https://www.strategy-business.com/article/How-Fearless-Organizations-Succeed",
+        "https://cme.bu.edu/sites/default/files/course/2023-10/Edmondson%20BMC%202023.pdf",
+        "https://en.wikipedia.org/wiki/Cynthia_Carroll"
+      ]
+    },
+    {
+      "id": "fearless-organization-3",
+      "title": "Ask, and mean it",
+      "idea": [
+        "The second step is to invite people in. An open door is passive. An invitation is a question to a particular person, followed by silence, so that they can answer.",
+        "Edmondson adds something that leaders often find hard: admitting that you don't know everything. She calls it situational humility. It isn't modesty for show. In a complicated situation, nobody has the whole picture, and saying so is simply accurate.",
+        "A good question is open and real. \"Everyone happy with this?\" isn't a question. It's a request for silence. \"What might we be missing?\" can only be answered with something."
+      ],
+      "example": [
+        "In 1999 Julie Morath became chief operating officer of a children's hospital in Minneapolis. She had set herself a goal that sounded impossible: no child should be harmed by a mistake in their care.",
+        "She knew that the staff wouldn't simply start to talk about mistakes. In most hospitals, a mistake meant that somebody would be blamed. So she began by explaining how complicated hospital care is, and how easily things go wrong in such a system even when good people are doing their best.",
+        "Then she went to listen, and held as many as 18 group talks with staff across the hospital. She also brought in a new rule she called blameless reporting. People could report what went wrong, in confidence, without being punished for having told.",
+        "When something serious did happen, a small group from different professions met to work out what had led to it. They didn't look for a culprit. They looked for the chain of causes, so that it could be broken.",
+        "There's a lesson here about order. She didn't begin with a reporting form. She began with a reason, then with questions, and then with a system that kept the promise. Many organisations start with the form and wonder why it stays empty.",
+        "If you build forms, surveys or dashboards for a living, remember that. People answer when they think that somebody wants to know, and when nothing bad happened to the last person who did.",
+        "That last point is the one people check. Before they tell you anything serious, they'll often try you out with something small."
+      ],
+      "try": "Replace one weak question this week. Instead of \"Any questions?\" or \"All good?\", ask \"What's the part of this you're least sure about?\" Ask one person by name, and wait for a full ten seconds. If they tell you something uncomfortable, write it down in front of them and say what you'll do next.",
+      "quiz": [
+        {
+          "q": "What's wrong with \"Everyone happy with this?\"",
+          "right": "It invites silence rather than an answer",
+          "wrong": [
+            "It is too long",
+            "It should be asked in writing"
+          ],
+          "why": "A real question can't be answered with a nod."
+        },
+        {
+          "q": "What is situational humility?",
+          "right": "Admitting that nobody has the whole picture",
+          "wrong": [
+            "Speaking softly to senior people",
+            "Hiding your own experience"
+          ],
+          "why": "In a complicated situation it's simply the truth."
+        },
+        {
+          "q": "What did blameless reporting promise?",
+          "right": "Nobody would be punished for reporting a mistake",
+          "wrong": [
+            "Nobody would ever be responsible for anything",
+            "Reports would be thrown away"
+          ],
+          "why": "It made telling the truth safer than hiding it."
+        }
+      ],
+      "moment": {
+        "year": 1999,
+        "title": "Blameless reporting at a children's hospital",
+        "text": "In Minneapolis, Julie Morath lets staff report mistakes in confidence, so that the hospital can learn from them."
+      },
+      "sources": [
+        "https://www.clinician.com/articles/86796-mn-hospital-creates-a-culture-of-full-disclosure",
+        "https://jhf.org/news/julie-morath-breaks-glass-ceilings-while-advancing-patient-safety-and-healthcare-quality",
+        "https://cme.bu.edu/sites/default/files/course/2023-10/Edmondson%20BMC%202023.pdf",
+        "https://www.strategy-business.com/article/How-Fearless-Organizations-Succeed"
+      ]
+    },
+    {
+      "id": "fearless-organization-4",
+      "title": "The next ten seconds",
+      "idea": [
+        "Somebody has just told you something you didn't want to hear. What you do in the next ten seconds decides whether anyone will ever do it again. People forget your speech about openness. They remember your face.",
+        "This is Edmondson's third step, and she divides it into three parts. Show appreciation, because speaking took courage. Take the shame out of failure by looking forward: what can we do now, and how can I help? And when somebody has knowingly broken an important rule, act on it, because safety doesn't mean that anything goes.",
+        "Thanking someone doesn't mean agreeing with them. You can say, \"Thank you for telling me. I see it differently, but I'm glad that I know.\""
+      ],
+      "example": [
+        "What happens when the response is wrong for years? In September 2015 it came out that Volkswagen had built cheating software into its diesel cars. When a car was being tested, the software cut the exhaust fumes to the legal level. On the road, the cars gave off up to 40 times more of one harmful gas. About 11 million cars had it.",
+        "Edmondson uses this scandal as an example of what silence can cost. The company wanted diesel cars that met America's strict rules, and its engineers couldn't get there honestly with what they'd been given. In an organisation where you could say so, that would have been a disappointing meeting. In one where nobody dared, it became a fraud.",
+        "It's tempting to blame only the people who wrote the code. But ask what they thought would happen to whoever walked in and said, \"We can't do it.\"",
+        "Now think small. A colleague tells you that the figure you sent to the management team yesterday is wrong. You feel the heat in your face. You could say, \"Why didn't you notice that earlier?\" Or you could say, \"Thank you. That's important. Let's fix it, and tell them today.\"",
+        "Both answers deal with the error. Only the second one brings you the next one in time.",
+        "And if you get it wrong, go back. \"I was short with you yesterday, and you were right to tell me.\" That repairs more than you'd think."
+      ],
+      "try": "Prepare your sentence now, while you're calm. Write down what you'll say the next time someone brings bad news. Begin with thanks, and end with a question about what to do next. Practise it aloud once. Then use it at the first chance, even for something tiny.",
+      "quiz": [
+        {
+          "q": "What are the three parts of a productive response?",
+          "right": "Appreciation, looking forward, and acting on clear violations",
+          "wrong": [
+            "Apology, punishment, and a report",
+            "Silence, reflection, and a decision"
+          ],
+          "why": "Safety includes consequences for knowingly breaking rules."
+        },
+        {
+          "q": "What does Edmondson see behind the Volkswagen scandal?",
+          "right": "Engineers who didn't dare to say the goal couldn't be met",
+          "wrong": [
+            "A lack of engineers",
+            "A mistake in the tests"
+          ],
+          "why": "A goal and fear together made cheating look like the way out."
+        },
+        {
+          "q": "Does thanking somebody for bad news mean that you agree?",
+          "right": "No, it means you're glad to know",
+          "wrong": [
+            "Yes, always",
+            "Only if they're senior to you"
+          ],
+          "why": "You can disagree and still make it easy to tell you next time."
+        }
+      ],
+      "moment": {
+        "year": 2015,
+        "title": "The Volkswagen diesel scandal",
+        "text": "About 11 million cars turn out to contain software that cheats in exhaust tests."
+      },
+      "sources": [
+        "https://www.strategy-business.com/article/How-Fearless-Organizations-Succeed",
+        "https://en.wikipedia.org/wiki/Volkswagen_emissions_scandal"
+      ]
+    },
+    {
+      "id": "fearless-organization-5",
+      "title": "Safe isn't soft",
+      "idea": [
+        "Many people hear \"psychological safety\" and picture a cosy place where everyone is nice and nobody is ever told that their work isn't good enough. Edmondson has spent years correcting this. It isn't about being comfortable. It's about being able to be honest.",
+        "She treats safety and high standards as two separate things, and asks what happens when you combine them. Low on both, people don't care. High safety with low standards is a pleasant place where little happens. High standards without safety make people anxious, and they hide their problems. Only where both are high do people learn and do their best work.",
+        "So the answer to weak results isn't less safety. It's to keep the safety and raise the standard."
+      ],
+      "example": [
+        "Google provided the best-known support for her idea. For about two years, its researchers studied some 180 of the company's own teams. They wanted to find out what the best ones had in common. They expected the right mix of people: enough brilliant engineers, or friends, or a strong leader.",
+        "They couldn't find a pattern in who was on the team. What mattered more was how the members treated each other. Of everything that they looked at, psychological safety came out as the most important. Could people take a risk in front of the others without feeling foolish?",
+        "Next came being able to rely on one another, and having clear roles and goals. In other words, high standards were on the list as well.",
+        "You can hear the combination in the way somebody gives feedback. \"This is fine\" is safe and low. \"This isn't good enough\" is high and unsafe. Try, \"I think this can be much better, and I'd like to help you get there. Here's the part that doesn't convince me yet.\"",
+        "That last version asks more of you. You have to have read the work, know what good looks like, and care enough to say so. It's also the one people thank you for a year later."
+      ],
+      "try": "Draw a cross, with safety going up and standards going right. Mark where you think your team is today. Ask one colleague to mark it too, without seeing yours. Then choose one small change for the weaker side: a clearer standard for what good work looks like, or an easier way to say that something is wrong.",
+      "quiz": [
+        {
+          "q": "What happens with high standards and little safety?",
+          "right": "People become anxious and hide problems",
+          "wrong": [
+            "People relax",
+            "People learn fastest"
+          ],
+          "why": "They still know about the problems, but you don't."
+        },
+        {
+          "q": "What did Google's researchers find matters most?",
+          "right": "How team members treat each other",
+          "wrong": [
+            "How many experts are on the team",
+            "Whether they're friends outside work"
+          ],
+          "why": "Who was on the team explained much less than they'd expected."
+        },
+        {
+          "q": "Which of these combines safety with a high standard?",
+          "right": "\"This can be much better, and I'd like to help\"",
+          "wrong": [
+            "\"This is fine\"",
+            "\"This isn't good enough\""
+          ],
+          "why": "It's honest about the work and on the side of the person."
+        }
+      ],
+      "caveat": "Google studied its own teams and published its findings as guidance, not as a full scientific paper. Many other studies link safety and learning, but a link doesn't prove which one causes the other.",
+      "sources": [
+        "https://www.strategy-business.com/article/How-Fearless-Organizations-Succeed",
+        "https://rework.withgoogle.com/en/guides/understanding-team-effectiveness",
+        "https://cme.bu.edu/sites/default/files/course/2023-10/Edmondson%20BMC%202023.pdf",
+        "https://en.wikipedia.org/wiki/Psychological_safety"
+      ]
+    }
+  ]
+}

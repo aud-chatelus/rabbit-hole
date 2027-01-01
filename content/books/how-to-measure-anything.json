@@ -1,0 +1,268 @@
+{
+  "id": "how-to-measure-anything",
+  "title": "How to Measure Anything",
+  "author": "Douglas Hubbard",
+  "year": 2007,
+  "about": "A consultant who measures things that \"can't be measured\" shows that a little evidence, aimed at the right question, goes a long way.",
+  "lessons": [
+    {
+      "id": "how-to-measure-anything-1",
+      "title": "What do you mean, and why do you care?",
+      "idea": [
+        "\"You can't measure that.\" People say it about culture, quality, trust, security and risk. Douglas Hubbard disagrees, and his reply isn't clever mathematics. It's two questions. What do you mean by that word? And why do you care?",
+        "If something matters, then having more or less of it must make some difference that you can notice. Find that difference and you've found something to count. If nobody can say what would be different, the trouble isn't the measuring. It's that you haven't agreed what you're talking about.",
+        "He also gives the word a more relaxed meaning. To measure isn't to get an exact number. It's to know more than you did before, enough to make a better decision."
+      ],
+      "example": [
+        "The American department that looks after military veterans once asked him for help. It was considering seven projects to improve computer security, and it wanted to know which were worth the money. But how do you measure security?",
+        "Hubbard asked what they meant by it. At first the answers were vague. So he kept asking: what would you see if it got better? Fewer break-ins to the systems, they said. Fewer virus attacks. Fewer cases of somebody getting into data they had no right to see.",
+        "And why does that matter? Because a virus attack stops thousands of people from working for a while. Because fraud costs money. Because there can be legal claims.",
+        "By now the thing that couldn't be measured had turned into a short list of events. Each could be counted, and each had a cost that could be estimated. How many virus attacks are there in a year? How many people does each one affect, and for how long? These are ordinary questions, and the experts in the room already knew something about the answers.",
+        "Nothing had been measured yet. But the hard part was done, and it was done by talking.",
+        "This works just as well for softer things. If someone says that morale is low, you can ask what they've seen. People leaving? Fewer ideas in meetings? Colleagues who no longer help each other? The answer is where you start to look. It also shows that you took the worry seriously."
+      ],
+      "try": "Choose a word your organisation uses a lot and never measures, such as trust, quality or engagement. Ask a colleague: \"If we had twice as much of it, what would we see?\" Keep asking until they name something you could count or watch. Write down the best answer, along with the decision it would help you make.",
+      "quiz": [
+        {
+          "q": "What does Hubbard ask when someone says a thing can't be measured?",
+          "right": "What do you mean by it, and why do you care?",
+          "wrong": [
+            "How much would an exact answer cost?",
+            "Who measured it last time?"
+          ],
+          "why": "The answers usually name something you can see."
+        },
+        {
+          "q": "What is a measurement, in his sense?",
+          "right": "Something that leaves you less uncertain than before",
+          "wrong": [
+            "An exact figure",
+            "A number everyone agrees on"
+          ],
+          "why": "It only needs to be good enough to improve the decision."
+        },
+        {
+          "q": "What did \"security\" turn into at the veterans' department?",
+          "right": "A list of events such as virus attacks, each with a cost",
+          "wrong": [
+            "A score from one to ten",
+            "A new software package"
+          ],
+          "why": "Once it was a list of events, it could be counted."
+        }
+      ],
+      "sources": [
+        "https://www.lesswrong.com/posts/ybYBCK9D7MZCcdArB",
+        "https://teamcraft.substack.com/p/how-to-measure-anything"
+      ]
+    },
+    {
+      "id": "how-to-measure-anything-2",
+      "title": "Ask five people",
+      "idea": [
+        "We tend to think that a small sample is worthless. Without hundreds of answers, why bother? Hubbard shows that when you know almost nothing, the first few answers teach you the most.",
+        "His favourite example is the rule of five. Pick any five people at random from a large group and ask each of them for a number. There's a 93.75 percent chance that the middle value of the whole group lies between your lowest answer and your highest.",
+        "The middle value, or median, is the point where half of the group is above and half is below. The size of the group doesn't matter. It can be a hundred people or a million."
+      ],
+      "example": [
+        "It sounds too good to be true, so let's check it. Pick one person at random. Since the median cuts the group in half, the chance that this person is above it is one in two, like a coin landing heads.",
+        "When would your five answers miss the median? Only if all five were above it, or all five below. That's like throwing a coin five times and getting five heads, or five tails. The chance of five heads is 1 in 32, and the chance of five tails is the same. Together that's 2 in 32, a little over 6 percent. In all the other cases, the median lies between your lowest and your highest answer.",
+        "Hubbard's company gives this example. You run a business with 10,000 employees, and you wonder how much time they spend each day on some activity. You ask five people picked at random. The lowest answer is 30 minutes and the highest is 80. You can now be about 94 percent sure that the median for all 10,000 is somewhere between 30 and 80 minutes.",
+        "That's a wide range. But suppose somebody has claimed that it's only ten minutes a day, and that fixing it isn't worth the trouble. With five short conversations, you have good reason to doubt that.",
+        "The words \"at random\" carry all the weight here. Five colleagues who sit near you aren't a random sample. Nor are the five who answered your email first. Use a list and let chance decide, even if the person it picks is less convenient to ask."
+      ],
+      "try": "Pick a question that people at work argue about without any facts, such as how long a task takes. Take a full list of the people who do it, and choose five with a random number generator. Ask them today. Report only the lowest and highest answers, and explain what the range means.",
+      "quiz": [
+        {
+          "q": "What does the rule of five tell you?",
+          "right": "The middle value of the group very likely lies within your five answers",
+          "wrong": [
+            "The average of five is exact",
+            "Five people are enough for any decision"
+          ],
+          "why": "The chance is 93.75 percent, if the five are picked at random."
+        },
+        {
+          "q": "When does the rule fail to catch the median?",
+          "right": "When all five are on the same side of it",
+          "wrong": [
+            "When the group is large",
+            "When two answers are equal"
+          ],
+          "why": "It's like throwing five heads, or five tails, in a row."
+        },
+        {
+          "q": "Which five people should you ask?",
+          "right": "Five chosen by chance from the whole list",
+          "wrong": [
+            "The five who sit nearest",
+            "The five with the most experience"
+          ],
+          "why": "Without chance, the sum behind the rule no longer holds."
+        }
+      ],
+      "caveat": "The rule says nothing about the average, which a few extreme values can pull far away. And if people misjudge their own time, five honest answers can all be wrong in the same direction.",
+      "sources": [
+        "https://hubbardresearch.com/two-ways-you-can-use-small-sample-sizes-to-measure-anything/",
+        "https://teamcraft.substack.com/p/how-to-measure-anything"
+      ]
+    },
+    {
+      "id": "how-to-measure-anything-3",
+      "title": "You're measuring the wrong thing",
+      "idea": [
+        "Before you measure anything, ask which decision it will change. If you'd do the same whatever the number says, it isn't worth a minute of your time.",
+        "Hubbard turned this into a calculation. For each uncertain thing in a decision, he works out what it would be worth to know more. Most come out at zero. Usually one or two matter a great deal.",
+        "Then he noticed something odd. The things that organisations spent most effort on measuring were often the ones worth the least, and the ones that mattered had never been measured at all. He calls this the measurement inversion."
+      ],
+      "example": [
+        "He first saw it in the 1990s while studying about twenty large computer investments. Each case had 40 to 80 uncertain numbers in it. The clients had usually looked hard at what the project would cost. They'd spent far less time on whether anyone would use the thing, and that was often what decided whether it paid off.",
+        "Why does it happen? We measure what we know how to measure. Costs leave invoices behind. Benefits are blurry, so they get a hopeful guess and a footnote.",
+        "His sharpest example is a large British insurance company. It had a careful method for predicting how much work a software project would take. Three or four people did nothing else. They had records from more than 300 projects.",
+        "Hubbard compared their predictions with the first rough guess that each project manager had made. The careful method did change the number. But on average it came no closer to the truth. All that work, done well and in good faith, had added nothing.",
+        "Imagine being the one to say that out loud. Those people weren't foolish, and nobody had ever asked whether their work made a difference. That's why it's kinder to ask at the start. \"What will we do differently, depending on the answer?\" It takes half a minute, and it can save a colleague months of work."
+      ],
+      "try": "Look at the last three requests for data that you received or made. For each, write down the decision it was meant to help, and what would have been done with a high or a low answer. If you can't say, ask. The next time a request comes in, put that question first.",
+      "quiz": [
+        {
+          "q": "When is a measurement worth nothing?",
+          "right": "When no answer would change what you do",
+          "wrong": [
+            "When it isn't exact",
+            "When it's done by one person"
+          ],
+          "why": "The value lies in the better decision, not in the number."
+        },
+        {
+          "q": "What is the measurement inversion?",
+          "right": "The things measured most are often the ones that matter least",
+          "wrong": [
+            "Numbers go down when you measure them",
+            "Small samples beat large ones"
+          ],
+          "why": "We measure what's easy, and the important unknowns get a guess."
+        },
+        {
+          "q": "What did Hubbard find at the insurance company?",
+          "right": "The careful method was no closer to the truth than the first guess",
+          "wrong": [
+            "The managers had cheated",
+            "The method was accurate but too slow"
+          ],
+          "why": "Hundreds of projects, and the extra work didn't reduce the uncertainty."
+        }
+      ],
+      "caveat": "The inversion comes from Hubbard's own consulting work. It fits what many people see, but it isn't a law that holds in every organisation.",
+      "sources": [
+        "https://www.lesswrong.com/posts/ybYBCK9D7MZCcdArB"
+      ]
+    },
+    {
+      "id": "how-to-measure-anything-4",
+      "title": "Say how sure you are",
+      "idea": [
+        "\"It'll take six weeks.\" Is that a promise, a guess or a hope? A single number hides the most useful part of what you know, which is how unsure you are.",
+        "Hubbard asks people for a range instead: two numbers, chosen so that they're 90 percent sure the truth lies between them. Six weeks may turn into \"somewhere between four and fourteen\". That's less tidy, and far more honest. Anyone planning around it knows what to expect.",
+        "There's a catch. Most of us are bad at this at first. Our ranges are too narrow, because we feel surer than we should."
+      ],
+      "example": [
+        "In studies he describes, people were asked for ranges they were 90 percent sure of. The truth fell inside only about half the time. If you say 90 and you're right 50 times out of 100, your confidence is telling people something false.",
+        "The good news is that it can be learned. Hubbard trains people with lots of quick questions where the answer is known. When did Newton publish his law of gravity? Give a range, look at the answer, and do it again. After seeing your own results a few dozen times, you begin to widen your ranges to match what you really know.",
+        "He also has a trick that works straight away. Imagine you can win 1,000 dollars in one of two ways. Either you win if the truth is inside your range. Or you draw a ball from a bag in which nine balls out of ten win.",
+        "Which would you choose? If you'd rather have the bag, you aren't really 90 percent sure, and your range is too narrow. Widen it until you don't mind which you get. Even though no money changes hands, the question makes people more honest with themselves.",
+        "Try it in a meeting, kindly. When someone gives you a date, ask, \"What would surprise you as early, and what would surprise you as late?\" They no longer have to defend a number. They can tell you what they're worried about, and that's often the thing you needed to hear."
+      ],
+      "try": "Write down five things you'll know by the end of next week, such as how many requests will arrive or when a file will be ready. Give each a low and a high number that you're 90 percent sure of. Use the bag test. Next Friday, count how many were right. Fewer than four means you're too sure of yourself.",
+      "quiz": [
+        {
+          "q": "What does a 90 percent range mean?",
+          "right": "You expect the truth to be inside it nine times out of ten",
+          "wrong": [
+            "It covers 90 percent of the work",
+            "Ninety percent of people agree with it"
+          ],
+          "why": "If you're right much less often, your ranges are too narrow."
+        },
+        {
+          "q": "What do most people get wrong at first?",
+          "right": "Their ranges are too narrow",
+          "wrong": [
+            "Their ranges are too wide",
+            "They refuse to guess"
+          ],
+          "why": "We tend to feel surer than we have any right to."
+        },
+        {
+          "q": "In the bet, you'd rather draw from the bag. What should you do?",
+          "right": "Widen your range",
+          "wrong": [
+            "Narrow your range",
+            "Give a single number"
+          ],
+          "why": "Preferring the bag shows you don't trust your range at 90 percent."
+        }
+      ],
+      "sources": [
+        "https://www.lesswrong.com/posts/ybYBCK9D7MZCcdArB",
+        "https://en.wikipedia.org/wiki/Calibrated_probability_assessment"
+      ]
+    },
+    {
+      "id": "how-to-measure-anything-5",
+      "title": "Small, cheap and clever",
+      "idea": [
+        "When people picture a measurement, they often picture a project: a survey, a system, a budget. Hubbard collects examples of the opposite. Some of the best measurements in history cost almost nothing. They came from someone who thought hard about what they could already see.",
+        "Before you build anything, he suggests asking a few questions. Does the thing leave a trail? Can you watch a small part of it? Could you set up a simple test? Has somebody measured it already?"
+      ],
+      "example": [
+        "His first hero is Eratosthenes, a librarian in Alexandria more than 2,200 years ago. He knew that at midday on the longest day of the year, the Sun shone straight down into a well in Syene, far to the south. In Alexandria, at the same hour, things still cast a shadow.",
+        "The angle of that shadow was about a fiftieth of a full circle. So the distance between the two towns had to be about a fiftieth of the way around the Earth. With a shadow and a known distance, he had estimated the size of the whole planet.",
+        "The second is Emily Rosa, who was nine. Some nurses in America practised \"therapeutic touch\", and said they could feel a person's energy field with their hands. Emily wanted to know whether that was so. She used a cardboard screen with holes for the nurse's hands. Out of sight, she held her own hand above one of them, chosen by chance, and asked which one it was.",
+        "If they could feel it, they'd be right nearly every time. By guessing, they'd be right about half the time. In ten tries each, they got an average of 4.4. The test was published in a leading medical journal in 1998, when she was eleven.",
+        "Neither of them measured everything. They found one thing that would look different if the claim was true. That's a question you can ask about a new process, a training course or a tool: if it worked, what would be different by Friday?"
+      ],
+      "try": "Pick a claim that people at work believe but nobody has tested. Ask what you'd see if it were true, and what you'd see if it weren't. Then design a check that takes under an hour and costs nothing. Look for a trail that already exists, such as dates, emails or a log.",
+      "quiz": [
+        {
+          "q": "What did Eratosthenes use to estimate the size of the Earth?",
+          "right": "A shadow and the distance between two towns",
+          "wrong": [
+            "A voyage around the world",
+            "The position of the Moon"
+          ],
+          "why": "The angle told him what share of the circle lay between the towns."
+        },
+        {
+          "q": "What made Emily Rosa's test so strong?",
+          "right": "Real skill and guessing would give clearly different results",
+          "wrong": [
+            "It used expensive equipment",
+            "It lasted several years"
+          ],
+          "why": "Guessing gets half right, and that's about what she found."
+        },
+        {
+          "q": "What's the first thing to look for before building a measuring system?",
+          "right": "A trail the thing already leaves",
+          "wrong": [
+            "A bigger budget",
+            "A volunteer to fill in forms"
+          ],
+          "why": "The evidence often exists already."
+        }
+      ],
+      "moment": {
+        "year": -240,
+        "when": "about 240 BCE",
+        "title": "The Earth is measured with a shadow",
+        "text": "Eratosthenes compares the midday Sun in two Egyptian towns and works out the distance around the world."
+      },
+      "caveat": "The stories about Eratosthenes come from later writers, and we can't be sure how long his unit of distance was. Emily Rosa's study was criticised by people who practise therapeutic touch, but the basic result has held up.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Eratosthenes",
+        "https://en.wikipedia.org/wiki/Emily_Rosa",
+        "https://www.lesswrong.com/posts/ybYBCK9D7MZCcdArB"
+      ]
+    }
+  ]
+}

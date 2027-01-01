@@ -1,0 +1,286 @@
+{
+  "id": "culture-code",
+  "title": "The Culture Code",
+  "author": "Daniel Coyle",
+  "year": 2018,
+  "about": "A journalist visits some of the world's best teams to find out what they do differently. It comes down to small signals, repeated often.",
+  "lessons": [
+    {
+      "id": "culture-code-1",
+      "title": "Stop guarding your place",
+      "idea": [
+        "Put capable people in a room and you don't automatically get a capable group. Daniel Coyle set out to learn why some groups become more than the sum of their members. One answer is that they waste less effort on a silent question: where do I stand here?",
+        "Psychologists call this status management. Who's in charge? May I criticise that idea? Will I look stupid? While part of your mind is busy with this, it can't be busy with the problem.",
+        "Groups that work well seem to get past it quickly. People stand close together, talk in short bursts, try something, notice a mistake and help each other. It may look untidy, but it gets somewhere."
+      ],
+      "example": [
+        "The book begins with a contest. The designer Peter Skillman gave groups of four people some dry spaghetti, tape, string and one marshmallow. They had to build the tallest tower they could, with the marshmallow on top.",
+        "The business students began sensibly. They looked at the materials, discussed a strategy and divided up the roles. They were polite. Underneath, they were working out who should lead and how far they could disagree.",
+        "The other groups were children from kindergarten. They didn't discuss strategy or hand out roles. They took the things out of one another's hands, tried this, tried that, and stood shoulder to shoulder. On average, the children built taller towers than the business students. They beat groups of lawyers and chief executives too.",
+        "Tom Wujec, who has run the same exercise with many groups, adds another reason. The adults plan one perfect tower and put the marshmallow on at the last minute. Then it turns out to be heavier than they thought, and the tower falls. The children put it on early and often, so they find out in time.",
+        "Both reasons fit together. If you aren't worried about looking foolish, you'll show a shaky first version. And if you show a shaky first version, others can help.",
+        "You may not run the meeting, but you can change what it feels like. Somebody has to be the first to say, \"This is rough, and I'm not sure about it.\""
+      ],
+      "try": "In your next group discussion, share something unfinished in the first ten minutes: a sketch, a half-made chart, a question you can't answer. Say that it's rough. Then ask, \"What would you try?\" Notice whether others start to offer unfinished things too.",
+      "quiz": [
+        {
+          "q": "What slowed down the business students?",
+          "right": "Working out who was in charge and what they could say",
+          "wrong": [
+            "A lack of materials",
+            "Too little intelligence"
+          ],
+          "why": "Part of their attention went to the group instead of the tower."
+        },
+        {
+          "q": "What does Tom Wujec point out about the children?",
+          "right": "They tested with the marshmallow early",
+          "wrong": [
+            "They made a better plan",
+            "They had more time"
+          ],
+          "why": "By trying early, they found the problem while they could still fix it."
+        },
+        {
+          "q": "What can you do if you don't lead the group?",
+          "right": "Be the first to show something unfinished",
+          "wrong": [
+            "Wait until someone is put in charge",
+            "Keep quiet until your idea is perfect"
+          ],
+          "why": "It makes it safer for everyone else to do the same."
+        }
+      ],
+      "caveat": "The spaghetti contest is a workshop exercise, not a controlled study. It's a good picture of the idea, but it doesn't prove it.",
+      "sources": [
+        "https://nextbigideaclub.com/magazine/culture-code-secrets-highly-successful-groups-bookbite/30811/",
+        "https://www.tomwujec.com/marshmallow-challenge",
+        "https://waltcooley.substack.com/p/book-summary-the-culture-code-by"
+      ]
+    },
+    {
+      "id": "culture-code-2",
+      "title": "One person can change the room",
+      "idea": [
+        "How much can one member do to a group? We like to think that a good team will carry a difficult person along. Research suggests that it often goes the other way. A bad mood spreads, and so does not bothering.",
+        "The comforting part is that it works in the other direction as well. Somebody who stays warm, listens and asks questions can hold a group together, even if they have no official role at all."
+      ],
+      "example": [
+        "Will Felps, a researcher in business schools, wanted to see what one \"bad apple\" does. He put students into small groups and gave them a task. What the students didn't know was that in some groups one member was an actor.",
+        "The actor had three parts to play. Sometimes he was a jerk, who told people that their ideas weren't good enough and offered none himself. Sometimes he was a slacker, who said that he didn't care. Sometimes he was a gloomy type, who complained about the task and doubted that the group could do it.",
+        "The groups with the actor did worse, by about 30 to 40 percent. It didn't matter how talented the others were. What struck Felps most was that the others began to copy him. Faced with the jerk, they became rude. Faced with the slacker, they began to slack off too.",
+        "But one group did well in spite of him. One of its members was a particularly good leader, though nobody had appointed him. He asked questions. He drew in everyone at the table. When a quarrel was starting, he took the heat out of it. The spoiled mood never caught on. Felps later learned that the student was the son of a diplomat.",
+        "Coyle opens his book with this experiment, because the student did it without giving orders. What he kept telling the others, in effect, was this: we're all right here, and I'd like to hear from you.",
+        "Think of the last tense meeting you sat through. There was probably a moment when one calm question would have changed the direction. It's nearly always free for anyone to ask."
+      ],
+      "try": "The next time a conversation turns sour, don't answer the sharp remark. Turn to someone who has gone quiet and ask them a real question by name: \"Dana, how does this look from where you are?\" Do it twice in the same meeting. Afterwards, note what the second answer changed.",
+      "quiz": [
+        {
+          "q": "What happened to groups with a \"bad apple\" in them?",
+          "right": "They did about 30 to 40 percent worse",
+          "wrong": [
+            "They did better, to prove him wrong",
+            "There was no difference"
+          ],
+          "why": "The talent of the other members didn't protect them."
+        },
+        {
+          "q": "What did the others do after a while?",
+          "right": "They began to behave like him",
+          "wrong": [
+            "They voted him out",
+            "They worked twice as hard"
+          ],
+          "why": "Moods and habits spread quickly in a small group."
+        },
+        {
+          "q": "How did one student save his group?",
+          "right": "He kept asking the others questions and drew them in",
+          "wrong": [
+            "He threatened to report the actor",
+            "He did all the work himself"
+          ],
+          "why": "Warmth and attention, repeated, kept the bad mood from spreading."
+        }
+      ],
+      "caveat": "The figures come from Felps's own talks and interviews about an experiment with students. The story of the one student is a single case. Take the percentages as a rough size, not an exact measure.",
+      "sources": [
+        "https://blog.codinghorror.com/the-bad-apple-group-poison/",
+        "https://www.thisamericanlife.org/370/ruining-it-for-the-rest-of-us"
+      ]
+    },
+    {
+      "id": "culture-code-3",
+      "title": "Small signals that say you belong",
+      "idea": [
+        "Coyle's first skill of good groups is to build safety. People keep asking themselves, without noticing it, whether they're safe here and whether they have a future with these people. The answer doesn't come from a poster on the wall. It comes from hundreds of small signals.",
+        "He calls them belonging cues. Somebody looks at you when you speak. They remember what you said last time. They thank you for something small. The best cues say three things: you have my attention, you're a person and not just a role, and we'll still be doing this together later on.",
+        "One cue alone does very little. They have to keep coming, because the doubt keeps coming back."
+      ],
+      "example": [
+        "A call centre in India shows how far a small signal can reach. Wipro was losing people fast. More than half of its call centre staff left within a few months of their training. In an experiment with three researchers, the company changed a single hour of the first day.",
+        "Some new people got the usual introduction. A second group heard for an hour why Wipro was a wonderful company, and received a sweatshirt with its name. A third group was asked about themselves. What's unique about you that leads to your happiest times and your best work? They shared their answers with their new colleagues, and were given a sweatshirt with their own name.",
+        "Seven months later, the researchers counted who was still there. The rate of leaving was 47 percent higher in the usual group than in the third one. The third group's customers were happier too.",
+        "It was one hour. The training and the job were the same. The difference was that on the first day somebody had asked who they were.",
+        "You may not run the first day for new people. But you can write to a new colleague before they arrive. You can ask what they're good at, and mention it when the right task comes along. Hardly anybody does, which is why it's remembered.",
+        "The sweatshirt wasn't magic, and neither was the exercise. What counted, the researchers thought, was that people could be themselves at work from the start, instead of putting on a company face for eight hours a day."
+      ],
+      "try": "Think of someone who joined recently, or who works far away from the rest of you. Ask them, \"When do you do your best work?\" Listen to the whole answer. Within a week, do one thing that shows you remembered: pass them a suitable task, or introduce them to someone.",
+      "quiz": [
+        {
+          "q": "What were people in the third group at Wipro asked about?",
+          "right": "Themselves and their best work",
+          "wrong": [
+            "The history of the company",
+            "Their plans for the next five years"
+          ],
+          "why": "One hour about who they were changed how many of them stayed."
+        },
+        {
+          "q": "What do the best belonging cues say?",
+          "right": "I see you, you matter as a person, and we have a future",
+          "wrong": [
+            "We're watching your results",
+            "You're lucky to be here"
+          ],
+          "why": "Attention, the person, and the time ahead."
+        },
+        {
+          "q": "Why must cues be repeated?",
+          "right": "The doubt about belonging keeps returning",
+          "wrong": [
+            "People forget names",
+            "The law requires it"
+          ],
+          "why": "One kind gesture doesn't settle the question for good."
+        }
+      ],
+      "moment": {
+        "year": 2013,
+        "title": "A name on a sweatshirt",
+        "text": "A study at the Indian company Wipro shows that an hour spent on who new staff are makes more of them stay."
+      },
+      "sources": [
+        "https://www.library.hbs.edu/working-knowledge/first-minutes-are-critical-in-new-employee-orientation",
+        "https://ideas.ted.com/starting-a-new-job-is-stressful-but-what-if-there-was-a-better-way-to-do-it/",
+        "https://nextbigideaclub.com/magazine/culture-code-secrets-highly-successful-groups-bookbite/30811/"
+      ]
+    },
+    {
+      "id": "culture-code-4",
+      "title": "Go first with \"I don't know\"",
+      "idea": [
+        "We tend to believe that trust has to come first. Once I trust you, I'll admit that I need help. Coyle says it's mostly the other way round. You take the risk, and the trust follows.",
+        "It works as a loop. I show that I'm unsure, or that I got something wrong. You notice, and you show something in return. Now we both know it's allowed here. If you ignore my signal or use it against me, the loop breaks.",
+        "So the first small admission matters a lot, and it counts most when it comes from someone with standing. But anyone can begin one."
+      ],
+      "example": [
+        "On 19 July 1989, a large airliner was flying from Denver to Chicago when the engine in its tail blew apart. The fragments cut all the hydraulic lines. With those gone, the pilots couldn't steer with the normal controls. It was so unlikely that there was no procedure for it.",
+        "The captain, Al Haynes, had nearly 30,000 hours of experience. He didn't pretend to know what to do. When word came that a flying instructor named Denny Fitch was among the passengers and had offered to help, Haynes brought him into the cockpit at once.",
+        "Four men then worked out, minute by minute, how to steer a plane by giving more power to the left engine or to the right. They talked all the time in short phrases. They asked each other what they thought, and nobody lectured.",
+        "The plane broke up on landing in Sioux City, and 112 people died. But 184 lived. Later, experienced pilots tried the same flight in simulators, and could not bring it in to a survivable landing.",
+        "The crew had been trained in a fairly new idea at the time: that a captain should ask, and that everyone should speak. Haynes gave it much of the credit.",
+        "Your week won't be like that. But you'll be in a room where everybody is pretending to follow. One person who says, \"I've lost the thread, can you take me through it again?\" does the whole group a favour. Usually someone else says, \"I'm glad you asked.\""
+      ],
+      "try": "Tell a colleague about one thing you got wrong recently, and what you'd do differently. Keep it short, and don't fish for comfort. Then ask for help with something real. See what they offer in return, and if they admit something too, thank them for it.",
+      "quiz": [
+        {
+          "q": "Which comes first, according to Coyle?",
+          "right": "Showing that you need help",
+          "wrong": [
+            "Full trust",
+            "A written agreement"
+          ],
+          "why": "Trust grows out of small risks that are met with kindness."
+        },
+        {
+          "q": "What did Captain Haynes do with the instructor among the passengers?",
+          "right": "He brought him in to help fly the plane",
+          "wrong": [
+            "He asked him to calm the passengers",
+            "He told him to stay in his seat"
+          ],
+          "why": "Experience didn't stop him from using every mind on board."
+        },
+        {
+          "q": "What breaks the loop?",
+          "right": "Ignoring an admission or using it against someone",
+          "wrong": [
+            "Asking a question",
+            "Speaking in short phrases"
+          ],
+          "why": "After that, nobody will take the risk again."
+        }
+      ],
+      "moment": {
+        "year": 1989,
+        "title": "United Airlines Flight 232",
+        "text": "With its controls gone, a crippled airliner is steered by its engines alone. 184 of the 296 people on board survive."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/United_Airlines_Flight_232",
+        "https://waltcooley.substack.com/p/book-summary-the-culture-code-by",
+        "https://nextbigideaclub.com/magazine/culture-code-secrets-highly-successful-groups-bookbite/30811/"
+      ]
+    },
+    {
+      "id": "culture-code-5",
+      "title": "Say what matters until they laugh",
+      "idea": [
+        "Ask ten colleagues to name the team's top three priorities. Most leaders are sure that they'd all give the same answer. They usually don't.",
+        "Coyle's third skill is to establish purpose, and he means something down to earth. Strong groups keep pointing at what matters, with simple words, over and over. They have phrases that outsiders find corny and insiders use every day.",
+        "He advises being about ten times clearer than you think you need to be. If people gently make fun of you for repeating it, it's beginning to work."
+      ],
+      "example": [
+        "In 1943 Robert Wood Johnson, who led the company Johnson & Johnson, wrote a one-page statement that became known as the Credo. It said that the company's first duty was to the people who used its products. Shareholders came last.",
+        "Such texts often end up in a frame on the wall, and nobody reads them. In 1975 one of the company's leaders, James Burke, thought that might have happened here. He called managers together and challenged them. Do we still believe this? If we don't, we should take it down. They argued, and decided to keep it.",
+        "In 1982, seven people in the Chicago area died after taking Tylenol, the company's best-known painkiller. Somebody had put cyanide into capsules in the shops. Nobody knew how many packets were affected.",
+        "The company warned the public and recalled about 31 million bottles across the country, worth more than 100 million dollars. It was an expensive choice, and it had to be made quickly by many people at once. Burke, who was by then the chief executive, said that the Credo had guided them. They'd already had the argument about what came first.",
+        "That's the use of a clear purpose. It isn't there to inspire people on an ordinary Tuesday. It's there so that they can decide well when no one is around to ask."
+      ],
+      "try": "Write down what you believe are your team's three priorities, in order. Ask two colleagues to do the same without looking at yours. Compare them over coffee. Where you differ, don't argue about who's right. Agree on one short sentence, and use the same words every time it comes up.",
+      "quiz": [
+        {
+          "q": "How clear should you be about priorities, in Coyle's view?",
+          "right": "About ten times clearer than seems necessary",
+          "wrong": [
+            "Clear once, at the start of the year",
+            "Clear only to the managers"
+          ],
+          "why": "What feels like too much repetition is usually about enough."
+        },
+        {
+          "q": "Why did James Burke call managers together in 1975?",
+          "right": "To ask whether they still believed in the Credo",
+          "wrong": [
+            "To announce a recall",
+            "To write a new slogan"
+          ],
+          "why": "A statement nobody has argued about is only a decoration."
+        },
+        {
+          "q": "What did the company do in 1982?",
+          "right": "It recalled about 31 million bottles",
+          "wrong": [
+            "It sued the shops",
+            "It waited for the police report"
+          ],
+          "why": "The order of its duties was already settled, so it could act quickly."
+        }
+      ],
+      "moment": {
+        "year": 1982,
+        "title": "The Tylenol recall",
+        "text": "After seven people die of poisoned capsules, Johnson & Johnson takes back about 31 million bottles."
+      },
+      "caveat": "A good statement is no guarantee. Johnson & Johnson has since faced tens of thousands of lawsuits over its talcum powder, which it says is safe. Purpose has to be proved again each time.",
+      "sources": [
+        "https://www.jnj.com/our-heritage/8-fun-facts-about-the-johnson-johnson-credo",
+        "https://en.wikipedia.org/wiki/Chicago_Tylenol_murders",
+        "https://en.wikipedia.org/wiki/James_E._Burke",
+        "https://en.wikipedia.org/wiki/Johnson_%26_Johnson",
+        "https://knowledge.wharton.upenn.edu/article/tylenol-and-the-legacy-of-jjs-james-burke/"
+      ]
+    }
+  ]
+}

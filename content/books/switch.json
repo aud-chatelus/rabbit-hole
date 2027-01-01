@@ -1,0 +1,339 @@
+{
+  "id": "switch",
+  "title": "Switch",
+  "author": "Chip Heath and Dan Heath",
+  "year": 2010,
+  "about": "Two brothers on why change is hard even when everyone agrees with it, and how people with little power have brought it about.",
+  "lessons": [
+    {
+      "id": "switch-1",
+      "title": "Study what already works",
+      "idea": [
+        "Faced with a problem, we ask what's wrong and how to fix it. Chip and Dan Heath suggest asking something else first: where is it already working, and what are they doing differently there?",
+        "They call these places bright spots. Even in a bad situation, someone is usually managing better than the rest, with the same money and the same rules. If you find out how, you have a solution that's been tested where you need it.",
+        "There's a second gain. People resist ideas from outside. It's much harder to say, \"That would never work here,\" when it's working two desks away."
+      ],
+      "example": [
+        "In the early 1990s, Jerry Sternin went to Vietnam for the charity Save the Children. Many young children in the villages were badly undernourished. The experts could explain why: poverty, dirty water, little schooling. All of it was true. But he couldn't end poverty, and he had no money to speak of.",
+        "So he and his wife Monique asked a different question. Were there any children from poor families who were well fed? There were. Then what were their mothers doing?",
+        "They fed their children smaller meals more often, three or four times a day instead of twice. They washed the children's hands before eating. And they put small shrimps and crabs from the rice fields into the food, and the green leaves of sweet potatoes. Most people thought that these weren't suitable for children.",
+        "The Sternins didn't give a lecture. They arranged for mothers to meet and cook together, each bringing those ingredients. The women learned from their neighbours, by doing it. Two years later, malnutrition in the pilot villages had fallen by a reported 85 percent. Researchers who came back years after the project had ended found that even younger brothers and sisters, born later, were better nourished than children elsewhere.",
+        "When your data shows an average, a bright spot is hiding in it. Perhaps nine branches struggle with a new system and one doesn't. Most reports are about the nine. Go and visit the one."
+      ],
+      "try": "Take a problem that's shared by several people or teams. Look at the spread, not the average. Who's doing unusually well with the same resources? Ask to watch them for half an hour, and note one thing they do that the others don't. Then ask them, not yourself, to show it to somebody else.",
+      "quiz": [
+        {
+          "q": "What is a bright spot?",
+          "right": "A place where the problem is already being handled well",
+          "wrong": [
+            "A new idea from an expert",
+            "A rise in the budget"
+          ],
+          "why": "It shows what works under the same conditions."
+        },
+        {
+          "q": "What did the mothers of well-fed children do?",
+          "right": "They gave smaller meals more often and added shrimps and greens",
+          "wrong": [
+            "They bought imported food",
+            "They took their children to hospital"
+          ],
+          "why": "Every poor family nearby could do the same."
+        },
+        {
+          "q": "How did the new habits spread?",
+          "right": "Mothers cooked together and learned from neighbours",
+          "wrong": [
+            "Through leaflets and lectures",
+            "By order of the government"
+          ],
+          "why": "It was their own solution, so there was less to resist."
+        }
+      ],
+      "moment": {
+        "year": 1990,
+        "when": "early 1990s",
+        "title": "Learning from the healthy children",
+        "text": "In Vietnamese villages, Jerry and Monique Sternin find poor families with well-fed children, and help their neighbours to copy them."
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Positive_deviance",
+        "https://pubmed.ncbi.nlm.nih.gov/12503228/",
+        "https://kartick.substack.com/p/summary-of-switch"
+      ]
+    },
+    {
+      "id": "switch-2",
+      "title": "Say exactly what to do",
+      "idea": [
+        "\"Be more strategic.\" \"Think of the customer.\" \"Use the data.\" Everyone agrees, and nothing changes, because nobody knows what to do on Monday morning.",
+        "The Heaths use a picture from the psychologist Jonathan Haidt. Imagine a rider on an elephant. The rider is the part of you that thinks and plans. The elephant is the part that feels. Too many choices wear the rider out, and then the elephant takes the path it knows.",
+        "So what looks like resistance is often a lack of clarity. Don't describe the whole of the change. Say which one or two things people should do differently, at the moment when they have to choose."
+      ],
+      "example": [
+        "Two health researchers in West Virginia wanted people to eat less saturated fat. They could have said, \"Eat more healthily.\" That's good advice, and no help at all in front of the shelf. Eat more of what? Less of what?",
+        "Bill Reger and Steve Booth-Butterfield looked for one thing that would make a real difference. They found milk. Many people drank a lot of it, and most bought the full-fat kind. So the message became: the next time you buy milk, buy the one percent.",
+        "That's something you can do in the shop, in three seconds, and you know whether you've done it. They didn't even try to change how people drink. They changed what people bought, since a family drinks whatever is in the fridge.",
+        "In the town of Wheeling, they ran advertisements and got the local news to report on it. Before the campaign, low-fat milk made up 29 percent of milk sales. In the month after it, that was 46 percent. Six months later, the change had lasted. In a town nearby, without the campaign, hardly anyone had switched.",
+        "Try it on your own advice. \"Make decisions based on data\" is \"eat more healthily\". \"Before you approve a new project, write down the one number it should change\" is one percent milk."
+      ],
+      "try": "Think of a change you'd like others to make. Write it as you'd normally say it. Now ask: who does what, where, and at what moment? Rewrite it so that someone could do it in the next 24 hours and know that they'd done it. Try it out on one person, and watch where they hesitate.",
+      "quiz": [
+        {
+          "q": "What does resistance often turn out to be?",
+          "right": "A lack of clarity",
+          "wrong": [
+            "Bad character",
+            "Too little training"
+          ],
+          "why": "If people don't know exactly what to do, they do what they did before."
+        },
+        {
+          "q": "Why did the campaign talk about buying milk?",
+          "right": "It's one clear act that decides what the family drinks",
+          "wrong": [
+            "Milk was cheaper that year",
+            "Drinking habits are easy to change"
+          ],
+          "why": "One choice in the shop settled the whole week."
+        },
+        {
+          "q": "Which instruction is clear enough?",
+          "right": "Before approving a project, write down the number it should change",
+          "wrong": [
+            "Be more data-driven",
+            "Think about the customer"
+          ],
+          "why": "You could do it today, and you'd know whether you had."
+        }
+      ],
+      "caveat": "The sales figures are from a study of one town compared with another. Advice on milk fat has been debated since then, so take the example as a lesson about clear messages, not about diet.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/10564633/",
+        "https://www.cdc.gov/pcd/issues/2005/oct/05_0019.htm",
+        "https://experiencelife.lifetime.life/article/switch/"
+      ]
+    },
+    {
+      "id": "switch-3",
+      "title": "Let them see it",
+      "idea": [
+        "We like to think that change works like this: people analyse, they think, and then they change. The Heaths say that it mostly goes another way. People see something, they feel something, and then they change.",
+        "That's the elephant's part. The rider can read a report and nod. But if the elephant doesn't care, nothing moves, however good the numbers are. The rider is small, and the elephant weighs six tonnes.",
+        "So if your analysis is right and nobody acts on it, a second analysis probably won't help. Find a way to let people see what you've seen."
+      ],
+      "example": [
+        "In a large manufacturing company, one manager, Jon Stegner, was convinced that a great deal of money was being wasted in purchasing. Each factory bought for itself, and no one compared prices. He could have shown his bosses a table. He guessed what would happen. They'd agree, and go on to the next item.",
+        "So he asked a student who was working there for the summer to look into one small thing: the work gloves that the factories bought. She came back with a surprise. The company was buying 424 different kinds. The same glove cost five dollars in one factory and seventeen in another.",
+        "Stegner got hold of a sample of every glove, and put a price tag on each. Then he piled them all up on the big table in the boardroom, and invited the heads of the divisions to come and look.",
+        "At first they were speechless. There lay two gloves that looked exactly alike, with two very different prices. Nobody had to be persuaded that there was a problem. Soon afterwards, the company began to do its buying centrally.",
+        "The data was the same as in the table that he hadn't shown. What had changed was that they could hold it in their hands.",
+        "If you work with numbers, you have this power more often than you think. One real customer's story, one recorded call, one form with its 43 fields printed out and stuck on the wall, can do what ten slides can't."
+      ],
+      "try": "Take one finding that people have agreed with and ignored. Ask what they'd have to see, hear or touch to feel it the way you do. Build that, as cheaply as you can: a photo, a pile, a five-minute visit, one person's story. Show it first, and give the number second. Make sure the example is typical.",
+      "quiz": [
+        {
+          "q": "How does change usually happen, according to the Heaths?",
+          "right": "People see, feel, and then change",
+          "wrong": [
+            "People analyse, think, and then change",
+            "People are ordered, and then change"
+          ],
+          "why": "The feeling is what gets the elephant moving."
+        },
+        {
+          "q": "What did Stegner put on the boardroom table?",
+          "right": "Gloves with price tags from every factory",
+          "wrong": [
+            "A report on purchasing",
+            "A model of a new factory"
+          ],
+          "why": "The waste was suddenly something they could pick up."
+        },
+        {
+          "q": "If people agree with your analysis and do nothing, what should you try?",
+          "right": "Showing them what you've seen",
+          "wrong": [
+            "A longer analysis",
+            "Waiting for next year"
+          ],
+          "why": "Their heads were already convinced."
+        }
+      ],
+      "caveat": "One striking example can also mislead. Show something that stands for the whole picture, and keep the numbers ready.",
+      "sources": [
+        "https://www.shrm.org/mena/topics-tools/news/benefits-compensation/dan-heath-find-bright-spots-to-generate-change",
+        "https://kartick.substack.com/p/summary-of-switch",
+        "https://experiencelife.lifetime.life/article/switch/",
+        "https://research.tedneward.com/management/switch.html"
+      ]
+    },
+    {
+      "id": "switch-4",
+      "title": "Make the first step tiny",
+      "idea": [
+        "A big change frightens the elephant. It sees how far there is to go, and sits down. The Heaths' advice is to shrink the change until it no longer looks like much.",
+        "There are two ways of doing that. You can make the first step very small, such as tidying for five minutes instead of cleaning the house. Or you can show people that they've already come part of the way. Nobody likes to be at the start of something. It's easier to carry on than to begin.",
+        "A small step isn't only easier. It also brings a small success, and success gives you the courage for the next step."
+      ],
+      "example": [
+        "Two researchers, Joseph Nunes and Xavier Drèze, tested this at a car wash in 2004. Customers were given a card, and received a stamp each time they came. When the card was full, there was a free wash.",
+        "Half of the 300 customers got a card with eight empty spaces. The others got a card with ten spaces, two of which had already been stamped as a gift. Do the sum. In both cases, they had to come eight more times. The offer was exactly the same.",
+        "Nine months later, the researchers counted the full cards. Of those with the empty card, 19 percent had earned their free wash. Of those with the head start, it was 34 percent. Feeling that they'd already begun made people much more likely to finish.",
+        "This is useful when you want to bring others along. Nobody gets up early for \"We're starting a new programme for data quality\". Try: \"We already agree on the names of the ten most important fields. That leaves eight definitions, and we can do two of them today.\"",
+        "It has to be true, of course. People can tell a real head start from a stamp that's been added to make them feel good. Look for what has really been done already. There's nearly always something, and the people who did it will be pleased that you noticed."
+      ],
+      "try": "Take a change that's stuck. Write a list of everything that's already in place, even if it's small or happened by chance. Then find a next step that takes less than ten minutes. When you ask people to take it, begin with the list: \"Here's how far we've come.\"",
+      "quiz": [
+        {
+          "q": "What was the difference between the two cards at the car wash?",
+          "right": "One seemed to be partly filled already",
+          "wrong": [
+            "One needed fewer visits",
+            "One gave a better prize"
+          ],
+          "why": "Both needed eight more visits."
+        },
+        {
+          "q": "What was the result?",
+          "right": "The head start nearly doubled the share of people who finished",
+          "wrong": [
+            "There was no difference",
+            "The empty card did better"
+          ],
+          "why": "It was 34 percent against 19."
+        },
+        {
+          "q": "What should you do before asking people for a change?",
+          "right": "Show them what has already been achieved",
+          "wrong": [
+            "Describe the whole size of the task",
+            "Wait until they're bored"
+          ],
+          "why": "Carrying on is easier than beginning."
+        }
+      ],
+      "moment": {
+        "year": 2004,
+        "title": "A head start at the car wash",
+        "text": "Two free stamps on a card that's two spaces longer get far more customers to finish it."
+      },
+      "caveat": "This is one experiment in one place, about a free car wash. Expect a helpful nudge at work, and not a miracle.",
+      "sources": [
+        "https://www.coglode.com/nuggets/endowed-progress-effect",
+        "https://knowledge.wharton.upenn.edu/podcast/knowledge-at-wharton-podcast/the-lowdown-on-customer-loyalty-programs-which-are-the-most-effective-and-why/",
+        "https://research.tedneward.com/management/switch.html"
+      ]
+    },
+    {
+      "id": "switch-5",
+      "title": "Some is not a number",
+      "idea": [
+        "People need to know what to do now. They also need to see where it leads. The Heaths call this a destination postcard: a vivid picture of a place that isn't too far away, and that makes you want to get there.",
+        "A good one has a date. It's near enough that you'll still be there to see it, in months rather than in decades. And it leaves no room for excuses, since anyone can tell whether you've arrived."
+      ],
+      "example": [
+        "In December 2004, the doctor Donald Berwick spoke to a large hall full of American hospital managers. He led a small institute for better health care. He had no power over a single hospital. But he knew from his data that tens of thousands of patients were dying each year from mistakes and infections that could be prevented.",
+        "He could have said that hospitals must become safer. Everybody would have applauded. What he said was that they should save 100,000 lives, and do it by 14 June 2006, at nine in the morning. He put it in two short lines that people remembered: \"Some is not a number. Soon is not a time.\"",
+        "Then he made the way there clear. He didn't ask the hospitals to improve everything. He named six specific things to do, most of them well supported by research. He made joining easy, and his institute helped with instructions, and put hospitals in touch with others that had done it already.",
+        "Within two months, more than 1,000 hospitals had joined. When the day came, he announced that they had prevented an estimated 122,300 deaths.",
+        "Look at the order of it. The number and the date gave people a reason to start. The six steps told them how. If either had been missing, it would have been just another speech.",
+        "And notice where he stood. He was influencing thousands of people who didn't work for him. He had good data, a clear goal, and a real offer of help. All three are open to you as well, on a smaller scale."
+      ],
+      "try": "Take a hope that your team often mentions, such as \"faster\" or \"fewer errors\". Give it a number and a date within the next six months. Describe in two sentences what people will see on that day. Then write down no more than three things to do to get there. Ask a colleague what's still unclear.",
+      "quiz": [
+        {
+          "q": "What was missing from \"hospitals must become safer\"?",
+          "right": "A number and a date",
+          "wrong": [
+            "Good intentions",
+            "An audience"
+          ],
+          "why": "Everyone can agree with it, and no one has to do anything."
+        },
+        {
+          "q": "How did Berwick make it possible to take part?",
+          "right": "He named six specific steps and offered help",
+          "wrong": [
+            "He paid the hospitals",
+            "He threatened to publish their names"
+          ],
+          "why": "The goal gave them a reason, and the steps told them how."
+        },
+        {
+          "q": "How much authority did he have over the hospitals?",
+          "right": "None",
+          "wrong": [
+            "He was the health minister",
+            "He owned them"
+          ],
+          "why": "He had data, a clear goal and an offer of help."
+        }
+      ],
+      "moment": {
+        "year": 2004,
+        "title": "The 100,000 Lives Campaign",
+        "text": "Doctor Donald Berwick asks American hospitals to save 100,000 lives in 18 months, and more than a thousand join."
+      },
+      "caveat": "The 122,300 is the campaign's own estimate. Two researchers who reviewed it in 2006 said that hospital deaths were already falling, which could explain many of the lives saved. They still called the campaign a remarkable achievement.",
+      "sources": [
+        "https://experiencelife.lifetime.life/article/switch/",
+        "https://pubmed.ncbi.nlm.nih.gov/17120921/",
+        "https://en.wikipedia.org/wiki/Donald_Berwick"
+      ]
+    },
+    {
+      "id": "switch-6",
+      "title": "Change the path, not the person",
+      "idea": [
+        "When somebody doesn't do what we'd hoped, we look for the reason in them. They're careless, or they don't want to. Psychologists have a name for this habit: the fundamental attribution error. We overrate character and underrate the situation.",
+        "In the Heaths' picture, the situation is the path that the rider and the elephant are walking on. If you make it smoother, both of them will get there, even if the rider is tired and the elephant is in a mood.",
+        "So before you try to convince anyone, ask what makes the right thing hard to do. Then take that away."
+      ],
+      "example": [
+        "The book opens its argument with an alarm clock. It was invented by a student, Gauri Nanda, and it's called Clocky. It has wheels. When it rings, it rolls off your bedside table and drives around the room, beeping. To stop it, you have to get up and catch it.",
+        "Nobody becomes a more disciplined person because of Clocky. In the evening, your sensible side wants to get up early. In the morning, your sleepy side wins. The clock doesn't argue with it. It just makes staying in bed the harder choice.",
+        "Most work problems can be looked at in this way. Here's an example of our own. In one department, half the staff forget to fill in a form about finished jobs. There have been three reminders, each sterner than the last. The manager is beginning to think that people don't care.",
+        "Then somebody sits down beside a colleague and watches. The form is on a different system, and asks for a second password. It has 22 fields, though only five are ever used. And it turns up a day after the job was done. Cut it down to those five, open it when the job is closed, and the problem nearly disappears. The people are the same people.",
+        "A plan for the right moment helps too. Instead of \"I'll do it some time this week\", say, \"When I've poured my coffee on Tuesday, I'll write to her.\" The situation then reminds you, and you don't need to rely on willpower."
+      ],
+      "try": "Choose one thing that people keep forgetting to do. Don't send a reminder. Sit with one of them and watch them do it, and count the steps, the clicks and the waits. Take away one of them this week. Then see whether the number changes before you say anything about motivation.",
+      "quiz": [
+        {
+          "q": "What is the fundamental attribution error?",
+          "right": "Blaming the person and overlooking the situation",
+          "wrong": [
+            "Blaming the situation for everything",
+            "Forgetting who had an idea"
+          ],
+          "why": "We see the person. The obstacle in their way is easy to miss."
+        },
+        {
+          "q": "How does Clocky get you out of bed?",
+          "right": "It makes staying in bed the harder choice",
+          "wrong": [
+            "It makes you more disciplined",
+            "It rings earlier each day"
+          ],
+          "why": "It changes the situation and leaves the person as they are."
+        },
+        {
+          "q": "What should you do first when people forget a step?",
+          "right": "Watch somebody do it and look for obstacles",
+          "wrong": [
+            "Send a sterner reminder",
+            "Offer a prize"
+          ],
+          "why": "What looks like a people problem is often a problem with the path."
+        }
+      ],
+      "caveat": "This chapter of the book also uses a famous study of popcorn buckets by Brian Wansink. We've left it out, because many of his papers were later withdrawn over errors in the data.",
+      "sources": [
+        "https://experiencelife.lifetime.life/article/switch/",
+        "https://research.tedneward.com/management/switch.html",
+        "https://readingraphics.com/book-summary-switch/",
+        "https://en.wikipedia.org/wiki/Brian_Wansink"
+      ]
+    }
+  ]
+}

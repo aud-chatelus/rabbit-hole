@@ -4,6 +4,7 @@
   "author": "Peter C. Brown, Henry L. Roediger III and Mark A. McDaniel",
   "year": 2014,
   "about": "Two memory scientists and a storyteller explain why the ways we like to study are often the ones that work least.",
+  "extra": true,
   "lessons": [
     {
       "id": "make-it-stick-1",

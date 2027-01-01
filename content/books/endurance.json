@@ -4,6 +4,7 @@
   "author": "Alfred Lansing",
   "year": 1959,
   "about": "Shackleton's ship was crushed in the Antarctic ice, with 28 men on board and no way to call for help. This is how every one of them got home.",
+  "extra": true,
   "lessons": [
     {
       "id": "endurance-1",

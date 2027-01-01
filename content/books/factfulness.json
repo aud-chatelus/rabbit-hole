@@ -4,6 +4,7 @@
   "author": "Hans Rosling",
   "year": 2018,
   "about": "A Swedish doctor shows why nearly everyone gets the world wrong, and gives you simple habits for seeing it as it is.",
+  "extra": true,
   "lessons": [
     {
       "id": "factfulness-1",

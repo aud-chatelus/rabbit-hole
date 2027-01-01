@@ -1,0 +1,265 @@
+{
+  "id": "radical-focus",
+  "title": "Radical Focus",
+  "author": "Christina Wodtke",
+  "year": 2016,
+  "about": "Half story, half handbook. Two founders nearly lose their tea company before they learn to choose one goal and look at it every week.",
+  "lessons": [
+    {
+      "id": "radical-focus-1",
+      "title": "One goal at a time",
+      "idea": [
+        "Teams rarely fail because they lack ideas. More often they have six good ones and chase them all. Each gets a little time, none gets enough, and at the end of the quarter everyone is tired and nothing has moved.",
+        "Christina Wodtke's advice is hard to follow and easy to remember. Pick one objective for the quarter. Give it about three key results. Let everything else be business as usual.",
+        "The word radical is meant seriously. It hurts to put down something worthwhile. But if nothing you've dropped makes you wince, you probably haven't focused yet."
+      ],
+      "example": [
+        "Much of the book is a story. Hanna and Jack are the founders of an invented start-up that wants to bring fine tea to restaurants and cafes. They love the product and they work all hours.",
+        "They're also pulling in different directions. They want to win customers, build the brand and keep enough money in the bank, all at the same time and all with the same small team. Each job is reasonable by itself. Together they're too much.",
+        "Then their investor loses patience and tells them to show real results or be replaced. Only then do they sit down and decide what matters most this quarter. They learn to point the whole team at a single objective, and to check every week whether they're getting closer.",
+        "Wodtke, who worked at several Silicon Valley companies and has taught at Stanford, says the real problem isn't usually laziness or a lack of talent. When important things don't get done, the cause is often that nobody set clear priorities. Or the goal was announced once and never mentioned again. Or there was no plan for the weeks when enthusiasm runs out.",
+        "All three can be fixed without being anyone's boss. If you can get three colleagues to agree on what matters most this quarter, and you keep mentioning it, you've already done more than many management teams."
+      ],
+      "try": "Ask yourself what one thing, if it were true at the end of this quarter, would make the rest easier or less important. Write it as one sentence. Now write the two things you'll give less time to because of it. Show the page to one person who'll notice the difference.",
+      "quiz": [
+        {
+          "q": "How many objectives does Wodtke suggest for a team in a quarter?",
+          "right": "One",
+          "wrong": [
+            "Five",
+            "As many as there are people"
+          ],
+          "why": "Everything else goes on as usual, but one thing gets the push."
+        },
+        {
+          "q": "What's the trouble with Hanna and Jack's company at first?",
+          "right": "It chases several aims at once",
+          "wrong": [
+            "It sells a bad product",
+            "It has too many staff"
+          ],
+          "why": "Each aim was sensible. All of them together were too much."
+        },
+        {
+          "q": "According to Wodtke, why do important things often not get done?",
+          "right": "Priorities were never made clear",
+          "wrong": [
+            "People are lazy",
+            "Meetings are too short"
+          ],
+          "why": "Most people will work on what matters, if they know what it is."
+        }
+      ],
+      "caveat": "Hanna and Jack are characters in a fable, so their success isn't evidence that the method works. It shows what the method looks like.",
+      "sources": [
+        "https://readingraphics.com/book-summary-radical-focus-christina-wodtke/",
+        "https://en.wikipedia.org/wiki/Christina_Wodtke",
+        "https://rosetta.to/u/lennyspodcast/the-ultimate-guide-to-okrs-christina-wodtke-stanford"
+      ]
+    },
+    {
+      "id": "radical-focus-2",
+      "title": "Results, not chores",
+      "idea": [
+        "Here's the most common mistake in writing goals, according to Wodtke. People write down what they're going to do instead of what should change because they did it.",
+        "\"Launch the new dashboard\" is a chore. You can finish it and help no one. \"Store managers check stock without calling us\" is a result. It may need a dashboard. It may turn out to need a five-line email.",
+        "That's why results are worth the trouble. A chore locks in your first idea. A result leaves you free to drop an idea that isn't working.",
+        "Then there's the question of how hard the goal should be. Wodtke suggests a target you give yourself a fifty-fifty chance of reaching, a five out of ten. If you're sure, you're sandbagging. If it's hopeless, people stop trying."
+      ],
+      "example": [
+        "Let's work through an illustration of our own, not one from the book. An operations team plans to \"run three training sessions on the new request form\". By June they've run all three. The plan shows green. Yet half the requests still arrive by email, just as before.",
+        "Suppose they'd written the result instead: \"Nine out of ten requests come in through the form\". After the first session, the number barely moves. Now they have a reason to ask why. They learn that the form doesn't work on a phone, and most requests are sent from the warehouse floor.",
+        "More training would never have fixed that. But if the goal is to hold training sessions, nobody has any reason to look.",
+        "A simple test helps you hear the difference. Read your key result aloud and ask, \"So what?\" If there's a good answer, the answer is probably the key result you should have written. Ask again until the reply is something a customer or a colleague would notice.",
+        "The confidence score does a second job later. Ask each week how sure the team is, from one to ten. A score that slides from five to three, while everyone says things are fine, is the earliest warning you'll get."
+      ],
+      "try": "Find a task on your list that begins with \"launch\", \"build\", \"write\" or \"hold\". Ask \"So what?\" twice, and write the second answer with a number in it. Then give it a score from one to ten for how likely you are to get there. If it's nine, raise the target a little.",
+      "quiz": [
+        {
+          "q": "Which of these is a result rather than a chore?",
+          "right": "Nine in ten requests come through the form",
+          "wrong": [
+            "Hold three training sessions",
+            "Publish the new form"
+          ],
+          "why": "A result says what's different for someone."
+        },
+        {
+          "q": "How confident should you be in a stretch target?",
+          "right": "About five out of ten",
+          "wrong": [
+            "Ten out of ten",
+            "One out of ten"
+          ],
+          "why": "Certain is too easy, and hopeless makes people give up."
+        },
+        {
+          "q": "What's the use of asking \"So what?\" about a key result?",
+          "right": "It leads you from the task to the change you want",
+          "wrong": [
+            "It shows who is to blame",
+            "It makes the goal shorter"
+          ],
+          "why": "Keep asking until someone outside the team would notice."
+        }
+      ],
+      "sources": [
+        "https://readingraphics.com/book-summary-radical-focus-christina-wodtke/",
+        "https://rosetta.to/u/lennyspodcast/the-ultimate-guide-to-okrs-christina-wodtke-stanford"
+      ]
+    },
+    {
+      "id": "radical-focus-3",
+      "title": "Monday: what will you do about it?",
+      "idea": [
+        "A goal set for a quarter has about thirteen weeks to be forgotten. Wodtke thinks the weekly rhythm matters more than the wording of the goal. She builds it from two short meetings, one at each end of the week.",
+        "Monday is for commitments. The question isn't \"What's everybody busy with?\" It's \"What will we do this week to get closer to the goal?\"",
+        "The whole meeting fits on one page, in four squares. First come the few priorities for this week. Then how confident you are about each key result. Then the health of the things you mustn't damage. And last, the big items coming up in the next four weeks, so that nobody is taken by surprise."
+      ],
+      "example": [
+        "Mike Goitein, who coaches software teams, describes the problem that the page solved for him. Long-term roadmaps were too vague to help with this week. Task lists were so detailed that people lost sight of the aim. Teams could tick off all their tasks and still be caught out by a warning sign they'd stopped looking at.",
+        "With the four squares, the parts talk to each other. Confidence in the second key result has dropped, so this week's priorities had better include something about it. A launch is three weeks away, so someone needs to warn the support team today.",
+        "He also makes a point that will help anyone in a large organisation: bend it to fit. His teams don't start their cycle on a Monday, so they hold the meeting on the day that suits them. What matters is keeping the four squares in front of people.",
+        "Notice how different this is from a status meeting. In a status meeting, each person proves that they've been busy, and the others wait for their turn. Here the page can be read in a minute. The time goes to the one thing that's in trouble.",
+        "Nobody needs permission to draw four squares. You can fill them in for your own work, and bring the page to a meeting that already exists."
+      ],
+      "try": "Draw four squares on a sheet of paper: this week's three priorities, confidence in each goal from one to ten, things that mustn't break, and what's coming in the next four weeks. Fill them in for your own work in ten minutes. Does anything in the first square help the lowest score in the second?",
+      "quiz": [
+        {
+          "q": "What's the question for Monday?",
+          "right": "What will we do this week to get closer?",
+          "wrong": [
+            "What is everyone busy with?",
+            "Who missed a deadline?"
+          ],
+          "why": "It links this week's work to the quarter's goal."
+        },
+        {
+          "q": "Which of these has its own square on the page?",
+          "right": "Confidence in each key result",
+          "wrong": [
+            "Hours worked",
+            "The budget for next year"
+          ],
+          "why": "A falling score is a prompt to change this week's plan."
+        },
+        {
+          "q": "What's the main fault of a typical status meeting?",
+          "right": "People prove they're busy, and the aim gets lost",
+          "wrong": [
+            "It is held on the wrong day",
+            "Too few people attend"
+          ],
+          "why": "If everyone reads the page first, you can talk about the trouble."
+        }
+      ],
+      "sources": [
+        "https://michaelgoitein.substack.com/p/the-okr-stack-crushing-your-goals",
+        "https://readingraphics.com/book-summary-radical-focus-christina-wodtke/"
+      ]
+    },
+    {
+      "id": "radical-focus-4",
+      "title": "Guard what mustn't break",
+      "idea": [
+        "Push hard on one thing and something else will give. Sell faster, and support gets swamped. Ship faster, and the code gets messy. A goal shines a light on one spot and leaves the rest of the room darker.",
+        "Wodtke's answer is to choose a few health measures alongside the goal. These aren't things you're trying to improve this quarter. They're things you refuse to ruin while you chase the goal. Customer satisfaction is a common one. So is the state of the team.",
+        "Two to five are enough. Mark each one green, yellow or red every week. Yellow means keep an eye on it. Red means stop and talk."
+      ],
+      "example": [
+        "A car works the same way. You drive to get somewhere, and the speed tells you how soon you'll arrive. The temperature gauge isn't the purpose of the trip. But if you ignore it, there won't be a trip.",
+        "This also settles an old confusion about dashboards. A business may watch fifty numbers, and someone always proposes making them all goals. They have different jobs. Most of them tell you that things are still normal. A goal names the one or two things you mean to change.",
+        "Numbers can move between the two. If a health measure stays red, it may become next quarter's objective. Once it's back to normal, it goes quietly back to the dashboard.",
+        "Here's an illustration of our own. A team wants to cut the time it takes to answer data requests from ten days to three. They pick two health measures: the number of answers that need correcting, and how many evenings people work. In week four, the time is down to five days. But corrections have doubled.",
+        "Without the second number, that would have been a celebration. With it, the team slows down for a fortnight and adds a quick check by a colleague. They reach three days a little later, and people still trust the answers.",
+        "If people matter to you, put them on the page. \"How are we holding up?\" scored every week is a real measure. It's also harder to ignore than a worry you mention once."
+      ],
+      "try": "Pick the goal you're pushing hardest on. Name two things that could quietly get worse because of it, one about quality and one about people. Decide today what yellow would look like for each. Put them next to the goal wherever you report it.",
+      "quiz": [
+        {
+          "q": "What's a health measure for?",
+          "right": "To show what you mustn't damage while chasing the goal",
+          "wrong": [
+            "To set a second stretch goal",
+            "To compare staff"
+          ],
+          "why": "You aren't trying to raise it, only to keep it from breaking."
+        },
+        {
+          "q": "How many does Wodtke suggest?",
+          "right": "Two to five",
+          "wrong": [
+            "One",
+            "At least twenty"
+          ],
+          "why": "Few enough that somebody will notice when one turns yellow."
+        },
+        {
+          "q": "What can happen if a health measure stays red?",
+          "right": "It can become the next objective",
+          "wrong": [
+            "It should be removed from the page",
+            "The goal is cancelled for good"
+          ],
+          "why": "Once it's healthy again, it goes back to being watched."
+        }
+      ],
+      "sources": [
+        "https://readingraphics.com/book-summary-radical-focus-christina-wodtke/",
+        "https://michaelgoitein.substack.com/p/the-okr-stack-crushing-your-goals",
+        "https://resources.rework.com/libraries/business-books/measure-what-matters"
+      ]
+    },
+    {
+      "id": "radical-focus-5",
+      "title": "Friday: show what you've got",
+      "idea": [
+        "If you set goals you'll reach only half the time, you'll fail a lot. That's by design. But nobody can take a steady diet of falling short, and people who feel like losers soon stop trying.",
+        "So Wodtke ends the week with wins. On Friday the team meets to show what it has done. Engineers show a piece of working software, even if it's rough. Designers show a sketch. Someone from sales tells how a deal was won. Everyone brings something.",
+        "It sounds soft, and it does three practical things. People learn what the others are really doing. They see that the work is moving. And they start to look for something worth showing, which shapes what they do on Wednesday."
+      ],
+      "example": [
+        "In an interview years after the book came out, Wodtke said that people don't value these celebrations enough. She told of chief executives who wanted to adopt her whole system, but found themselves in the middle of a quarter. So they began with Fridays alone, and were surprised that things were already getting better.",
+        "She's modest about the rest of it. She has compared OKRs to a vitamin rather than a medicine. They make a healthy company stronger. In a troubled one, they mostly show you what's wrong. That's useful, though it isn't always welcome.",
+        "She also expects a first attempt to go badly. Her advice is to start small, with one willing team that has a good chance of succeeding, and let it learn over a few cycles before anyone else joins. Or begin with one goal for the whole organisation, and leave it at that for a while.",
+        "That's good news if you're trying to change how things are done without any power to order it. You don't need the whole organisation. You need one team that enjoys it, and a Friday when others can look in and see why.",
+        "A celebration doesn't need cake or a budget. Ten minutes at the end of a meeting will do, with one question: what are you pleased with this week?",
+        "It also gives quiet work a chance to be seen. The person who tidied a messy table of data rarely gets applause. On Friday, they can show the before and the after."
+      ],
+      "try": "On Friday, send a short message to the people you work with. Name one thing that moved this week, who made it happen, and why it matters. Ask them to reply with one of their own. Do it three Fridays in a row before you decide whether it's worth keeping.",
+      "quiz": [
+        {
+          "q": "Why does Wodtke want a celebration every week?",
+          "right": "Hard goals mean regular failure, so people need to see progress",
+          "wrong": [
+            "To reward the best worker",
+            "To fill the end of the week"
+          ],
+          "why": "It keeps people going, and shows them what others are doing."
+        },
+        {
+          "q": "What did she compare OKRs to?",
+          "right": "A vitamin, not a medicine",
+          "wrong": [
+            "A map, not a compass",
+            "A race, not a walk"
+          ],
+          "why": "They strengthen what works, and show up what doesn't."
+        },
+        {
+          "q": "How does she suggest starting?",
+          "right": "With one willing team",
+          "wrong": [
+            "With everyone on the same day",
+            "With a new software tool"
+          ],
+          "why": "Let one team learn and succeed before it spreads."
+        }
+      ],
+      "sources": [
+        "https://rosetta.to/u/lennyspodcast/the-ultimate-guide-to-okrs-christina-wodtke-stanford",
+        "https://readingraphics.com/book-summary-radical-focus-christina-wodtke/"
+      ]
+    }
+  ]
+}
